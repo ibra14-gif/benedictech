@@ -129,6 +129,11 @@ export const articles: Article[] = [
     kategori: "Keamanan",
     sumber: "Technologue.id",
     tanggal: "3 Des 2026",
+    urlSumber:
+      "https://technologue.id/57-juta-akun-pelanggan-fore-coffee-terdampak-kebocoran-data",
+    gambar:
+      "https://technologue-bucket.s3.ap-southeast-3.amazonaws.com/wp-content/uploads/2026/10/IMG_20261028_225404_269-1.jpg",
+    kreditGambar: "Technologue.id",
     isi: [
       "PT Fore Kopi Indonesia Tbk mengungkap insiden keamanan siber yang berdampak pada sekitar 5,7 juta akun pelanggan aplikasinya. Skala kebocoran ini menempatkannya di antara insiden data terbesar yang menimpa perusahaan konsumen Indonesia tahun ini.",
       "Perusahaan kopi yang telah melantai di bursa itu kini menghadapi pertanyaan tentang bagaimana data pelanggan dilindungi dan apa langkah pemulihan yang diambil setelah insiden terungkap.",
@@ -142,6 +147,9 @@ export const articles: Article[] = [
     kategori: "AI",
     sumber: "Technologue.id",
     tanggal: "4 Des 2026",
+    gambar:
+      "https://upload.wikimedia.org/wikipedia/commons/6/6f/Character.ai_conversation_with_Napoleon.png",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Platform Character.AI bangkrut, dan data 21 juta penggunanya dilelang seharga Rp165 miliar. Nasib platform AI yang pernah begitu populer itu berakhir di meja lelang, bersama data jutaan penggunanya.",
       "Lelang data pengguna ini menimbulkan pertanyaan serius tentang tata kelola data di startup AI. Ketika sebuah perusahaan runtuh, data pengguna menjadi aset yang diperjualbelikan — dan pengguna jarang memiliki kendali atas apa yang terjadi selanjutnya.",
@@ -155,6 +163,9 @@ export const articles: Article[] = [
     kategori: "AI",
     sumber: "Technologue.id",
     tanggal: "4 Des 2026",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Aerial_view_of_Apple_Park_dllu.jpg/1280px-Aerial_view_of_Apple_Park_dllu.jpg",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Apple menuduh OpenAI mencuri 481 rahasia dagang. Tuduhan ini memanaskan perseteruan dua raksasa teknologi yang selama ini bersaing di bidang kecerdasan buatan.",
       "Perselisihan yang kini masuk ke ranah hukum itu menunjukkan betapa sengitnya perebutan keunggulan di industri AI. Rahasia dagang — mulai dari teknologi hingga cara kerja internal — menjadi garis depan persaingan antar perusahaan terbesar di dunia.",
@@ -188,6 +199,8 @@ export const articles: Article[] = [
     tanggal: "3 Des 2026",
     urlSumber:
       "https://www.headline.co.id/164046/kemnaker-itb-dukung-startup-digital-tiga-usaha-terima-pendanaan/",
+    gambar: "https://upload.wikimedia.org/wikipedia/commons/b/bf/ITB_1.jpg",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Kementerian Ketenagakerjaan bersama Institut Teknologi Bandung mendukung startup digital melalui program YDEEP 2026–2027 yang dijalankan bersama UNDP. Program ini menyediakan pendanaan, inkubasi, dan jejaring bagi startup digital.",
       "Tiga usaha menerima pendanaan dalam program ini. Dukungan tersebut diharapkan membantu para pendiri muda mengembangkan usahanya dari tahap awal menuju pasar yang lebih luas.",
