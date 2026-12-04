@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #fdfdf7;
+  --color-cream: #f7f5ef;
+  --color-ink: #121212;
+  --color-hairline: #d9d9d9;
+  --color-hairline-soft: #e2e2e2;
+  --color-meta: #666666;
+  --color-accent: #a6192e;
+
+  --font-blackletter: var(--font-blackletter);
+  --font-headline: var(--font-headline);
+  --font-body: var(--font-body);
+  --font-label: var(--font-label);
+}
+
+html {
+  background: var(--color-paper);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+/* Garis ganda klasik ala koran: garis tebal + garis tipis */
+.rule-double {
+  border-top: 3px solid var(--color-ink);
+  height: 0;
+  position: relative;
+}
+.rule-double::after {
+  content: "";
+  display: block;
+  border-top: 1px solid var(--color-ink);
+  margin-top: 2px;
+}
+
+.rule-single {
+  border-top: 1px solid var(--color-hairline);
+}
+
+/* Drop cap untuk paragraf pertama artikel */
+.dropcap::first-letter {
+  font-family: var(--font-headline);
+  font-weight: 800;
+  font-size: 3.4em;
+  float: left;
+  line-height: 0.85;
+  padding-right: 0.12em;
+  padding-top: 0.05em;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}

@@ -1,0 +1,210 @@
+export type Article = {
+  slug: string;
+  judul: string;
+  dek: string;
+  kategori: string;
+  sumber: string;
+  tanggal: string;
+  urlSumber?: string;
+  isi: string[];
+};
+
+export const SEED_DATE = "Jumat, 4 Desember 2026";
+
+export const articles: Article[] = [
+  {
+    slug: "musk-alihkan-tesla-ke-ai-dan-robotika",
+    judul:
+      "Musk Alihkan Tesla ke AI dan Robotika di Tengah Pembicaraan Merger dengan SpaceX",
+    dek: "Pemegang saham Tesla menyetujui paket kompensasi US$158,4 miliar untuk Elon Musk, sementara pembicaraan merger Tesla–SpaceX yang berpotensi membentuk raksasa US$3,5 triliun terus berjalan. Tesla juga menghentikan produksi Model S dan Model X.",
+    kategori: "Bisnis",
+    sumber: "newestindonesia.co.id",
+    tanggal: "4 Des 2026",
+    urlSumber:
+      "https://newestindonesia.co.id/teknologi/arah-baru-elon-musk-fokus-ai-dan-robotika-di-tengah-pembicaraan-merger-tesla-spacex/",
+    isi: [
+      "Elon Musk mengarahkan Tesla ke babak baru: kecerdasan buatan dan robotika. Pemegang saham Tesla menyetujui paket kompensasi senilai US$158,4 miliar untuk Musk, sebuah angka yang menegaskan besarnya taruhan perusahaan pada kepemimpinannya di tengah perubahan strategi ini.",
+      "Di saat yang sama, pembicaraan merger antara Tesla dan SpaceX terus berjalan. Jika terealisasi, penggabungan kedua perusahaan itu berpotensi membentuk raksasa bernilai US$3,5 triliun, menyatukan bisnis kendaraan listrik, energi, dan luar angkasa di bawah satu atap.",
+      "Sebagai bagian dari pergeseran fokus tersebut, Tesla menghentikan produksi Model S dan Model X, dua model tertua dalam jajaran kendaraannya. Langkah ini menandai berakhirnya era sedan dan SUV premium Tesla dan menegaskan bahwa masa depan perusahaan kini bertumpu pada AI dan robotika.",
+    ],
+  },
+  {
+    slug: "pendapatan-openai-mandek-saham-ai-tersungkur",
+    judul: "Pendapatan OpenAI Mandek di Bawah Target, Saham AI Tersungkur",
+    dek: "WSJ melaporkan pendapatan OpenAI berjalan di laju tahunan US$50 miliar pada November, sekitar 20% di bawah target internal. Nasdaq futures turun 1,9%.",
+    kategori: "AI",
+    sumber: "investors.com",
+    tanggal: "4 Des 2026",
+    urlSumber:
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/",
+    isi: [
+      "Wall Street Journal melaporkan pendapatan OpenAI berjalan di laju tahunan US$50 miliar pada November, sekitar 20 persen di bawah target internal perusahaan. Kabar itu mengguncang keyakinan pasar terhadap laju pertumbuhan bisnis kecerdasan buatan.",
+      "Saham-saham AI ikut tersungkur menyusul laporan tersebut. Nasdaq futures turun 1,9 persen, mencerminkan kekhawatiran investor bahwa valuasi perusahaan AI telah berlari lebih cepat dari pendapatan yang benar-benar mereka hasilkan.",
+      "Tekanan ini datang di tengah pertanyaan yang kian besar soal kapan investasi raksasa di bidang AI mulai menghasilkan imbal hasil yang sepadan. Untuk saat ini, pasar memilih berhati-hati.",
+    ],
+  },
+  {
+    slug: "raksasa-teknologi-serukan-migrasi-enkripsi-pascakuantum",
+    judul:
+      "Raksasa Teknologi Serukan Migrasi Enkripsi Pascakuantum, Saham Keamanan Siber Melonjak",
+    dek: "Anthropic, OpenAI, Cloudflare, Amazon, Microsoft, Apple, Alphabet, dan Oracle mendukung percepatan adopsi standar kriptografi pascakuantum. Palo Alto naik 8%, CrowdStrike 7%, sementara Bitcoin anjlok ke sekitar US$53.000.",
+    kategori: "Keamanan",
+    sumber: "investors.com",
+    tanggal: "4 Des 2026",
+    urlSumber:
+      "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/",
+    isi: [
+      "Delapan raksasa teknologi — Anthropic, OpenAI, Cloudflare, Amazon, Microsoft, Apple, Alphabet, dan Oracle — mendukung percepatan adopsi standar kriptografi pascakuantum. Seruan bersama ini muncul seiring kekhawatiran bahwa komputer kuantum kelak mampu memecahkan enkripsi yang selama ini melindungi data di internet.",
+      "Pasar merespons positif. Saham Palo Alto naik 8 persen dan CrowdStrike naik 7 persen, seiring investor memburu perusahaan keamanan siber yang dinilai paling diuntungkan dari migrasi besar-besaran ke enkripsi baru ini.",
+      "Di sisi lain, Bitcoin anjlok ke sekitar US$53.000. Mata uang kripto itu ikut tertekan di tengah guncangan pasar teknologi, berlawanan arah dengan saham-saham keamanan siber yang justru melesat.",
+    ],
+  },
+  {
+    slug: "warren-buffett-meninggal-dunia-96-tahun",
+    judul: "Warren Buffett Meninggal Dunia di Usia 96 Tahun",
+    dek: "Raja investasi dan sosok paling berpengaruh di dunia pasar modal itu tutup usia, menutup era enam dekade kepemimpinan Berkshire Hathaway.",
+    kategori: "Bisnis",
+    sumber: "Technologue.id",
+    tanggal: "4 Des 2026",
+    isi: [
+      "Warren Buffett, raja investasi dan sosok paling berpengaruh di dunia pasar modal, meninggal dunia di usia 96 tahun. Kepergiannya menutup salah satu era paling panjang dan paling berpengaruh dalam sejarah keuangan modern.",
+      "Selama enam dekade, Buffett memimpin Berkshire Hathaway dan membangun reputasi sebagai investor paling dihormati di dunia. Filosofi investasinya — membeli perusahaan bagus dengan harga wajar dan memegangnya dalam jangka panjang — menjadi pegangan jutaan investor di seluruh dunia.",
+      "Warisan Buffett tidak hanya berupa kekayaan dan perusahaan, melainkan juga cara pandang tentang kesabaran, disiplin, dan integritas dalam berinvestasi. Dunia pasar modal kehilangan sosok yang sulit digantikan.",
+    ],
+  },
+  {
+    slug: "bandung-startup-pitching-day-2026",
+    judul: "21 Startup Bandung Bertemu Investor di Bandung Startup Pitching Day 2026",
+    dek: "APROS, Nera Fintech, Proteka, dan TB VECTOR meraih penghargaan dalam ajang yang mempertemukan 21 startup dengan puluhan investor, termasuk MDI Ventures dan Mandiri Capital.",
+    kategori: "Startup",
+    sumber: "cobisnis.com",
+    tanggal: "4 Des 2026",
+    urlSumber:
+      "https://cobisnis.com/21-startup-unjuk-inovasi-di-bandung-startup-pitching-day/",
+    isi: [
+      "Sebanyak 21 startup unjuk inovasi di Bandung Startup Pitching Day 2026, sebuah ajang yang mempertemukan para pendiri startup dengan puluhan investor. Di antara investor yang hadir terdapat MDI Ventures dan Mandiri Capital.",
+      "Empat startup meraih penghargaan dalam ajang ini: APROS, Nera Fintech, Proteka, dan TB VECTOR. Penghargaan tersebut menjadi pengakuan atas inovasi yang mereka bawa ke hadapan para investor.",
+      "Ajang seperti ini menjadi jembatan penting bagi ekosistem startup daerah. Bagi startup Bandung, bertemu langsung dengan investor adalah langkah awal untuk mendapatkan pendanaan dan memperluas jejaring.",
+    ],
+  },
+  {
+    slug: "ekonomi-digital-indonesia-tetap-tumbuh",
+    judul:
+      "Ekonomi Digital Indonesia Tetap Tumbuh: Astro Cari Pendanaan, Pusat Data Jakarta Ekspansi",
+    dek: "NTT Data menambah investasi pusat data di Jakarta; pasar pusat data RI diprediksi naik dari US$2,81 miliar (2025) menjadi US$6,08 miliar (2031). Di sisi lain, Flip memangkas sekitar 15% karyawan.",
+    kategori: "Ekonomi Digital",
+    sumber: "technologue.id",
+    tanggal: "4 Des 2026",
+    urlSumber: "https://technologue.id/ekonomi-digital-indonesia-tumbuh",
+    isi: [
+      "Ekonomi digital Indonesia tetap menunjukkan denyut pertumbuhan. NTT Data menambah investasi pusat data di Jakarta, dan pasar pusat data Indonesia diprediksi naik dari US$2,81 miliar pada 2025 menjadi US$6,08 miliar pada 2031.",
+      "Di sisi pendanaan, Astro dikabarkan tengah mencari pendanaan baru. Kabar ini menunjukkan bahwa startup layanan cepat di Indonesia masih menarik minat investor, meski iklim pendanaan global tidak lagi semudah beberapa tahun lalu.",
+      "Namun tidak semua kabar baik. Flip memangkas sekitar 15 persen karyawannya, pengingat bahwa di balik pertumbuhan ekonomi digital, perusahaan-perusahaan teknologi masih harus menjaga efisiensi dan keberlanjutan bisnis mereka.",
+    ],
+  },
+  {
+    slug: "data-57-juta-akun-fore-coffee-bocor",
+    judul: "Data 5,7 Juta Akun Fore Coffee Bocor",
+    dek: "PT Fore Kopi Indonesia Tbk mengungkap insiden keamanan siber yang berdampak pada sekitar 5,7 juta akun pelanggan aplikasinya.",
+    kategori: "Keamanan",
+    sumber: "Technologue.id",
+    tanggal: "3 Des 2026",
+    isi: [
+      "PT Fore Kopi Indonesia Tbk mengungkap insiden keamanan siber yang berdampak pada sekitar 5,7 juta akun pelanggan aplikasinya. Skala kebocoran ini menempatkannya di antara insiden data terbesar yang menimpa perusahaan konsumen Indonesia tahun ini.",
+      "Perusahaan kopi yang telah melantai di bursa itu kini menghadapi pertanyaan tentang bagaimana data pelanggan dilindungi dan apa langkah pemulihan yang diambil setelah insiden terungkap.",
+      "Kasus ini menjadi pengingat bahwa perusahaan ritel dan layanan konsumen — bukan hanya perusahaan teknologi — kini menjadi target serangan siber, dan data jutaan pelanggan menjadi taruhannya.",
+    ],
+  },
+  {
+    slug: "data-21-juta-pengguna-character-ai-dilelang",
+    judul: "Data 21 Juta Pengguna Character.AI Dilelang Rp165 Miliar",
+    dek: "Platform AI itu bangkrut dan data penggunanya dilelang; jadi pengingat soal tata kelola data startup AI.",
+    kategori: "AI",
+    sumber: "Technologue.id",
+    tanggal: "4 Des 2026",
+    isi: [
+      "Platform Character.AI bangkrut, dan data 21 juta penggunanya dilelang seharga Rp165 miliar. Nasib platform AI yang pernah begitu populer itu berakhir di meja lelang, bersama data jutaan penggunanya.",
+      "Lelang data pengguna ini menimbulkan pertanyaan serius tentang tata kelola data di startup AI. Ketika sebuah perusahaan runtuh, data pengguna menjadi aset yang diperjualbelikan — dan pengguna jarang memiliki kendali atas apa yang terjadi selanjutnya.",
+      "Kasus Character.AI menjadi peringatan bagi industri: pertumbuhan pengguna yang pesat tidak menjamin keberlangsungan bisnis, dan perlindungan data harus dipikirkan sejak hari pertama, bukan setelah semuanya terlambat.",
+    ],
+  },
+  {
+    slug: "apple-tuduh-openai-curi-rahasia-dagang",
+    judul: "Apple Tuduh OpenAI Curi 481 Rahasia Dagang",
+    dek: "Perseteruan dua raksasa AI memanas ke ranah hukum.",
+    kategori: "AI",
+    sumber: "Technologue.id",
+    tanggal: "4 Des 2026",
+    isi: [
+      "Apple menuduh OpenAI mencuri 481 rahasia dagang. Tuduhan ini memanaskan perseteruan dua raksasa teknologi yang selama ini bersaing di bidang kecerdasan buatan.",
+      "Perselisihan yang kini masuk ke ranah hukum itu menunjukkan betapa sengitnya perebutan keunggulan di industri AI. Rahasia dagang — mulai dari teknologi hingga cara kerja internal — menjadi garis depan persaingan antar perusahaan terbesar di dunia.",
+      "Jika berlanjut, sengketa ini dapat memengaruhi peta persaingan AI global, termasuk bagaimana perusahaan-perusahaan teknologi melindungi pengetahuan mereka dari pesaing.",
+    ],
+  },
+  {
+    slug: "genari-startup-mahasiswa-undip-raih-penghargaan",
+    judul: "GENARI, Startup Mahasiswa Undip, Raih Penghargaan UMKM Terbaik Nasional",
+    dek: "Mengubah limbah jadi bahan bakar padat bioetanol; terjual 461 kemasan dalam tiga bulan ke lima provinsi.",
+    kategori: "Startup",
+    sumber: "cakrawala.media",
+    tanggal: "3 Des 2026",
+    urlSumber:
+      "https://cakrawala.media/ubah-limbah-jadi-energi-genari-mahasiswa-undip-raih-penghargaan-nasional/",
+    isi: [
+      "GENARI, startup yang didirikan mahasiswa Universitas Diponegoro, meraih penghargaan UMKM Terbaik Nasional. Startup ini mengubah limbah menjadi bahan bakar padat bioetanol — mengubah masalah sampah menjadi produk energi.",
+      "Produk GENARI terjual 461 kemasan dalam tiga bulan, menjangkau lima provinsi. Angka ini menunjukkan bahwa produk berbasis limbah bukan sekadar gagasan, melainkan bisnis yang sudah menemukan pembelinya.",
+      "Penghargaan nasional ini menjadi bukti bahwa inovasi mahasiswa bisa menembus pasar nyata. GENARI menunjukkan jalan bagi startup kampus lain: mulai dari masalah di sekitar, bangun produknya, dan buktikan dengan penjualan.",
+    ],
+  },
+  {
+    slug: "kemnaker-itb-dukung-startup-digital",
+    judul: "Kemnaker–ITB Dukung Startup Digital, Tiga Usaha Terima Pendanaan",
+    dek: "Program YDEEP 2026–2027 bersama UNDP: pendanaan, inkubasi, dan jejaring untuk startup digital.",
+    kategori: "Startup",
+    sumber: "headline.co.id",
+    tanggal: "3 Des 2026",
+    urlSumber:
+      "https://www.headline.co.id/164046/kemnaker-itb-dukung-startup-digital-tiga-usaha-terima-pendanaan/",
+    isi: [
+      "Kementerian Ketenagakerjaan bersama Institut Teknologi Bandung mendukung startup digital melalui program YDEEP 2026–2027 yang dijalankan bersama UNDP. Program ini menyediakan pendanaan, inkubasi, dan jejaring bagi startup digital.",
+      "Tiga usaha menerima pendanaan dalam program ini. Dukungan tersebut diharapkan membantu para pendiri muda mengembangkan usahanya dari tahap awal menuju pasar yang lebih luas.",
+      "Kolaborasi pemerintah, kampus, dan lembaga internasional seperti ini menjadi salah satu jalur penting bagi lahirnya startup digital baru di Indonesia, terutama di luar pusat-pusat teknologi yang sudah mapan.",
+    ],
+  },
+  {
+    slug: "waymo-negosiasikan-penjualan-saham-karyawan",
+    judul: "Waymo Negosiasikan Penjualan Saham Karyawan di Valuasi US$140 Miliar",
+    dek: "Naik 11% dari US$126 miliar pada Februari.",
+    kategori: "Startup",
+    sumber: "WorldAttention",
+    tanggal: "4 Des 2026",
+    urlSumber: "https://worldattention.com/daily-briefing/2026-12-04",
+    isi: [
+      "Waymo tengah menegosiasikan penjualan saham karyawan pada valuasi US$140 miliar. Angka ini naik 11 persen dari valuasi US$126 miliar pada Februari lalu.",
+      "Kenaikan valuasi ini mencerminkan kepercayaan pasar terhadap bisnis kendaraan otonom Waymo. Di tengah persaingan mobil tanpa sopir yang kian ketat, Waymo berhasil mempertahankan posisinya sebagai salah satu pemain paling bernilai di sektor ini.",
+      "Penjualan saham karyawan semacam ini juga menjadi cara bagi perusahaan untuk memberi likuiditas kepada para karyawannya, tanpa harus menunggu penawaran saham perdana.",
+    ],
+  },
+];
+
+export function getArticle(slug: string): Article | undefined {
+  return articles.find((a) => a.slug === slug);
+}
+
+export function getRelated(article: Article, count = 3): Article[] {
+  const sameCategory = articles.filter(
+    (a) => a.slug !== article.slug && a.kategori === article.kategori,
+  );
+  const others = articles.filter(
+    (a) => a.slug !== article.slug && a.kategori !== article.kategori,
+  );
+  return [...sameCategory, ...others].slice(0, count);
+}
+
+export const categories = [
+  "Startup",
+  "AI",
+  "Bisnis",
+  "Keamanan",
+  "Ekonomi Digital",
+] as const;
