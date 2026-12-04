@@ -22,6 +22,32 @@ function Meta({ article }: { article: Article }) {
   );
 }
 
+function ArticleImage({
+  article,
+  ratio,
+}: {
+  article: Article;
+  ratio: string;
+}) {
+  if (!article.gambar) return null;
+  return (
+    <figure className="mt-3">
+      <img
+        src={article.gambar}
+        alt={article.judul}
+        loading="lazy"
+        referrerPolicy="no-referrer"
+        className={`w-full object-cover ${ratio}`}
+      />
+      {article.kreditGambar && (
+        <figcaption className="mt-1 font-label text-[10px] uppercase tracking-[0.14em] text-meta">
+          Foto: {article.kreditGambar}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export function LeadCard({ article }: { article: Article }) {
   return (
     <article>
@@ -31,6 +57,7 @@ export function LeadCard({ article }: { article: Article }) {
           {article.judul}
         </Link>
       </h2>
+      <ArticleImage article={article} ratio="aspect-[16/9]" />
       <p className="mt-3 font-body text-[19px] leading-[1.6] text-[#333333]">
         {article.dek}
       </p>
@@ -44,7 +71,10 @@ export function LeadCard({ article }: { article: Article }) {
 export function StandardCard({ article }: { article: Article }) {
   return (
     <article className="border-t border-hairline pt-4">
-      <Kicker kategori={article.kategori} />
+      <ArticleImage article={article} ratio="aspect-[16/10]" />
+      <div className="mt-3">
+        <Kicker kategori={article.kategori} />
+      </div>
       <h3 className="mt-2 font-headline text-[24px] font-bold leading-[1.2]">
         <Link href={`/berita/${article.slug}`} className="hover:underline">
           {article.judul}

@@ -27,8 +27,12 @@ Rutinitas pagi (±15 menit) untuk menjaga situs tetap segar:
    2–3 kalimat dan satu kalimat "Kenapa penting".
 2. **Tambah artikel baru** — tambah entri ke array `articles` di
    `src/lib/seed.ts` (slug, judul, dek, kategori, sumber, tanggal, urlSumber
-   bila ada, dan isi 3–5 paragraf). Artikel lama boleh dibiarkan sebagai
-   arsip; cerita utama di halaman depan selalu `articles[0]`.
+   bila ada, dan isi 3–5 paragraf). Tambahkan `gambar` (URL gambar utama
+   artikel — pakai og:image dari sumber aslinya, atau foto Wikimedia Commons)
+   dan `kreditGambar` (nama sumber foto) supaya artikel tampil bergambar.
+   Artikel tanpa gambar tetap tampil rapi sebagai kartu teks. Artikel lama
+   boleh dibiarkan sebagai arsip; cerita utama di halaman depan selalu
+   `articles[0]`.
 3. **Perbarui strip pasar** — edit array `MARKET` di
    `src/components/Masthead.tsx` (angka per tanggal yang tertera).
 4. Commit dan push ke `main`; Vercel akan men-deploy otomatis.

@@ -6,6 +6,7 @@ export type RssItem = {
   link: string;
   source: string;
   pubDate: string;
+  gambar?: string;
 };
 
 const FEEDS = [
@@ -15,11 +16,58 @@ const FEEDS = [
   { name: "Ars Technica", url: "https://arstechnica.com/feed/" },
 ] as const;
 
+/** Ambil URL gambar pertama dari item RSS: media:content /
+ *  media:thumbnail, enclosure, atau <img> pertama di konten. */
+function extractImage(item: Record<string, unknown>): string | undefined {
+  const pick = (v: unknown): string | undefined => {
+    if (typeof v === "string" && v.startsWith("http")) return v;
+    if (Array.isArray(v)) {
+      for (const el of v) {
+        const u = pick(el);
+        if (u) return u;
+      }
+      return undefined;
+    }
+    if (v && typeof v === "object") {
+      const o = v as Record<string, unknown>;
+      const attrs = o.$ as Record<string, unknown> | undefined;
+      if (
+        attrs &&
+        typeof attrs.url === "string" &&
+        attrs.url.startsWith("http")
+      )
+        return attrs.url;
+      if (typeof o.url === "string" && o.url.startsWith("http")) return o.url;
+    }
+    return undefined;
+  };
+  const fromHtml = (html: unknown): string | undefined => {
+    if (typeof html !== "string") return undefined;
+    const m = html.match(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/i);
+    return m ? m[1] : undefined;
+  };
+  return (
+    pick(item.mediaContent) ??
+    pick(item.mediaThumbnail) ??
+    pick(item.enclosure) ??
+    fromHtml(item["content:encoded"]) ??
+    fromHtml(item.content) ??
+    undefined
+  );
+}
+
 /** Ambil berita terbaru dari RSS. Gagal/timeout di satu feed tidak
  *  menggagalkan yang lain; kalau semua gagal, kembalikan artikel seed
  *  sebagai fallback agar halaman depan tetap bisa dirender. */
 export async function getRssItems(limit = 12): Promise<RssItem[]> {
-  const parser = new Parser();
+  const parser = new Parser({
+    customFields: {
+      item: [
+        ["media:content", "mediaContent"],
+        ["media:thumbnail", "mediaThumbnail"],
+      ],
+    },
+  });
   const settled = await Promise.allSettled(
     FEEDS.map(async (feed) => {
       const res = await fetch(feed.url, {
@@ -35,6 +83,7 @@ export async function getRssItems(limit = 12): Promise<RssItem[]> {
         link: item.link ?? "#",
         source: feed.name,
         pubDate: item.pubDate ?? "",
+        gambar: extractImage(item as unknown as Record<string, unknown>),
       }));
     }),
   );
@@ -49,6 +98,7 @@ export async function getRssItems(limit = 12): Promise<RssItem[]> {
       link: `/berita/${a.slug}`,
       source: `Benedictech · ${a.sumber}`,
       pubDate: a.tanggal,
+      gambar: a.gambar,
     }));
   }
   return items.slice(0, limit);

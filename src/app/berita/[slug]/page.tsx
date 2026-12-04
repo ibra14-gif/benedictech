@@ -19,6 +19,9 @@ export async function generateMetadata({
   return {
     title: `${article.judul} — Benedictech`,
     description: article.dek,
+    openGraph: article.gambar
+      ? { title: article.judul, description: article.dek, images: [article.gambar] }
+      : undefined,
   };
 }
 
@@ -52,6 +55,22 @@ export default async function ArticlePage({
         <span aria-hidden="true">·</span>
         <span>Sumber: {article.sumber}</span>
       </div>
+
+      {article.gambar && (
+        <figure className="mt-8">
+          <img
+            src={article.gambar}
+            alt={article.judul}
+            referrerPolicy="no-referrer"
+            className="w-full object-cover"
+          />
+          {article.kreditGambar && (
+            <figcaption className="mt-2 text-center font-label text-[11px] uppercase tracking-[0.14em] text-meta">
+              Foto: {article.kreditGambar}
+            </figcaption>
+          )}
+        </figure>
+      )}
 
       <div className="mt-8">
         {article.isi.map((para, i) => (

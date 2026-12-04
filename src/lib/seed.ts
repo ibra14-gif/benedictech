@@ -6,6 +6,8 @@ export type Article = {
   sumber: string;
   tanggal: string;
   urlSumber?: string;
+  gambar?: string;
+  kreditGambar?: string;
   isi: string[];
 };
 
@@ -22,6 +24,9 @@ export const articles: Article[] = [
     tanggal: "4 Des 2026",
     urlSumber:
       "https://newestindonesia.co.id/teknologi/arah-baru-elon-musk-fokus-ai-dan-robotika-di-tengah-pembicaraan-merger-tesla-spacex/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Elon_Musk_at_the_Tesla_ASM_and_Battery_Day.jpg/1280px-Elon_Musk_at_the_Tesla_ASM_and_Battery_Day.jpg",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Elon Musk mengarahkan Tesla ke babak baru: kecerdasan buatan dan robotika. Pemegang saham Tesla menyetujui paket kompensasi senilai US$158,4 miliar untuk Musk, sebuah angka yang menegaskan besarnya taruhan perusahaan pada kepemimpinannya di tengah perubahan strategi ini.",
       "Di saat yang sama, pembicaraan merger antara Tesla dan SpaceX terus berjalan. Jika terealisasi, penggabungan kedua perusahaan itu berpotensi membentuk raksasa bernilai US$3,5 triliun, menyatukan bisnis kendaraan listrik, energi, dan luar angkasa di bawah satu atap.",
@@ -37,6 +42,9 @@ export const articles: Article[] = [
     tanggal: "4 Des 2026",
     urlSumber:
       "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/",
+    gambar:
+      "https://www.investors.com/wp-content/uploads/2025/06/Stock-cybersecurityAI-genAI-01-adobe.jpg",
+    kreditGambar: "Investor's Business Daily",
     isi: [
       "Wall Street Journal melaporkan pendapatan OpenAI berjalan di laju tahunan US$50 miliar pada November, sekitar 20 persen di bawah target internal perusahaan. Kabar itu mengguncang keyakinan pasar terhadap laju pertumbuhan bisnis kecerdasan buatan.",
       "Saham-saham AI ikut tersungkur menyusul laporan tersebut. Nasdaq futures turun 1,9 persen, mencerminkan kekhawatiran investor bahwa valuasi perusahaan AI telah berlari lebih cepat dari pendapatan yang benar-benar mereka hasilkan.",
@@ -53,6 +61,9 @@ export const articles: Article[] = [
     tanggal: "4 Des 2026",
     urlSumber:
       "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/",
+    gambar:
+      "https://www.investors.com/wp-content/uploads/2019/09/stock-PaloAltoNetworks-06-shutter.jpg",
+    kreditGambar: "Investor's Business Daily",
     isi: [
       "Delapan raksasa teknologi — Anthropic, OpenAI, Cloudflare, Amazon, Microsoft, Apple, Alphabet, dan Oracle — mendukung percepatan adopsi standar kriptografi pascakuantum. Seruan bersama ini muncul seiring kekhawatiran bahwa komputer kuantum kelak mampu memecahkan enkripsi yang selama ini melindungi data di internet.",
       "Pasar merespons positif. Saham Palo Alto naik 8 persen dan CrowdStrike naik 7 persen, seiring investor memburu perusahaan keamanan siber yang dinilai paling diuntungkan dari migrasi besar-besaran ke enkripsi baru ini.",
@@ -66,6 +77,9 @@ export const articles: Article[] = [
     kategori: "Bisnis",
     sumber: "Technologue.id",
     tanggal: "4 Des 2026",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg/1280px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Warren Buffett, raja investasi dan sosok paling berpengaruh di dunia pasar modal, meninggal dunia di usia 96 tahun. Kepergiannya menutup salah satu era paling panjang dan paling berpengaruh dalam sejarah keuangan modern.",
       "Selama enam dekade, Buffett memimpin Berkshire Hathaway dan membangun reputasi sebagai investor paling dihormati di dunia. Filosofi investasinya — membeli perusahaan bagus dengan harga wajar dan memegangnya dalam jangka panjang — menjadi pegangan jutaan investor di seluruh dunia.",
@@ -81,6 +95,9 @@ export const articles: Article[] = [
     tanggal: "4 Des 2026",
     urlSumber:
       "https://cobisnis.com/21-startup-unjuk-inovasi-di-bandung-startup-pitching-day/",
+    gambar:
+      "https://s3-id-jkt-1.kilatstorage.id/cobisnis/2026/12/fa0d5b2b-8cbd-408e-93a2-2db409a2f928.jpeg",
+    kreditGambar: "Cobisnis",
     isi: [
       "Sebanyak 21 startup unjuk inovasi di Bandung Startup Pitching Day 2026, sebuah ajang yang mempertemukan para pendiri startup dengan puluhan investor. Di antara investor yang hadir terdapat MDI Ventures dan Mandiri Capital.",
       "Empat startup meraih penghargaan dalam ajang ini: APROS, Nera Fintech, Proteka, dan TB VECTOR. Penghargaan tersebut menjadi pengakuan atas inovasi yang mereka bawa ke hadapan para investor.",
@@ -96,6 +113,9 @@ export const articles: Article[] = [
     sumber: "technologue.id",
     tanggal: "4 Des 2026",
     urlSumber: "https://technologue.id/ekonomi-digital-indonesia-tumbuh",
+    gambar:
+      "https://technologue-bucket.s3.ap-southeast-3.amazonaws.com/wp-content/uploads/2026/12/ekonomi-digital-indonesia-tumbuh.jpg",
+    kreditGambar: "Technologue.id",
     isi: [
       "Ekonomi digital Indonesia tetap menunjukkan denyut pertumbuhan. NTT Data menambah investasi pusat data di Jakarta, dan pasar pusat data Indonesia diprediksi naik dari US$2,81 miliar pada 2025 menjadi US$6,08 miliar pada 2031.",
       "Di sisi pendanaan, Astro dikabarkan tengah mencari pendanaan baru. Kabar ini menunjukkan bahwa startup layanan cepat di Indonesia masih menarik minat investor, meski iklim pendanaan global tidak lagi semudah beberapa tahun lalu.",
@@ -150,6 +170,9 @@ export const articles: Article[] = [
     tanggal: "3 Des 2026",
     urlSumber:
       "https://cakrawala.media/ubah-limbah-jadi-energi-genari-mahasiswa-undip-raih-penghargaan-nasional/",
+    gambar:
+      "https://cakrawala.media/wp-content/uploads/2026/12/browser-download-20261203T024306.043528065Z-9-08_Bayu_Trofi_dan_Produk_GENARI_Lanskap.jpg",
+    kreditGambar: "Cakrawala Media",
     isi: [
       "GENARI, startup yang didirikan mahasiswa Universitas Diponegoro, meraih penghargaan UMKM Terbaik Nasional. Startup ini mengubah limbah menjadi bahan bakar padat bioetanol — mengubah masalah sampah menjadi produk energi.",
       "Produk GENARI terjual 461 kemasan dalam tiga bulan, menjangkau lima provinsi. Angka ini menunjukkan bahwa produk berbasis limbah bukan sekadar gagasan, melainkan bisnis yang sudah menemukan pembelinya.",
@@ -179,6 +202,9 @@ export const articles: Article[] = [
     sumber: "WorldAttention",
     tanggal: "4 Des 2026",
     urlSumber: "https://worldattention.com/daily-briefing/2026-12-04",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Waymo_One_Jaguar_I-Pace_-_02.jpg/1280px-Waymo_One_Jaguar_I-Pace_-_02.jpg",
+    kreditGambar: "Wikimedia Commons",
     isi: [
       "Waymo tengah menegosiasikan penjualan saham karyawan pada valuasi US$140 miliar. Angka ini naik 11 persen dari valuasi US$126 miliar pada Februari lalu.",
       "Kenaikan valuasi ini mencerminkan kepercayaan pasar terhadap bisnis kendaraan otonom Waymo. Di tengah persaingan mobil tanpa sopir yang kian ketat, Waymo berhasil mempertahankan posisinya sebagai salah satu pemain paling bernilai di sektor ini.",

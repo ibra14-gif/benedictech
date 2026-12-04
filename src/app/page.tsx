@@ -144,29 +144,40 @@ export default async function Home() {
             return (
               <li
                 key={`${item.source}-${item.title}`}
-                className="border-t border-hairline py-3"
+                className="flex gap-4 border-t border-hairline py-3"
               >
-                <p className="font-label text-[11px] font-bold uppercase tracking-[0.18em] text-meta">
-                  {item.source}
-                  {item.pubDate ? ` · ${item.pubDate}` : ""}
-                </p>
-                {internal ? (
-                  <Link
-                    href={item.link}
-                    className="mt-1 block font-headline text-[18px] font-bold leading-snug hover:underline"
-                  >
-                    {item.title}
-                  </Link>
-                ) : (
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-1 block font-headline text-[18px] font-bold leading-snug hover:underline"
-                  >
-                    {item.title}
-                  </a>
+                {item.gambar && (
+                  <img
+                    src={item.gambar}
+                    alt=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="mt-1 h-[72px] w-[96px] shrink-0 object-cover"
+                  />
                 )}
+                <div className="min-w-0">
+                  <p className="font-label text-[11px] font-bold uppercase tracking-[0.18em] text-meta">
+                    {item.source}
+                    {item.pubDate ? ` · ${item.pubDate}` : ""}
+                  </p>
+                  {internal ? (
+                    <Link
+                      href={item.link}
+                      className="mt-1 block font-headline text-[18px] font-bold leading-snug hover:underline"
+                    >
+                      {item.title}
+                    </Link>
+                  ) : (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 block font-headline text-[18px] font-bold leading-snug hover:underline"
+                    >
+                      {item.title}
+                    </a>
+                  )}
+                </div>
               </li>
             );
           })}
