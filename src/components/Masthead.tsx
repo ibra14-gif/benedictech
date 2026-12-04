@@ -31,7 +31,7 @@ export default function Masthead() {
       <div className="pt-3 text-center">
         <Link href="/" className="inline-block">
           <span className="font-blackletter text-[64px] leading-none md:text-[96px]">
-            Beneditech
+            Benedictech
           </span>
         </Link>
         <p className="mt-1 font-label text-[12px] uppercase tracking-[0.35em] text-ink md:text-[13px]">

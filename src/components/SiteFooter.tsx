@@ -4,9 +4,9 @@ export default function SiteFooter() {
       <div className="rule-double" />
       <div className="mt-6 grid gap-6 md:grid-cols-3">
         <div>
-          <p className="font-blackletter text-[28px] leading-none">Beneditech</p>
+          <p className="font-blackletter text-[28px] leading-none">Benedictech</p>
           <p className="mt-3 font-body text-[15px] leading-[1.6] text-[#333333]">
-            Beneditech adalah proyek berita harian yang merangkum kabar
+            Benedictech adalah proyek berita harian yang merangkum kabar
             terpenting dari dunia bisnis dan teknologi — ditulis setiap pagi,
             dibaca dengan tenang.
           </p>
@@ -33,7 +33,7 @@ export default function SiteFooter() {
         </div>
       </div>
       <p className="mt-8 border-t border-hairline pt-4 text-center font-label text-[11px] uppercase tracking-[0.18em] text-meta">
-        © 2026 Beneditech · Berita Bisnis &amp; Teknologi
+        © 2026 Benedictech · Berita Bisnis &amp; Teknologi
       </p>
     </footer>
   );

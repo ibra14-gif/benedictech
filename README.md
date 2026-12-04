@@ -1,4 +1,4 @@
-# Beneditech — Berita Bisnis & Teknologi
+# Benedictech — Berita Bisnis & Teknologi
 
 Portal berita harian bergaya koran klasik (ala New York Times): masthead
 blackletter, garis ganda, tipografi serif, dan mayoritas hitam-putih. Dibangun

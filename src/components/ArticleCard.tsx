@@ -35,7 +35,7 @@ export function LeadCard({ article }: { article: Article }) {
         {article.dek}
       </p>
       <p className="mt-3 font-label text-[12px] uppercase tracking-[0.14em] text-meta">
-        Oleh Redaksi Beneditech · {article.tanggal} · {article.sumber}
+        Oleh Redaksi Benedictech · {article.tanggal} · {article.sumber}
       </p>
     </article>
   );

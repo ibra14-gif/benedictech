@@ -25,7 +25,7 @@ export async function getRssItems(limit = 12): Promise<RssItem[]> {
       const res = await fetch(feed.url, {
         next: { revalidate: 600 },
         signal: AbortSignal.timeout(8000),
-        headers: { "User-Agent": "Beneditech/1.0 (+https://github.com/ibra14-gif/beneditech)" },
+        headers: { "User-Agent": "Benedictech/1.0 (+https://github.com/ibra14-gif/benedictech)" },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status} dari ${feed.name}`);
       const xml = await res.text();
@@ -47,7 +47,7 @@ export async function getRssItems(limit = 12): Promise<RssItem[]> {
     return articles.slice(0, limit).map((a) => ({
       title: a.judul,
       link: `/berita/${a.slug}`,
-      source: `Beneditech · ${a.sumber}`,
+      source: `Benedictech · ${a.sumber}`,
       pubDate: a.tanggal,
     }));
   }

@@ -15,9 +15,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const article = getArticle(slug);
-  if (!article) return { title: "Beneditech" };
+  if (!article) return { title: "Benedictech" };
   return {
-    title: `${article.judul} — Beneditech`,
+    title: `${article.judul} — Benedictech`,
     description: article.dek,
   };
 }
@@ -46,7 +46,7 @@ export default async function ArticlePage({
       </p>
 
       <div className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 border-y border-hairline py-3 font-label text-[11px] uppercase tracking-[0.16em] text-meta">
-        <span>Oleh Redaksi Beneditech</span>
+        <span>Oleh Redaksi Benedictech</span>
         <span aria-hidden="true">·</span>
         <span>{article.tanggal}</span>
         <span aria-hidden="true">·</span>
