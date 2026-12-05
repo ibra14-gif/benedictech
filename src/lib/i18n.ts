@@ -52,6 +52,9 @@ export const ui = {
       aboutTitle: "Tentang",
       aboutText:
         "Dibangun dengan Next.js dan dirawat setiap hari. Kritik, saran, dan kiriman berita dapat disampaikan melalui repositori proyek di GitHub.",
+      contactTitle: "Kontak",
+      contactText:
+        "Kritik, saran, dan kiriman berita dapat disampaikan langsung ke redaksi:",
       copyright: "© 2026 Benedictech · Berita Bisnis & Teknologi",
     },
   },
@@ -99,6 +102,9 @@ export const ui = {
       aboutTitle: "About",
       aboutText:
         "Built with Next.js and maintained daily. Feedback, suggestions, and news tips can be sent through the project repository on GitHub.",
+      contactTitle: "Contact",
+      contactText:
+        "Feedback, suggestions, and news tips can be sent directly to the newsroom:",
       copyright: "© 2026 Benedictech · Business & Technology News",
     },
   },

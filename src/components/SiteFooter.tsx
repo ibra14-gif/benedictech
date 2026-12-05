@@ -12,7 +12,7 @@ export default function SiteFooter() {
   return (
     <footer className="mx-auto w-full max-w-[1240px] px-4 pb-10 pt-8 md:px-6">
       <div className="rule-double" />
-      <div className="mt-6 grid gap-6 md:grid-cols-3">
+      <div className="mt-6 grid gap-6 md:grid-cols-4">
         <div>
           <p className="font-blackletter text-[28px] leading-none">Benedictech</p>
           <p className="mt-3 font-body text-[15px] leading-[1.6] text-[#333333]">
@@ -33,6 +33,30 @@ export default function SiteFooter() {
           </p>
           <p className="mt-3 font-body text-[15px] leading-[1.6] text-[#333333]">
             {t.aboutText}
+          </p>
+        </div>
+        <div>
+          <p className="font-label text-[11px] font-bold uppercase tracking-[0.22em]">
+            {t.contactTitle}
+          </p>
+          <p className="mt-3 font-body text-[15px] leading-[1.6] text-[#333333]">
+            {t.contactText}
+          </p>
+          <p className="mt-2 font-body text-[15px] leading-[1.6]">
+            <a
+              href="mailto:ibrahim14102914@gmail.com"
+              className="underline decoration-hairline underline-offset-4 hover:decoration-current"
+            >
+              ibrahim14102914@gmail.com
+            </a>
+          </p>
+          <p className="mt-1 font-body text-[15px] leading-[1.6]">
+            <a
+              href="https://wa.me/621230943395"
+              className="underline decoration-hairline underline-offset-4 hover:decoration-current"
+            >
+              +621230943395
+            </a>
           </p>
         </div>
       </div>
