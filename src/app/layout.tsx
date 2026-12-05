@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import {
-  UnifrakturMaguntia,
   Playfair_Display,
   Source_Serif_4,
   Libre_Franklin,
@@ -9,9 +9,11 @@ import Masthead from "@/components/Masthead";
 import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
 
-const blackletter = UnifrakturMaguntia({
+// Chomsky: font blackletter gaya masthead The New York Times (SIL OFL 1.1).
+// Lisensi: ./fonts/Chomsky-LICENSE.txt
+const blackletter = localFont({
+  src: "./fonts/Chomsky.otf",
   weight: "400",
-  subsets: ["latin"],
   variable: "--font-blackletter",
 });
 
