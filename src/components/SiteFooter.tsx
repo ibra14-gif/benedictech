@@ -44,7 +44,9 @@ export default function SiteFooter() {
           </p>
           <div className="mt-3 flex items-center gap-3">
             <a
-              href="mailto:ibrahim14102914@gmail.com"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=ibrahim14102914@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Email"
               title="Email"
               className="flex h-10 w-10 items-center justify-center rounded-full border border-hairline text-[#333333] transition-colors hover:bg-[#111111] hover:text-white"
