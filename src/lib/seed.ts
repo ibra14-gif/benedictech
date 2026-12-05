@@ -11,9 +11,33 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Jumat, 4 Desember 2026";
+export const SEED_DATE = "Sabtu, 5 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "google-rilis-gemini-4-live-dan-live-translate",
+    judul:
+      "Google Rilis Gemini 4 Live dan Live Translate, Suara AI Kini Beraksen Indonesia",
+    dek: "Gemini 4 Live merespons dalam 0,39 detik, lebih dari tiga kali lebih cepat dari pendahulunya. Live Translate menerjemahkan 70 lebih bahasa hampir dua kali lebih cepat, dan pengguna Indonesia bisa memilih suara beraksen lokal bernama Pradipa.",
+    kategori: "AI",
+    sumber: "Telset.id",
+    tanggal: "5 Des 2026",
+    urlSumber:
+      "https://telset.id/news/ai/google-rilis-gemini-4-live-respons-suara-tembus-039-detik",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Gemini_Screenshot_%282026%29.png/1280px-Google_Gemini_Screenshot_%282026%29.png",
+    kreditGambar: "Wikimedia Commons",
+    isi: [
+      "Google meluncurkan dua model kecerdasan buatan berbasis suara, Gemini 4 Live dan Gemini 4 Live Translate, pada Rabu, 2 Desember 2026. Keduanya dirancang untuk membuat percakapan dengan asisten AI terasa lebih alami: respons suara yang hampir tanpa jeda, serta penerjemahan percakapan langsung dalam lebih dari 70 bahasa. Bagi pengguna di Indonesia, ada kabar yang lebih dekat lagi — Gemini kini punya pilihan suara beraksen Indonesia.",
+      "Gemini 4 Live adalah penerus Gemini 3.8 Live, model percakapan suara Google sebelumnya. Menurut Google, model baru ini menghasilkan audio pertama dalam 0,39 detik, lebih dari tiga kali lebih cepat dibanding pendahulunya yang membutuhkan waktu di atas satu detik. Kecepatan itu penting karena jeda adalah hal yang paling mengganggu dalam percakapan suara dengan AI: ketika jawaban datang hampir seketika, percakapan terasa seperti berbicara dengan manusia, bukan menunggu mesin berpikir.",
+      "Kecepatan bukan satu-satunya peningkatan. Dalam pengujian Tau Voice v2, Gemini 4 Live meraih skor 79,6 persen, naik dari 65,1 persen pada Gemini 3.8 Live. Model ini juga menyediakan pengaturan tingkat penalaran yang bisa disesuaikan: permintaan sederhana dijawab dengan cepat, sementara tugas yang lebih rumit dan membutuhkan beberapa langkah diarahkan ke penalaran yang lebih dalam. Untuk tugas kompleks yang memanggil berbagai alat, model akan langsung merespons sebagai pengakuan sambil menyelesaikan pekerjaannya di latar belakang, sehingga pengguna tidak dibiarkan menunggu dalam diam. Kemampuan videonya pun ditingkatkan — model dapat berbicara secara proaktif ketika pemandangan di depan kamera berubah.",
+      "Saudara kembarnya, Gemini 4 Live Translate, menangani penerjemahan percakapan secara langsung dari satu bahasa ke bahasa lain. Google memangkas waktu tunggu awal penerjemahan hampir separuh, dari 3,20 detik menjadi 1,83 detik, dalam lebih dari 70 bahasa. Dalam tolok ukur S2S AutoMQM yang mengukur kualitas terjemahan suara, model ini meraih skor 0,64 dari skala 0 sampai 1, naik dari 0,54 pada Gemini 3.5 Live Translate. Pengujian dilakukan pada 1.500 segmen ucapan yang mencakup 12 pasangan bahasa dari kumpulan data FLORAS, ACL 60/60, dan MCIF. Google juga menyebut kualitas suara terjemahan lebih alami, karakter suara pembicara asli lebih terjaga, dan penanganan gema ditingkatkan agar model tidak menerjemahkan suaranya sendiri.",
+      "Yang paling menarik bagi pengguna Indonesia adalah pilihan suara beraksen lokal di aplikasi Gemini. Pengguna dapat memilih suara bernama Pradipa, yang dirancang dengan irama, intonasi, dan karakter pengucapan yang lebih dekat dengan kebiasaan berbicara di Indonesia. Aksen lokal lain yang tersedia mencakup Amerika Serikat, Inggris, India, Korea Selatan, dan Brasil. Sebelumnya, pada 16 November 2026, Google sudah memperkenalkan 66 pilihan suara regional baru di aplikasi Gemini untuk Android dan iOS. Bagi pengembang, Google menyediakan lebih dari 2.000 suara siap pakai melalui Google AI Studio dan Gemini Live API, beserta opsi replikasi suara kustom untuk proyek tingkat lanjut. Setiap aliran audio dari kedua model membawa watermark SynthID, penanda tak kasat mata bahwa audio tersebut dihasilkan AI.",
+      "Peluncuran kedua model dimulai pada 2 Desember 2026 dengan ketersediaan yang berbeda di setiap layanan. Gemini 4 Live sudah tersedia di Gemini Live dalam aplikasi Gemini dan platform pengembang Antigravity, sementara Search Live akan mendapatkannya secara bertahap di seluruh dunia dalam beberapa minggu ke depan. Gemini 4 Live Translate hadir secara global di aplikasi Google Translate untuk Android dan iOS, dapat dipakai dengan headphone apa pun, serta di Google Meet untuk pelanggan Google AI yang memenuhi syarat. Kedua model juga menjadi otak di balik kacamata pintar hasil kerja sama Google dan Samsung — dikembangkan bersama Qualcomm, Gentle Monster, dan Warby Parker — yang sudah bisa dipesan dan mulai dijual di toko pada 10 Desember 2026, meski fitur terjemahan di kacamata itu pada awalnya hanya tersedia di Amerika Serikat dan Korea.",
+      "Peluncuran ini melanjutkan rentetan pembaruan Gemini 4 yang dimulai Google pada Oktober 2026 dengan model teks Gemini 4 Argon, dan kini giliran model audio yang diperbarui. Langkah ini menegaskan bahwa suara menjadi medan persaingan berikutnya bagi asisten AI: setelah teks dan gambar, perusahaan teknologi berlomba membuat mesin yang bisa mendengar, memahami, dan menjawab secepat manusia berbicara. Google menanamkan kedua model ini di banyak tempat sekaligus — aplikasi konsumen, layanan rapat, API pengembang, hingga perangkat yang dipakai di wajah — sehingga teknologi yang sama bisa ditemui pengguna dalam berbagai situasi.",
+      "Perlu dicatat bahwa semua angka dalam pengumuman ini berasal dari Google sendiri, dan hingga kini belum ada pengujian independen yang dipublikasikan atas kedua model tersebut. Meski begitu, arahnya jelas: perlombaan asisten suara kini bukan lagi soal siapa yang paling pintar menjawab, melainkan siapa yang paling cepat dan paling natural berbicara. Bagi pengguna Indonesia, dampaknya langsung terasa — rapat dengan mitra luar negeri bisa diterjemahkan di Google Meet, percakapan saat bepergian bisa diterjemahkan di telinga lewat Google Translate, dan Gemini akhirnya bisa berbicara dengan aksen yang terdengar familiar.",
+    ],
+  },
   {
     slug: "musk-alihkan-tesla-ke-ai-dan-robotika",
     judul:
