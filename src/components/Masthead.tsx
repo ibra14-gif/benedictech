@@ -1,41 +1,120 @@
-import Link from "next/link";
+"use client";
 
-const NAV = [
-  { label: "Beranda", href: "/" },
-  { label: "Startup", href: "/#startup" },
-  { label: "AI", href: "/#ai" },
-  { label: "Pasar", href: "/#pasar" },
-  { label: "Keamanan", href: "/#keamanan" },
-  { label: "Indonesia", href: "/#indonesia" },
-];
+import { useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { EDITOR_PICKS_DATE } from "@/lib/editorPicks";
+import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 
 const MARKET = [
-  { label: "Bitcoin", value: "~US$53.000", delta: "▼ 12% dari US$59.581" },
-  { label: "Nasdaq futures", value: "−1,9%", delta: "" },
-  { label: "Palo Alto", value: "+8%", delta: "" },
-  { label: "CrowdStrike", value: "+7%", delta: "" },
-  { label: "Cloudflare", value: "+8%", delta: "" },
+  {
+    label: "Bitcoin",
+    value: { id: "~US$53.000", en: "~$53,000" },
+    delta: { id: "▼ 12% dari US$59.581", en: "▼ 12% from $59,581" },
+  },
+  {
+    label: "Nasdaq futures",
+    value: { id: "−1,9%", en: "−1.9%" },
+    delta: { id: "", en: "" },
+  },
+  {
+    label: "Palo Alto",
+    value: { id: "+8%", en: "+8%" },
+    delta: { id: "", en: "" },
+  },
+  {
+    label: "CrowdStrike",
+    value: { id: "+7%", en: "+7%" },
+    delta: { id: "", en: "" },
+  },
+  {
+    label: "Cloudflare",
+    value: { id: "+8%", en: "+8%" },
+    delta: { id: "", en: "" },
+  },
 ];
 
+function langFromPathname(pathname: string): Lang {
+  return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "id";
+}
+
+function counterpartHref(pathname: string, target: Lang): string {
+  const current = langFromPathname(pathname);
+  if (current === target) return pathname;
+  if (target === "en") return pathname === "/" ? "/en" : `/en${pathname}`;
+  const stripped = pathname.replace(/^\/en/, "");
+  return stripped === "" ? "/" : stripped;
+}
+
 export default function Masthead() {
+  const pathname = usePathname() ?? "/";
+  const lang = langFromPathname(pathname);
+  const t = ui[lang];
+  const home = homeHref(lang);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  const sectionHref = (id: string) =>
+    lang === "en" ? `/en#${id}` : `/#${id}`;
+  const nav = [
+    { label: t.nav.home, href: home },
+    { label: t.nav.startup, href: sectionHref("startup") },
+    { label: t.nav.ai, href: sectionHref("ai") },
+    { label: t.nav.markets, href: sectionHref("pasar") },
+    { label: t.nav.security, href: sectionHref("keamanan") },
+    { label: t.nav.indonesia, href: sectionHref("indonesia") },
+  ];
+
   return (
     <header className="mx-auto w-full max-w-[1240px] px-4 pt-4 md:px-6">
-      {/* Baris tanggal */}
-      <div className="flex items-baseline justify-between border-b border-hairline pb-2 font-label text-[11px] uppercase tracking-[0.18em] text-meta">
-        <span>Jumat, 4 Desember 2026</span>
-        <span className="hidden md:inline">Edisi Harian · No. 1</span>
-        <span>Jakarta, Indonesia</span>
+      {/* Baris tanggal + toggle bahasa */}
+      <div className="flex items-baseline justify-between gap-4 border-b border-hairline pb-2 font-label text-[11px] uppercase tracking-[0.18em] text-meta">
+        <span>{translateLongDate(EDITOR_PICKS_DATE, lang)}</span>
+        <span className="hidden md:inline">{t.edition}</span>
+        <span className="flex items-baseline gap-4">
+          <span className="hidden lg:inline">Jakarta, Indonesia</span>
+          <span
+            className="flex items-center gap-1.5"
+            aria-label={lang === "en" ? "Language" : "Bahasa"}
+          >
+            <Link
+              href={counterpartHref(pathname, "id")}
+              aria-current={lang === "id" ? "true" : undefined}
+              className={
+                lang === "id"
+                  ? "font-bold text-ink underline underline-offset-4"
+                  : "hover:text-ink hover:underline hover:underline-offset-4"
+              }
+            >
+              ID
+            </Link>
+            <span aria-hidden="true">|</span>
+            <Link
+              href={counterpartHref(pathname, "en")}
+              aria-current={lang === "en" ? "true" : undefined}
+              className={
+                lang === "en"
+                  ? "font-bold text-ink underline underline-offset-4"
+                  : "hover:text-ink hover:underline hover:underline-offset-4"
+              }
+            >
+              EN
+            </Link>
+          </span>
+        </span>
       </div>
 
       {/* Nama koran */}
       <div className="pt-3 text-center">
-        <Link href="/" className="inline-block">
+        <Link href={home} className="inline-block">
           <span className="font-blackletter text-[64px] leading-none md:text-[96px]">
             Benedictech
           </span>
         </Link>
         <p className="mt-1 font-label text-[12px] uppercase tracking-[0.35em] text-ink md:text-[13px]">
-          Berita Bisnis &amp; Teknologi
+          {t.tagline}
         </p>
       </div>
 
@@ -43,9 +122,9 @@ export default function Masthead() {
 
       {/* Navigasi */}
       <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 py-3 md:gap-x-10">
-        {NAV.map((item) => (
+        {nav.map((item) => (
           <Link
-            key={item.label}
+            key={item.href}
             href={item.href}
             className="font-label text-[12px] font-semibold uppercase tracking-[0.18em] text-ink hover:underline"
           >
@@ -62,16 +141,18 @@ export default function Masthead() {
         className="flex flex-wrap items-baseline gap-x-6 gap-y-1 py-2.5 font-label text-[12px]"
       >
         <span className="font-bold uppercase tracking-[0.18em]">
-          Pasar Hari Ini
+          {t.marketsToday}
         </span>
         <span className="uppercase tracking-[0.12em] text-meta">
-          Per 4 Des 2026
+          {t.marketsAsOf}
         </span>
         {MARKET.map((m) => (
           <span key={m.label} className="whitespace-nowrap">
             <span className="text-meta">{m.label} </span>
-            <span className="font-semibold">{m.value}</span>
-            {m.delta && <span className="text-meta"> {m.delta}</span>}
+            <span className="font-semibold">{m.value[lang]}</span>
+            {m.delta[lang] && (
+              <span className="text-meta"> {m.delta[lang]}</span>
+            )}
           </span>
         ))}
       </div>
