@@ -6,52 +6,52 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Senin, 7 Desember 2026";
+export const EDITOR_PICKS_DATE = "Selasa, 8 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
-    judul: "OpenAI & Anthropic Temukan Celah Kriptografi",
+    judul: "Kesepakatan Rahasia Nvidia dengan Beijing",
     ringkasan:
-      "Dalam pernyataan bersama pada 5 Desember, OpenAI dan Anthropic mengonfirmasi model mereka yang belum dirilis menemukan kelemahan pada matematika yang melindungi internet — namun menegaskan temuan itu bukan ancaman langsung. Keduanya mempercepat migrasi ke kriptografi pascakuantum ke paruh pertama 2027.",
+      "Di hadapan anggota parlemen AS, Jensen Huang menyebut kesepakatan dengan regulator Tiongkok itu perjanjian non-publik, bukan rahasia. Ketentuan akuisisi Mellanox senilai US$6,9 miliar itu diduga membantu DeepSeek melatih model V3 dengan chip H800 dan jaringan InfiniBand.",
     kenapaPenting:
-      "Ini pengakuan langsung pertama dari dua lab AI terbesar bahwa model mereka bisa menemukan kelemahan enkripsi — dan pasar langsung bereaksi, dengan Bitcoin jatuh ke kisaran US$41.000.",
-    slug: "openai-anthropic-temukan-celah-kriptografi-internet",
+      "Kasus ini menunjukkan kontrol ekspor chip bisa diakali lewat jaringan, bukan lewat chipnya, dan menempatkan Nvidia di tengah pusaran geopolitik teknologi AS-Tiongkok.",
+    slug: "nvidia-kesepakatan-rahasia-beijing-bantu-lab-ai-tiongkok",
   },
   {
     no: 2,
-    judul: "YouTube Coret Lagu AI dari Uang Langganan",
+    judul: "Tesla-SpaceX Batal Merger",
     ringkasan:
-      "Mulai 4 Desember, lagu yang sepenuhnya dibuat AI tidak lagi mendapat bagian dari royalti langganan YouTube Premium dan YouTube Music. YouTube juga menggulirkan alat pendeteksi tiruan suara nyanyian dan label tiga tingkat untuk peran AI dalam lagu.",
+      "Dalam pengajuan ke SEC pada 7 Desember, Tesla dan SpaceX menyatakan pembicaraan merger dihentikan karena tidak sepakat soal valuasi. Gabungan senilai sekitar US$3,4 triliun itu sedianya menjadi merger terbesar dalam sejarah.",
     kenapaPenting:
-      "Platform musik terbesar di dunia akhirnya menarik garis soal uang: lagu AI boleh tayang, tetapi tidak dibayar dari langganan — dan Tidal melangkah lebih jauh dengan larangan penuh mulai 9 Desember.",
-    slug: "youtube-coret-lagu-ai-penuh-dari-pembayaran-langganan",
+      "Saham Tesla anjlok 10 hingga 12 persen setelah kabar itu, dan pasar kini tahu harga merger tersebut: Tesla harus dihargai di atas US$475 per saham.",
+    slug: "tesla-spacex-batal-merger-gagal-sepakat-valuasi",
   },
   {
     no: 3,
-    judul: "SBI Suntik US$270 Juta ke Ajaib",
+    judul: "Data 273 Juta Pengguna DoorDash Bocor",
     ringkasan:
-      "SBI Holdings menginvestasikan US$270 juta ke Ajaib untuk 20 persen saham, salah satu penggalangan dana teknologi terbesar di Indonesia sejak 2022. Kemitraan ini mengincar transaksi kripto lintas negara, termasuk kemungkinan stablecoin berbasis yen, di tengah 22,7 juta investor kripto terdaftar di bawah OJK.",
+      "Have I Been Pwned memuat 273,9 juta alamat email unik dari serangan November lalu terhadap DoorDash. Data yang dicuri mencakup nama, email, nomor telepon, dan alamat pengantaran pelanggan.",
     kenapaPenting:
-      "Investasi ini menandai fase baru ekosistem startup Indonesia: bukan lagi soal bakar uang mengejar pengguna, melainkan kepatuhan, profitabilitas, dan infrastruktur keuangan regional.",
-    slug: "sbi-holdings-suntik-us270-juta-ke-ajaib",
+      "Alamat rumah tidak bisa direset seperti kata sandi, dan serangan yang disebut berbantuan AI ini menjadi contoh terbesar sejauh ini tentang ancaman baru di dunia keamanan siber.",
+    slug: "doordash-bobol-data-273-juta-pengguna-termasuk-alamat-rumah",
   },
   {
     no: 4,
-    judul: "Gedung Putih Beri Tenggat Audit AI",
+    judul: "Huang Akui Chip Nvidia Diselundupkan",
     ringkasan:
-      "Gugus tugas AI Gedung Putih menetapkan tenggat bagi enam lab terbesar — SpaceX, Google, Meta, Nvidia, OpenAI, dan Anthropic — untuk membentuk tim keamanan internal dan menunjuk auditor eksternal paling lambat 31 Desember 2026, disusul komite kepatuhan dewan pada 31 Januari 2027.",
+      "Di bawah sumpah di hadapan Senat AS, CEO Nvidia Jensen Huang mengakui komputer berisi chip Nvidia telah diselundupkan ke Tiongkok, pembalikan dari bantahannya selama ini. Megaspeed, yang diduga membeli chip senilai lebih dari US$4,6 miliar, kini diselidiki Departemen Kehakiman.",
     kenapaPenting:
-      "Ini tenggat konkret pertama bagi pakta keamanan AI sukarela — dan karena pakta itu tidak mengikat, publik kini punya tanggal untuk menilai apakah perusahaan-perusahaan itu menepati janji.",
-    slug: "gedung-putih-tetapkan-tenggat-audit-keamanan-ai-enam-lab",
+      "Sidang yang berlangsung lebih dari tiga jam itu mengubah pengawasan ekspor chip dari persoalan dagang menjadi persoalan keamanan nasional.",
+    slug: "jensen-huang-akui-chip-nvidia-diselundupkan-ke-tiongkok",
   },
   {
     no: 5,
-    judul: "MiniMax M4 Berlari di Atas Chip Huawei",
+    judul: "Musk Alihkan Tesla ke AI dan Robotika",
     ringkasan:
-      "MiniMax meluncurkan M4, model 2,74 triliun parameter yang dirancang untuk chip Huawei Ascend 950DT. Sahamnya melonjak hingga 42 persen dalam perdagangan intraday dan ditutup naik 17,19 persen di Hong Kong pada 4 Desember.",
+      "Pemegang saham Tesla menyetujui paket kompensasi US$158,4 miliar untuk Elon Musk, sementara pembicaraan merger Tesla-SpaceX yang berpotensi membentuk raksasa US$3,5 triliun terus berjalan. Tesla juga menghentikan produksi Model S dan Model X.",
     kenapaPenting:
-      "M4 menunjukkan Tiongkok kini membangun model AI yang memang dirancang untuk chip dalam negeri — jawaban langsung atas pembatasan ekspor chip Amerika.",
-    slug: "minimax-m4-model-ai-terbesar-tiongkok-chip-huawei",
+      "Andai terwujud, merger itu akan menjadi salah satu yang terbesar dalam sejarah teknologi, dan menandai peralihan resmi Tesla dari perusahaan mobil menjadi perusahaan AI dan robotika.",
+    slug: "musk-alihkan-tesla-ke-ai-dan-robotika",
   },
 ];

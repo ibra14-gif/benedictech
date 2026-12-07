@@ -11,9 +11,98 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Senin, 7 Desember 2026";
+export const SEED_DATE = "Selasa, 8 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "nvidia-kesepakatan-rahasia-beijing-bantu-lab-ai-tiongkok",
+    judul: "Kesepakatan Rahasia Nvidia dengan Beijing Diduga Bantu Lab AI Tiongkok Kejar Ketertinggalan",
+    dek: "Saat dicecar anggota parlemen AS pekan lalu, CEO Nvidia Jensen Huang menyebut kesepakatan itu bukan rahasia melainkan perjanjian non-publik. Laporan CBS News dan TechCrunch mengaitkannya dengan akuisisi Mellanox senilai US$6,9 miliar, dan dengan cara DeepSeek melatih model V3-nya.",
+    kategori: "AI",
+    sumber: "TechCrunch",
+    tanggal: "8 Des 2026",
+    urlSumber:
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    gambar:
+      "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg",
+    kreditGambar: "Wikimedia Commons",
+    isi: [
+      "Saat dicecar anggota parlemen Amerika Serikat pekan lalu, CEO Nvidia Jensen Huang menjelaskan bahwa kesepakatan tersembunyi antara perusahaannya dan pemerintah Tiongkok bukanlah sebuah rahasia, melainkan perjanjian non-publik. Kini perjanjian itu menjadi sorotan baru, karena diduga berkaitan dengan kemungkinan pelanggaran kontrol ekspor oleh perancang chip terbesar di dunia tersebut.",
+      "Akar persoalannya bermula pada 2019, ketika Nvidia ingin membeli Mellanox, perusahaan Israel yang membuat peralatan jaringan supercepat untuk menghubungkan server GPU dalam sebuah standar bernama InfiniBand. Setelah bertahun-tahun memakai peralatan itu di produk-produknya, Nvidia memutuskan mengakuisisi Mellanox dalam kesepakatan senilai US$6,9 miliar.",
+      "Regulator antimonopoli Tiongkok tidak akan menyetujui kesepakatan itu kecuali Nvidia menyetujui sejumlah ketentuan non-publik yang dirancang agar perusahaan-perusahaan Tiongkok tetap bisa mengakses teknologi tersebut. Salah satu ketentuan itu menyatakan teknologi kritis Mellanox tidak akan dipindahkan ke Amerika Serikat, tempat regulator AS mungkin bisa mencegah ekspor teknologi jaringannya ke luar negeri.",
+      "Kesepakatan itu menjadi penting bagi DeepSeek, laboratorium AI Tiongkok yang pada 2024 membangun pesaing ChatGPT. Ketika model V3 mereka dirilis, momen itu menjadi tonggak besar dalam evolusi model berbobot terbuka, dan peneliti Andrej Karpathy menyebutnya sebagai model kelas frontier yang dilatih dengan anggaran yang sangat kecil.",
+      "Kemampuan DeepSeek itu lahir dari keterbatasan. Laboratorium tersebut melatih modelnya dengan biaya kurang dari US$6 juta, memakai chip Nvidia H800, versi H100 yang disetujui untuk diekspor dengan tautan komunikasi yang lebih lambat. Bahkan chip yang sudah diperlemah itu pun dilarang diekspor ke Tiongkok sejak 2023.",
+      "Dalam laporan teknis tentang cara mereka membangun DeepSeek V3, para peneliti menjelaskan bagaimana mereka mengonfigurasi sistem jaringan InfiniBand untuk mengimbangi kekurangan bandwidth antar-GPU pada chip H800. Untuk mengimbanginya, setiap node dilengkapi delapan NIC InfiniBand 400G CX7, yang meningkatkan kemampuan scale-out untuk mengurangi defisit bandwidth, tulis mereka.",
+      "Rilis V3 pada akhir 2024 itu mengguncang asumsi industri AI. Selama ini laboratorium Barat menganggap model kelas frontier hanya bisa dibangun dengan chip paling canggih dan anggaran besar; DeepSeek menunjukkan model terbuka yang sebanding bisa dilatih dengan biaya kurang dari US$6 juta. Penilaian Karpathy itu banyak dikutip, dan memicu penilaian ulang di seluruh Silicon Valley tentang seberapa besar keunggulan perangkat keras Amerika sebenarnya.",
+      "Dengan kata lain, teknologi Mellanox yang tidak dibatasi itu tampaknya memungkinkan laboratorium Tiongkok mengakali pembatasan penjualan chip Nvidia. CBS News pertama kali melaporkan kaitan antara kesepakatan Mellanox dan penggunaan teknologi InfiniBand oleh DeepSeek, sementara Nvidia belum menanggapi permintaan komentar dari TechCrunch.",
+      "Namun kesepakatan Mellanox bukan satu-satunya celah dalam rezim kontrol ekspor chip Amerika. Hingga bulan lalu, laboratorium Tiongkok masih bisa mengakses chip AS paling canggih dari jarak jauh, lewat pusat data yang dibangun di Asia Tenggara, khususnya Malaysia. Laporan lain juga menyebut GPU Nvidia canggih mungkin dialihkan dari pembeli yang tampak sah ke pusat data di Tiongkok.",
+      "Satu analisis terhadap model-model open-weight Tiongkok terdepan yang diterbitkan bulan lalu menemukan sebagian besar model itu memiliki ciri yang konsisten dengan setidaknya sebagian pelatihan memakai chip canggih Nvidia GB200. Temuan itu memperkuat dugaan bahwa pembatasan ekspor selama ini bocor dari banyak arah sekaligus.",
+      "Sorotan terhadap Huang datang beruntun. Pada Kamis, 3 Desember, ia mengakui di bawah sumpah di hadapan Senat AS bahwa komputer berisi chip Nvidia telah diselundupkan ke Tiongkok, sebuah pengakuan yang menjadi berita utama Benedictech pada 6 Desember. Jaksa Agung AS Todd Blanche menilai Nvidia tidak melakukan kejahatan, menurut laporan TechCrunch pada 7 Desember.",
+      "Sidang itu sendiri berlangsung lebih dari tiga jam, dengan senator dari kedua partai mengecam Huang. Sebelumnya, pada Kamis, 3 Desember, Huang sudah bersaksi di hadapan Komite Perbankan Senat, tempat ia mengakui penyelundupan chip Nvidia ke Tiongkok. Dua penampilan di Capitol Hill dalam sepekan itu menandai perubahan nada Washington terhadap Nvidia: dari mitra industri yang dibanggakan menjadi perusahaan yang diawasi ketat.",
+      "Bagi Washington, pelajaran dari kasus ini bersifat teknis sekaligus politis. Kontrol ekspor yang menargetkan kinerja tiap GPU ternyata bisa diakali lewat jaringan: menggabungkan banyak chip yang lebih lemah menjadi satu klaster besar sangat bergantung pada teknologi interkoneksi, dan justru teknologi itulah yang dibiarkan mengalir lewat kesepakatan 2019.",
+      "Bagi Nvidia, taruhannya tidak kecil: setiap pembatasan baru atas teknologi jaringan akan menyentuh lini produk yang selama ini dijual tanpa batasan serupa, dan sorotan Kongres terhadap kesepakatan 2019 itu menunjukkan betapa sulitnya memisahkan bisnis dan geopolitik.",
+      "Yang belum terjawab adalah sejauh mana pemerintah AS akan bertindak. Nvidia belum memberikan komentar, dan belum ada dakwaan apa pun yang diumumkan. Namun dengan kesepakatan Mellanox kini terbuka, pertanyaan yang dihadapi Huang bukan lagi apakah perusahaannya melanggar aturan, melainkan apakah aturan itu sejak awal memang bisa ditegakkan.",
+    ],
+  },
+  {
+    slug: "tesla-spacex-batal-merger-gagal-sepakat-valuasi",
+    judul: "Tesla dan SpaceX Batal Merger, Gagal Sepakat soal Valuasi",
+    dek: "Dalam pengajuan terpisah ke SEC pada Senin, 7 Desember, kedua perusahaan Elon Musk itu menyatakan pembicaraan merger dihentikan karena tidak mencapai kesepakatan soal harga. Andai jadi, merger itu akan menjadi yang terbesar dalam sejarah, senilai sekitar US$3,4 triliun.",
+    kategori: "Bisnis",
+    sumber: "TechCrunch",
+    tanggal: "8 Des 2026",
+    urlSumber:
+      "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/CRS-9_mission_%2828348649546%29.jpg/1280px-CRS-9_mission_%2828348649546%29.jpg",
+    kreditGambar: "Wikimedia Commons",
+    isi: [
+      "Tesla dan SpaceX membatalkan pembicaraan merger pada Senin, 7 Desember 2026, setelah kedua perusahaan yang dipimpin Elon Musk itu gagal mencapai kesepakatan mengenai valuasi. Dalam pengajuan terpisah ke regulator sekuritas AS, keduanya menyatakan pembicaraan dihentikan dan komite khusus yang dibentuk untuk menilai merger itu dibubarkan.",
+      "Tesla menulis dalam pengajuannya ke Securities and Exchange Commission (SEC) bahwa komite khusus kedua perusahaan telah bernegosiasi mengenai ketentuan kombinasi bisnis yang potensial, namun tidak dapat mencapai kesepakatan mengenai ketentuan itu, termasuk antara lain soal valuasi. SpaceX menyampaikan pernyataan serupa, bahwa para pihak tidak dapat mencapai kesepakatan soal harga dan ketentuan lainnya.",
+      "Komite khusus itu dibentuk pada Oktober lalu, dan Musk sendiri yang mengatakan komite tersebut dimaksudkan untuk mengeluarkannya dari pembicaraan antara dewan kedua perusahaan. Musk memang harus mengundurkan diri dari negosiasi karena konflik kepentingan: ia adalah CEO kedua perusahaan sekaligus, sehingga tidak bisa duduk di kedua sisi meja perundingan.",
+      "Andai kesepakatan itu tercapai, merger tersebut akan menjadi yang terbesar dalam sejarah korporasi. SpaceX bernilai sekitar US$1,8 triliun, sementara Tesla sekitar US$1,62 triliun; gabungan keduanya akan membentuk perusahaan senilai sekitar US$3,4 triliun, terbesar ketiga di dunia setelah Apple dan Alphabet.",
+      "Pasar langsung bereaksi. Saham Tesla anjlok sekitar 10 hingga 12 persen pada Senin pagi, ke kisaran US$367 per saham, sementara saham SpaceX turun sekitar 1 persen ke US$130,64. Penurunan Tesla mencerminkan kekecewaan investor yang selama ini mengharapkan merger itu benar-benar terjadi.",
+      "Persoalan harga memang sejak awal menjadi batu sandungan. Analis Yorkville Ives, Dan Ives, menyebut batalnya merger ini sebagai sebuah kejutan, dan menilai Tesla harus dihargai di atas US$475 per saham agar kesepakatan itu layak. Angka itu berarti premi hampir 16 persen di atas harga penutupan Tesla pada Jumat, sekitar US$411, dan para investor serta penasihat meyakini premi sekitar 20 persen atau lebih dibutuhkan untuk mendapatkan dukungan yang cukup.",
+      "Sulitnya menyepakati valuasi juga terlihat dari angka-angka kedua perusahaan. Tesla diperdagangkan pada 452 kali laba setahun terakhirnya, jauh di atas rata-rata S&P 500 yang berada di 23 kali laba. Sementara itu, margin operasi SpaceX pada kuartal III lebih dari tujuh kali lipat margin Tesla, yang pendapatannya pada kuartal itu sebesar US$28,05 miliar dan praktis tidak berubah dari tahun sebelumnya.",
+      "Struktur kepemilikan Musk menambah rumit negosiasi. Ia hanya mengendalikan 20 persen hak suara Tesla, tetapi menguasai 80 persen suara SpaceX. Pemegang saham Tesla pun mungkin tidak menyetujui merger yang mereka anggap meremehkan nilai saham mereka, sementara investor SpaceX mempertanyakan apakah manfaat penggabungan sepadan dengan biaya raksasanya.",
+      "Di balik angka-angka itu, merger ini sebenarnya soal arah masa depan kedua perusahaan. Musk memosisikan keduanya sebagai pemain besar AI: gabungan itu akan menyatukan bisnis AI, roket, semikonduktor, infrastruktur cloud, pusat data, dan telekomunikasi SpaceX dengan manufaktur otomotif, jaringan Supercharger, teknologi kendaraan otonom, robotika, dan energi Tesla.",
+      "Bagi Tesla, merger itu bukan sekadar soal ukuran perusahaan. Rencana robot humanoid Optimus dan layanan robotaxi Tesla berjalan di atas daya komputasi AI, dan kesepakatan dengan SpaceX akan menempatkan lebih banyak daya komputasi itu di bawah satu atap. Tanpa merger, Tesla harus membangun atau membeli daya komputasi itu sendiri, di tengah persaingan merebut chip dan talenta AI yang semakin ketat.",
+      "Musk sendiri sempat berupaya mendorong merger itu selesai sebelum Natal, menurut laporan CNBC. Namun Ives menilai harga selalu menjadi masalah, dan meski ia masih percaya kesepakatan itu bisa terjadi suatu hari nanti, untuk saat ini jelas batal. Analis RBC Capital, Tom Narayan, melihat sisi baiknya: hasil ini menunjukkan pemegang saham dan dewan Tesla yakin saham itu bernilai premi yang signifikan.",
+      "Batalnya merger ini juga menjadi kelanjutan dari kabar pekan lalu, ketika pemegang saham Tesla menyetujui paket kompensasi senilai US$158,4 miliar untuk Musk, sementara Tesla menghentikan produksi Model S dan Model X. Musk mengarahkan Tesla ke babak baru kecerdasan buatan dan robotika, dan merger dengan SpaceX sedianya menjadi langkah terbesar dalam arah itu.",
+      "SpaceX sendiri relatif tidak terguncang. Sahamnya hanya turun sekitar 1 persen, dan dalam pengajuannya perusahaan itu menyatakan akan terus fokus menjalankan strategi dan misi mandirinya. Dengan margin operasi kuartal III yang lebih dari tujuh kali lipat margin Tesla, SpaceX kemungkinan akan menjadi mitra senior dalam kesepakatan apa pun, dan Tesla menjadi mitra junior.",
+      "Untuk saat ini, kedua perusahaan tetap berjalan sendiri-sendiri. SpaceX menyatakan akan terus fokus menjalankan strategi dan misi mandirinya, sementara Tesla harus membuktikan bahwa taruhan AI dan robotikanya bisa berdiri tanpa payung raksasa SpaceX. Pintu merger itu belum tertutup rapat, tetapi untuk pertama kalinya pasar tahu harganya: lebih dari US$475 per saham Tesla, atau tidak sama sekali.",
+    ],
+  },
+  {
+    slug: "doordash-bobol-data-273-juta-pengguna-termasuk-alamat-rumah",
+    judul: "Data 273 Juta Pengguna DoorDash Bocor, Termasuk Alamat Rumah Mereka",
+    dek: "Layanan pemberitahuan kebocoran Have I Been Pwned memuat 273,9 juta alamat email unik dari serangan November lalu. Data yang dicuri mencakup nama, email, nomor telepon, dan alamat pengantaran, yang bagi kebanyakan orang berarti alamat rumah.",
+    kategori: "Keamanan",
+    sumber: "TechCrunch",
+    tanggal: "8 Des 2026",
+    urlSumber:
+      "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Fast_Food_Delivery_Men_%2850175567776%29.jpg/1280px-Fast_Food_Delivery_Men_%2850175567776%29.jpg",
+    kreditGambar: "Wikimedia Commons",
+    isi: [
+      "Kebocoran data DoorDash ternyata jauh lebih besar dari perkiraan semula. Layanan pemberitahuan kebocoran Have I Been Pwned (HIBP) memuat sekitar 273,9 juta alamat email unik dari serangan yang dialami perusahaan pesan-antar makanan itu pada November lalu, dan angka itu diumumkan pada Senin, 7 Desember 2026.",
+      "Data yang dicuri mencakup nama, alamat email, nomor telepon, serta lokasi dan alamat pengantaran pelanggan. Bagi kebanyakan orang, alamat pengantaran itu adalah alamat rumah atau kantor mereka, sehingga kebocoran ini dinilai sangat sensitif: alamat rumah bukan informasi yang bisa diganti seperti kata sandi.",
+      "Menurut HIBP, yang dijalankan peneliti keamanan Troy Hunt, layanan itu memperoleh salinan data curian dari serangan pada November tersebut. DoorDash pertama kali mengumumkan serangan itu lewat halaman pusat bantuan, dan menyebut penyerang menggunakan perkakas AI untuk mengakses informasi pengguna dengan mengeksploitasi kerentanan yang tidak dijelaskan secara rinci.",
+      "Serangan itu berlangsung selama lebih dari sebulan. Menurut laporan sebelumnya, para penyerang telah mengintai sistem DoorDash sejak 22 Oktober hingga 25 November 2026. DoorDash menyatakan mendeteksi akses tak sah itu pada November, lalu memblokir penyerang dan memperbaiki sistem yang terdampak, sebelum mengungkapkannya ke publik sekitar 3-4 Desember.",
+      "Kelompok yang menamakan diri The Cabal mengklaim bertanggung jawab atas serangan tersebut. Kelompok itu merilis sampel berisi 6,9 juta baris data konsumen dan mengklaim sampel itu bagian dari korpus lebih dari 300 juta baris. HIBP kemudian menerima koleksi 274 juta alamat email unik yang diduga berasal dari serangan itu.",
+      "Have I Been Pwned memuat dataset itu pada 7 Desember, dan mencatat tanggal kebocoran pada Oktober 2026. Layanan itu memperoleh salinan data yang diduga berasal dari serangan tersebut setelah kelompok The Cabal merilis sampelnya. DoorDash sendiri belum mengonfirmasi angka HIBP, dan ketika ditanya apakah perusahaan itu membantah angka tersebut, seorang juru bicara tidak menjawab.",
+      "Dari 273,9 juta alamat email itu, 56 persen sudah ada di basis data HIBP dari kebocoran-kebocoran sebelumnya, yang berarti sekitar 120 juta alamat merupakan tambahan baru bagi layanan tersebut. Angka itu menunjukkan betapa luasnya jangkauan serangan ini, bahkan di antara layanan yang sudah terbiasa mencatat kebocoran besar.",
+      "Jumlah itu terlihat janggal jika dibandingkan dengan skala bisnis DoorDash, yang hanya memiliki sekitar 56 juta pelanggan reguler. Penjelasannya: angka HIBP menghitung alamat email unik, bukan jumlah korban perorangan, dan bisa mencakup akun lama atau tidak aktif. DoorDash sendiri belum mengonfirmasi jumlah korban dan hanya menyebut yang terdampak adalah sebagian pelanggan dan kurir yang disebut Dasher.",
+      "Ada kabar baik yang terbatas: menurut DoorDash, kata sandi, data kartu pembayaran, nomor identitas yang dikeluarkan pemerintah, dan informasi surat izin mengemudi tidak ikut diakses. Data yang bocor sebagian besar adalah data kontak dan pengantaran, bukan kredensial keuangan.",
+      "DoorDash menyatakan telah menutup akses tak sah dan memperbaiki sistem yang terdampak, tetapi perusahaan itu tidak menjelaskan kerentanan apa yang dieksploitasi atau bagaimana perkakas AI dipakai dalam serangan tersebut. Tanpa rincian itu, pengguna dan perusahaan lain sulit menilai apakah serangan serupa bisa menimpa mereka.",
+      "Meski begitu, kombinasi nama, email, nomor telepon, dan alamat rumah membuat data ini sangat berguna bagi penipu. Pesan phishing yang menyebut nama dan alamat asli korban jauh lebih meyakinkan daripada pesan massal biasa, dan nomor telepon yang bocor bisa dipakai untuk membajak proses pemulihan akun di layanan lain.",
+      "Risiko lain datang dari nomor telepon. Nomor telepon kini menjadi kanal pemulihan untuk belasan akun lain, dan nomor yang melekat pada nama membuat setiap pesan teks berikutnya lebih meyakinkan. Bagi korban, langkah paling praktis adalah mengaktifkan autentikasi dua faktor di akun-akun penting dan tidak mengklik tautan dari pesan yang mengaku dari DoorDash.",
+      "Ini bukan kebocoran pertama DoorDash. Pada 2019, perusahaan itu mengungkapkan insiden yang mencuri 4,9 juta catatan milik pelanggan, pekerja, dan merchant, dan pengungkapannya dilakukan hampir setahun setelah kejadian. Kali ini skalanya lebih dari 50 kali lipat, tetapi datanya beredar hanya dalam hitungan minggu setelah serangan.",
+      "Bagi pengguna, langkah yang disarankan adalah memeriksa alamat email mereka di Have I Been Pwned dan mewaspadai pesan yang tidak diminta: notifikasi pengantaran palsu, tawaran pengembalian dana, dan permintaan verifikasi akun. DoorDash menyatakan akses tak sah sudah ditutup dan sistem yang terdampak sudah diperbaiki, tetapi data yang sudah beredar tidak bisa ditarik kembali.",
+      "Kasus ini juga menjadi penanda zaman: serangan berbantuan AI kini menjadi cara kerja yang nyata. TechCrunch mencatat perkakas penetrasi sumber terbuka yang memakai model AI untuk memburu kerentanan semakin umum tahun ini, dan DoorDash menjadi contoh paling besar sejauh ini tentang apa yang bisa dilakukan perkakas semacam itu ketika menemukan celah.",
+    ],
+  },
   {
     slug: "openai-anthropic-temukan-celah-kriptografi-internet",
     judul: "OpenAI dan Anthropic Akui Model AI Mereka Temukan Celah di Kriptografi Internet",
