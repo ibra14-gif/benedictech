@@ -67,7 +67,39 @@ export default function Masthead() {
     { label: t.nav.indonesia, href: sectionHref("indonesia") },
   ];
 
+  const langToggle = (
+    <span
+      className="flex items-center gap-1.5 font-label text-[11px] uppercase tracking-[0.18em] text-meta"
+      aria-label={lang === "en" ? "Language" : "Bahasa"}
+    >
+      <Link
+        href={counterpartHref(pathname, "id")}
+        aria-current={lang === "id" ? "true" : undefined}
+        className={
+          lang === "id"
+            ? "font-bold text-ink underline underline-offset-4"
+            : "hover:text-ink hover:underline hover:underline-offset-4"
+        }
+      >
+        ID
+      </Link>
+      <span aria-hidden="true">|</span>
+      <Link
+        href={counterpartHref(pathname, "en")}
+        aria-current={lang === "en" ? "true" : undefined}
+        className={
+          lang === "en"
+            ? "font-bold text-ink underline underline-offset-4"
+            : "hover:text-ink hover:underline hover:underline-offset-4"
+        }
+      >
+        EN
+      </Link>
+    </span>
+  );
+
   return (
+    <>
     <header className="mx-auto w-full max-w-[1240px] px-4 pt-4 md:px-6">
       {/* Baris tanggal + toggle bahasa */}
       <div className="flex items-baseline justify-between gap-4 border-b border-hairline pb-2 font-label text-[11px] uppercase tracking-[0.18em] text-meta">
@@ -75,34 +107,7 @@ export default function Masthead() {
         <span className="hidden md:inline">{t.edition}</span>
         <span className="flex items-baseline gap-4">
           <span className="hidden lg:inline">Jakarta, Indonesia</span>
-          <span
-            className="flex items-center gap-1.5"
-            aria-label={lang === "en" ? "Language" : "Bahasa"}
-          >
-            <Link
-              href={counterpartHref(pathname, "id")}
-              aria-current={lang === "id" ? "true" : undefined}
-              className={
-                lang === "id"
-                  ? "font-bold text-ink underline underline-offset-4"
-                  : "hover:text-ink hover:underline hover:underline-offset-4"
-              }
-            >
-              ID
-            </Link>
-            <span aria-hidden="true">|</span>
-            <Link
-              href={counterpartHref(pathname, "en")}
-              aria-current={lang === "en" ? "true" : undefined}
-              className={
-                lang === "en"
-                  ? "font-bold text-ink underline underline-offset-4"
-                  : "hover:text-ink hover:underline hover:underline-offset-4"
-              }
-            >
-              EN
-            </Link>
-          </span>
+          {langToggle}
         </span>
       </div>
 
@@ -119,21 +124,27 @@ export default function Masthead() {
       </div>
 
       <div className="rule-double mt-4" />
+    </header>
 
-      {/* Navigasi */}
-      <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 py-3 md:gap-x-10">
-        {nav.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            className="font-label text-[12px] font-semibold uppercase tracking-[0.18em] text-ink hover:underline"
-          >
-            {item.label}
-          </Link>
-        ))}
-      </nav>
+    {/* Navigasi sticky: menu topik + toggle bahasa tetap terlihat saat scroll */}
+    <div className="sticky top-0 z-40 border-b border-ink bg-paper/95 shadow-[0_1px_0_rgba(18,18,18,0.08)] backdrop-blur">
+      <div className="mx-auto flex w-full max-w-[1240px] items-center gap-4 px-4 md:px-6">
+        <nav className="flex flex-1 flex-wrap items-center justify-center gap-x-6 gap-y-1 py-3 md:gap-x-10">
+          {nav.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="font-label text-[12px] font-semibold uppercase tracking-[0.18em] text-ink hover:underline"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+        <div className="shrink-0">{langToggle}</div>
+      </div>
+    </div>
 
-      <div className="rule-single" />
+    <div className="mx-auto w-full max-w-[1240px] px-4 md:px-6">
 
       {/* Strip pasar */}
       <div
@@ -158,6 +169,7 @@ export default function Masthead() {
       </div>
 
       <div className="rule-double" />
-    </header>
+    </div>
+    </>
   );
 }
