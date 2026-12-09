@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { EDITOR_PICKS_DATE } from "@/lib/editorPicks";
@@ -55,6 +55,19 @@ export default function Masthead() {
   useEffect(() => {
     document.documentElement.lang = lang;
   }, [lang]);
+
+  // Menu di tengah saat tampilan awal; bergeser ke kiri begitu bar sticky menempel.
+  const barRef = useRef<HTMLDivElement>(null);
+  const [stuck, setStuck] = useState(false);
+  useEffect(() => {
+    const onScroll = () => {
+      const el = barRef.current;
+      if (el) setStuck(el.getBoundingClientRect().top <= 0 && window.scrollY > 0);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const sectionHref = (id: string) =>
     lang === "en" ? `/en#${id}` : `/#${id}`;
@@ -124,9 +137,13 @@ export default function Masthead() {
     </header>
 
     {/* Navigasi sticky: menu topik + toggle bahasa tetap terlihat saat scroll */}
-    <div className="sticky top-0 z-40 border-b border-ink bg-paper/95 shadow-[0_1px_0_rgba(18,18,18,0.08)] backdrop-blur">
+    <div ref={barRef} className="sticky top-0 z-40 border-b border-ink bg-paper/95 shadow-[0_1px_0_rgba(18,18,18,0.08)] backdrop-blur">
       <div className="mx-auto flex w-full max-w-[1240px] items-center gap-4 px-4 md:px-6">
-        <nav className="flex flex-1 flex-wrap items-center justify-start gap-x-6 gap-y-1 py-3 md:gap-x-10">
+        <nav
+          className={`flex flex-1 flex-wrap items-center gap-x-6 gap-y-1 py-3 transition-all duration-300 md:gap-x-10 ${
+            stuck ? "justify-start" : "justify-center"
+          }`}
+        >
           {nav.map((item) => (
             <Link
               key={item.href}
