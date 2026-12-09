@@ -105,10 +105,7 @@ export default function Masthead() {
       <div className="flex items-baseline justify-between gap-4 border-b border-hairline pb-2 font-label text-[11px] uppercase tracking-[0.18em] text-meta">
         <span>{translateLongDate(EDITOR_PICKS_DATE, lang)}</span>
         <span className="hidden md:inline">{t.edition}</span>
-        <span className="flex items-baseline gap-4">
-          <span className="hidden lg:inline">Jakarta, Indonesia</span>
-          {langToggle}
-        </span>
+        <span className="hidden lg:inline">Jakarta, Indonesia</span>
       </div>
 
       {/* Nama koran */}
