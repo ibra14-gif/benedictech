@@ -126,7 +126,7 @@ export default function Masthead() {
     {/* Navigasi sticky: menu topik + toggle bahasa tetap terlihat saat scroll */}
     <div className="sticky top-0 z-40 border-b border-ink bg-paper/95 shadow-[0_1px_0_rgba(18,18,18,0.08)] backdrop-blur">
       <div className="mx-auto flex w-full max-w-[1240px] items-center gap-4 px-4 md:px-6">
-        <nav className="flex flex-1 flex-wrap items-center justify-center gap-x-6 gap-y-1 py-3 md:gap-x-10">
+        <nav className="flex flex-1 flex-wrap items-center justify-start gap-x-6 gap-y-1 py-3 md:gap-x-10">
           {nav.map((item) => (
             <Link
               key={item.href}
