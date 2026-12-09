@@ -6,11 +6,38 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Rabu, 9 Desember 2026";
+export const EDITOR_PICKS_DATE = "Kamis, 10 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
+    judul: "Gemini Minis Punya Email Sendiri",
+    ringkasan:
+      "Google memperluas agen Gemini untuk bisnis ke seluruh dunia dan meluncurkan minis, subagen khusus di Workspace. Minis tim punya akun, email, dan Drive sendiri, dan administrator kini bisa memilih model Claude serta, pekan depan, model OpenAI.",
+    kenapaPenting:
+      "Agen AI mulai diperlakukan seperti rekan kerja dengan identitas dan izin sendiri, bukan sekadar fitur chat, dan Google kini menjual platformnya dengan model para pesaing di dalamnya.",
+    slug: "google-luncurkan-gemini-minis-agen-kerja-punya-email-sendiri",
+  },
+  {
+    no: 2,
+    judul: "Exa Valuasi US$7 Miliar dalam Tujuh Bulan",
+    ringkasan:
+      "Exa Labs meraih Seri D US$500 juta yang dipimpin Menlo Ventures pada valuasi US$7 miliar, tujuh bulan setelah Seri C US$250 juta pada valuasi US$2,2 miliar. Perusahaan mengklaim lebih dari satu juta pengembang dan 8.000 perusahaan sebagai pengguna.",
+    kenapaPenting:
+      "Mesin pencari untuk agen, bukan untuk manusia, menjadi lapisan infrastruktur yang mahal karena agen membutuhkan data yang tepat dan mutakhir untuk mengerjakan tugas nyata.",
+    slug: "exa-raih-us500-juta-valuasi-us7-miliar-untuk-pencarian-agen-ai",
+  },
+  {
+    no: 3,
+    judul: "Telkomsigma Lepas 70 Persen Collega",
+    ringkasan:
+      "Telkomsigma menandatangani perjanjian bersyarat pada 8 Desember 2026 untuk mendivestasikan seluruh 70 persen sahamnya di Collega kepada Vela Indonesia, entitas anak Vela Software. Penyelesaian masih bergantung pada persyaratan perjanjian dan nilai transaksi belum diumumkan.",
+    kenapaPenting:
+      "TelkomGroup makin memusatkan sumber daya pada telekomunikasi dan infrastruktur digital, sementara perangkat lunak perbankan Collega berpindah ke pemilik spesialis.",
+    slug: "telkomsigma-lepas-70-persen-saham-collega-ke-vela-software",
+  },
+  {
+    no: 4,
     judul: "Nano Banana 3 Pecah Gambar Jadi Layer",
     ringkasan:
       "Model gambar terbaru Google bisa mengisolasi objek dengan ketukan, memisahkan gambar datar menjadi layer latar, objek, dan teks, serta membuat latar transparan. Pengguna telah menghasilkan lebih dari 50 miliar gambar dengan model Nano Banana.",
@@ -19,39 +46,12 @@ export const editorPicks: EditorPick[] = [
     slug: "google-nano-banana-3-bisa-pecah-gambar-jadi-layer",
   },
   {
-    no: 2,
+    no: 5,
     judul: "Canva Luncurkan Cora setelah PHK 22 Persen",
     ringkasan:
       "Asisten AI baru Canva bekerja di seluruh platform dan disebut memangkas biaya AI hingga 90 persen, setelah restrukturisasi berdampak pada 1.271 orang dan pertumbuhan melambat pertama kalinya dalam satu dekade.",
     kenapaPenting:
       "Cora adalah taruhan bahwa AI desain masa depan adalah model khusus yang jauh lebih murah, bukan model frontier termahal, di hadapan lebih dari 250 juta pengguna.",
     slug: "canva-luncurkan-cora-setelah-phk-22-persen-karyawan",
-  },
-  {
-    no: 3,
-    judul: "NYT Gugat SpaceXAI soal Latihan Grok",
-    ringkasan:
-      "Gugatan 41 halaman menuduh unit AI Elon Musk memakai jutaan karya berhak cipta Times tanpa izin dan Grok mengulang artikel berbayar, termasuk teks lengkap artikel The Athletic.",
-    kenapaPenting:
-      "Kasus ini menguji apakah jurnalisme menjadi bahan baku gratis bagi AI atau sumber daya yang harus dilisensikan, seperti perjanjian Times dengan Amazon.",
-    slug: "new-york-times-gugat-spacexai-soal-latihan-grok",
-  },
-  {
-    no: 4,
-    judul: "Kesepakatan Rahasia Nvidia dengan Beijing",
-    ringkasan:
-      "Di hadapan anggota parlemen AS, Jensen Huang menyebut kesepakatan dengan regulator Tiongkok itu perjanjian non-publik, bukan rahasia. Ketentuan akuisisi Mellanox senilai US$6,9 miliar itu diduga membantu DeepSeek melatih model V3 dengan chip H800 dan jaringan InfiniBand.",
-    kenapaPenting:
-      "Kasus ini menunjukkan kontrol ekspor chip bisa diakali lewat jaringan, bukan lewat chipnya, dan menempatkan Nvidia di tengah pusaran geopolitik teknologi AS-Tiongkok.",
-    slug: "nvidia-kesepakatan-rahasia-beijing-bantu-lab-ai-tiongkok",
-  },
-  {
-    no: 5,
-    judul: "Tesla-SpaceX Batal Merger",
-    ringkasan:
-      "Dalam pengajuan ke SEC pada 7 Desember, Tesla dan SpaceX menyatakan pembicaraan merger dihentikan karena tidak sepakat soal valuasi. Gabungan senilai sekitar US$3,4 triliun itu sedianya menjadi merger terbesar dalam sejarah.",
-    kenapaPenting:
-      "Saham Tesla anjlok 10 hingga 12 persen setelah kabar itu, dan pasar kini tahu harga merger tersebut: Tesla harus dihargai di atas US$475 per saham.",
-    slug: "tesla-spacex-batal-merger-gagal-sepakat-valuasi",
   },
 ];
