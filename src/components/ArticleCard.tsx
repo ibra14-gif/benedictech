@@ -55,7 +55,7 @@ function ArticleImage({
         alt={local.judul}
         loading="lazy"
         referrerPolicy="no-referrer"
-        className={`w-full object-cover ${ratio}`}
+        className={`w-full object-cover object-top ${ratio}`}
       />
       {article.kreditGambar && (
         <figcaption className="mt-1 font-label text-[10px] uppercase tracking-[0.14em] text-meta">

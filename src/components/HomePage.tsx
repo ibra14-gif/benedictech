@@ -156,7 +156,7 @@ export default async function HomePage({ lang }: { lang: Lang }) {
                     alt=""
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="mt-1 h-[72px] w-[96px] shrink-0 object-cover"
+                    className="mt-1 h-[72px] w-[96px] shrink-0 object-cover object-top"
                   />
                 )}
                 <div className="min-w-0">
