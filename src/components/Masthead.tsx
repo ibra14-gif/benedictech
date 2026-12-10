@@ -10,27 +10,27 @@ const MARKET = [
   {
     label: "Bitcoin",
     value: { id: "~US$48.755", en: "~$48,755" },
-    delta: { id: "▲ 2,6% Kamis 12:09 WIB · sempat 51.100 pasca-The Fed, bertahan di atas 48.168", en: "▲ 2.6% Thu 12:09 WIB · peaked at 51,100 after the Fed, holding above 48,168" },
+    delta: { id: "▲ 2,6%", en: "▲ 2.6%" },
   },
   {
     label: "Nasdaq",
     value: { id: "▲ 0,2%", en: "▲ 0.2%" },
-    delta: { id: "ditutup 24.063 Rabu AS sesudah reli penutupan · Broadcom & Nvidia menguat after-hours", en: "closed at 24,063 Wed US after a closing rally · Broadcom & Nvidia firmer after-hours" },
+    delta: { id: "ke 24.063", en: "to 24,063" },
   },
   {
     label: "IHSG",
     value: { id: "5.298,39", en: "5,298.39" },
-    delta: { id: "▲ 0,68% Kamis 09:15 WIB · relief rally pasca-The Fed memutus enam sesi pelemahan", en: "▲ 0.68% Thu 09:15 WIB · post-Fed relief rally snapping a six-session slide" },
+    delta: { id: "▲ 0,68%", en: "▲ 0.68%" },
   },
   {
     label: "USD/IDR",
     value: { id: "Rp18.380", en: "Rp18,380" },
-    delta: { id: "spot Kamis pagi · JISDOR Rabu Rp18.391 · cadev US$147,9 miliar", en: "spot Thu morning · Wed JISDOR Rp18,391 · reserves $147.9 billion" },
+    delta: { id: "spot Kamis pagi", en: "Thu morning spot" },
   },
   {
     label: "Emas",
     value: { id: "~US$3.820", en: "~$3,820" },
-    delta: { id: "spot sesi Asia Kamis · puncak pasca-FOMC US$3.834,65, menanti CPI AS malam ini", en: "spot Thu Asia session · post-FOMC peak $3,834.65, awaiting US CPI tonight" },
+    delta: { id: "spot sesi Asia", en: "Asia session spot" },
   },
 ];
 
