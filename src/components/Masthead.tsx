@@ -9,28 +9,28 @@ import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 const MARKET = [
   {
     label: "Bitcoin",
-    value: { id: "~US$53.000", en: "~$53,000" },
-    delta: { id: "▼ 12% dari US$59.581", en: "▼ 12% from $59,581" },
+    value: { id: "~US$48.755", en: "~$48,755" },
+    delta: { id: "▲ 2,6% Kamis 12:09 WIB · sempat 51.100 pasca-The Fed, bertahan di atas 48.168", en: "▲ 2.6% Thu 12:09 WIB · peaked at 51,100 after the Fed, holding above 48,168" },
   },
   {
-    label: "Nasdaq futures",
-    value: { id: "−1,9%", en: "−1.9%" },
-    delta: { id: "", en: "" },
+    label: "Nasdaq",
+    value: { id: "▲ 0,2%", en: "▲ 0.2%" },
+    delta: { id: "ditutup 24.063 Rabu AS sesudah reli penutupan · Broadcom & Nvidia menguat after-hours", en: "closed at 24,063 Wed US after a closing rally · Broadcom & Nvidia firmer after-hours" },
   },
   {
-    label: "Palo Alto",
-    value: { id: "+8%", en: "+8%" },
-    delta: { id: "", en: "" },
+    label: "IHSG",
+    value: { id: "5.298,39", en: "5,298.39" },
+    delta: { id: "▲ 0,68% Kamis 09:15 WIB · relief rally pasca-The Fed memutus enam sesi pelemahan", en: "▲ 0.68% Thu 09:15 WIB · post-Fed relief rally snapping a six-session slide" },
   },
   {
-    label: "CrowdStrike",
-    value: { id: "+7%", en: "+7%" },
-    delta: { id: "", en: "" },
+    label: "USD/IDR",
+    value: { id: "Rp18.380", en: "Rp18,380" },
+    delta: { id: "spot Kamis pagi · JISDOR Rabu Rp18.391 · cadev US$147,9 miliar", en: "spot Thu morning · Wed JISDOR Rp18,391 · reserves $147.9 billion" },
   },
   {
-    label: "Cloudflare",
-    value: { id: "+8%", en: "+8%" },
-    delta: { id: "", en: "" },
+    label: "Emas",
+    value: { id: "~US$3.820", en: "~$3,820" },
+    delta: { id: "spot sesi Asia Kamis · puncak pasca-FOMC US$3.834,65, menanti CPI AS malam ini", en: "spot Thu Asia session · post-FOMC peak $3,834.65, awaiting US CPI tonight" },
   },
 ];
 
