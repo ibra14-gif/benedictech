@@ -8,6 +8,57 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "cpi-as-sesuai-ramalan-wall-street-jatuh-tiga-persen": {
+    "judul": "US CPI Matches Forecasts, Wall Street Still Falls Three Percent",
+    "dek": "US inflation fell 0.1 percent in November from a month earlier and held at 3.7 percent year on year, exactly as forecast. The Dow still plunged 3.13 percent because the data validated the Federal Reserve's path toward more rate hikes in 2027, while AI funding worries deepened the selloff.",
+    "isi": [
+      "Wall Street closed sharply lower on Thursday, Dec. 10, 2026, even though US inflation data released that morning matched forecasts exactly. The Dow Jones Industrial Average fell 1,586.58 points, or 3.13 percent, to 49,148.59, its first close below 50,000 since Nov. 23.",
+      "The S&P 500 fell 2.91 percent to 7,046.57, stopping about 9.5 points above the 10 percent correction line from its Oct. 6 record. The Nasdaq Composite dropped 3.03 percent to 23,334.34 and the Nasdaq 100 fell 3.25 percent to 25,980.12, with 94 percent of S&P 500 stocks declining.",
+      "The Bureau of Labor Statistics reported that the consumer price index fell 0.1 percent in November after rising 0.4 percent in October. Annual inflation held at 3.7 percent. Core CPI, excluding food and energy, rose 0.2 percent on the month and 2.9 percent year on year. All four figures matched consensus.",
+      "The monthly decline was driven mainly by energy, down 4.6 percent, with gasoline down 8.6 percent. Core inflation slowed from 0.3 percent for three straight months to 0.2 percent, a marginal improvement that shows underlying pressure is no longer accelerating.",
+      "But annual inflation remains far from the Fed's 2 percent target. Inflation breadth worsened: 70.3 percent of the price basket rose more than 3 percent, up from 64.4 percent in September. In-line data therefore gave the central bank no new reason to soften.",
+      "A day earlier, the FOMC raised rates 25 basis points to 4.00–4.25 percent in a unanimous 12–0 vote. The December dot plot put the median end-2027 rate at 4.6 percent, equivalent to two more quarter-point hikes. Nine of 18 officials saw two hikes in 2027 and eight saw three.",
+      "November CPI, released after that decision, validated the hawkish path rather than weakening it. The odds of a January hike rose to about 80 percent in CME FedWatch pricing, and swaps still priced three hikes by mid-2027.",
+      "A second pressure came from AI financing. Nscale paused a $45 billion Anthropic data-center project in West Virginia because full financing was not secured, while Nvidia fell about 5.5 percent after disclosing a grand jury subpoena concerning Megaspeed.",
+      "The dollar rose 1.1 percent to an index level of 105.75, its strongest since March 2025. Treasury yields edged lower, with the two-year at 4.78 percent and the ten-year at 4.93 percent, a sign some investors think hikes already delivered may be enough or are pricing slowdown risk.",
+      "For Indonesia, Wall Street's fall tests Thursday's IHSG rebound. The index closed up 0.95 percent at 5,312.35, ending a six-session correction, even as foreigners recorded net selling of about Rp261.76 billion. Spot USD/IDR traded around Rp18,382 on Friday morning.",
+      "Friday's projected Asian open pointed to further pressure, with the Nikkei seen down 2.8 percent and the Hang Seng down 2.0 percent. The question for Jakarta is whether Thursday's rebound survives a stronger dollar and narrower room for Bank Indonesia ahead of its Dec. 15–16 meeting."
+    ]
+  },
+  "nvidia-ungkap-subpoena-megaspeed-nscale-tunda-pusat-data-anthropic": {
+    "judul": "Nvidia Discloses Megaspeed Subpoena as Nscale Pauses $45 Billion Anthropic Data Center",
+    "dek": "Nvidia's delayed quarterly filing confirmed a grand jury subpoena concerning cloud customer Megaspeed and warned that AI data-center partners are struggling to raise capital. At the same time, Nvidia-backed Nscale paused construction of a $45 billion data center for Anthropic.",
+    "isi": [
+      "Nvidia's delayed quarterly report arrived on Wednesday, Dec. 9, 2026, and eased one investor fear: there were no restatements of earlier financial statements. But the 10-Q opened other risks, from federal probes and lawsuits to funding strains at AI data-center partners.",
+      "Nvidia disclosed material weaknesses in its internal controls but said they did not result in a misstatement of previously issued reports. It still warned of a possible future misstatement, leaving reporting risk unresolved in analysts' eyes.",
+      "The most sensitive disclosure concerned Megaspeed. Nvidia said it received a California grand jury subpoena in December 2025 seeking information about the Singapore-based cloud customer and related entities and individuals. Megaspeed, which bought billions of dollars of Nvidia chips, is under investigation in the US and Singapore over possible chip smuggling into China.",
+      "Other reports say Megaspeed allegedly acquired about $7.5 billion of chips and illegally diverted them to China. Nvidia also warned that certain Taiwan deliveries involving one customer may have violated US export-control laws, with potentially material fines.",
+      "On financing, Nvidia warned for the first time that AI data-center partners were struggling to raise capital and secure land and power. Its maximum exposure under partner guarantees rose by $9.5 billion to $118 billion, showing how much AI infrastructure depends on Nvidia's balance sheet.",
+      "That strain showed up at Nscale, the Nvidia-backed neocloud. The UK company said it had paused construction at a West Virginia data center meant to supply computing power to Anthropic because full financing was not yet secured. The Monarch Compute Campus is part of a $45 billion deal.",
+      "Nscale said it had not obtained binding commitments for the financing required to perform under the Anthropic services agreements, with no assurance financing would be obtained on acceptable terms or at all. It expected to close needed financing in the first quarter of 2027.",
+      "The pause came a day after Nscale canceled a planned $1.65 billion acquisition of software platform Anyscale. Its IPO had already been pushed into 2027. The sequence strengthened fears that parts of neocloud expansion rest on uncommitted financing.",
+      "Markets read Nvidia's disclosure and Nscale's pause as one story: demand for AI compute remains large, but its financing chain is fragile when rates rise. Nvidia shares fell about 5.5 percent on Thursday amid a broad Wall Street selloff.",
+      "For companies building services on AI models, the practical lesson is not only chip prices. Promised compute capacity can be delayed by financing, land and power, making dependence on a single provider an operational risk.",
+      "For regulators, the Megaspeed case shows chip export controls do not end with direct sales. Investigations into cloud intermediaries and third-party deliveries will decide whether restrictions close smuggling routes or merely raise black-market prices."
+    ]
+  },
+  "penjualan-mobil-november-2026-rekor-chery-q-byd-atto-1-teratas": {
+    "judul": "November Car Sales Hit a 2026 Record, With Chery Q and BYD Atto 1 on Top",
+    "dek": "Gaikindo recorded 84,985 wholesale car deliveries in November 2026, the highest month of the year. The Chery Q led the model ranking with 4,644 units, narrowly ahead of the BYD Atto 1 at 4,605, while Toyota remained the top brand.",
+    "isi": [
+      "Indonesia's car market recorded its strongest month of 2026 in November. Data from the Association of Indonesian Automotive Industries, Gaikindo, show wholesale deliveries from factories to dealers reached 84,985 units, up 4.27 percent from 81,504 in October and 14.64 percent year on year.",
+      "Retail sales from dealers to consumers moved the same way. A total of 86,014 units were sold in November, up 4.32 percent on the month and 8.41 percent year on year, showing consumer demand strengthened rather than only factory shipments rising.",
+      "Cumulatively from January to November 2026, wholesale sales reached 845,539 units, up 19.19 percent year on year. That equals 99.48 percent of Gaikindo's annual target of 850,000 units, leaving only about 4,461 units needed in December to pass the target.",
+      "The best-selling model list shows a sharp shift in tastes. The Chery Q ranked first in wholesale terms with 4,644 units, followed by the BYD Atto 1 at 4,605, a gap of only 39 units. The Kijang Innova was third with 4,283 units, followed by the Gran Max pickup and the Calya.",
+      "Two Chinese electric models at the top mark a move from mere presence to volume leadership. Electric cars now compete directly at the top of the monthly ranking against conventional models that dominated Indonesian sales for years.",
+      "By brand, Toyota remained first with 25,497 wholesale units in November and a January–November share of about 29.2 percent. Daihatsu was second with 9,782 units, followed by Mitsubishi Fuso at 6,120. BYD ranked fourth with 5,740 units, down from 6,639 in October, but remained the largest non-Japanese passenger-car brand by wholesale volume.",
+      "Chery posted the most striking jump: from 640 units in October to 4,906 in November, placing sixth, above Mitsubishi Motors at 4,588 and Honda at 3,462. Jaecoo, another Chery Group brand, entered tenth place with 3,061 units.",
+      "Together, BYD, Chery and Jaecoo delivered 13,707 wholesale units in November, about 16.1 percent of the national market. Chinese brands are no longer fringe challengers but a market bloc that Japanese brands must reckon with on pricing, dealer networks and after-sales service.",
+      "Vehicle production in November was 120,221 units, down 6.15 percent on the month but up 30.36 percent year on year. Cumulative January–November production reached 1,232,119 units, enough supply to sustain year-end sales momentum.",
+      "The November record tests domestic consumption under external pressure. Spot USD/IDR traded around Rp18,382 and global rates are rising, yet vehicle purchases strengthened. Gaikindo market development chief Jongkie Sugiarto assessed that the 850,000-unit target would be exceeded.",
+      "The next question is durability. Chery's jump from 640 to 4,906 units in one month needs careful reading: sustained retail demand or initial dealer shipments. December data will show whether Chinese electric leadership in November is a new pattern or a one-month peak."
+    ]
+  },
   "google-luncurkan-gemini-minis-agen-kerja-punya-email-sendiri": {
     "dek": "Google is expanding its Gemini agent for business worldwide and introducing minis, specialized subagents for repeatable work in Workspace. Team minis get their own accounts, email addresses and Drive, while administrators can now choose Claude models and, next week, OpenAI models inside Google's platform.",
     "isi": [
@@ -450,6 +501,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "cpi-as-sesuai-ramalan-wall-street-jatuh-tiga-persen": {
+    "judul": "CPI Matches Forecasts, Market Still Falls",
+    "ringkasan": "US November inflation held at 3.7 percent year on year with core at 2.9 percent, exactly in line with consensus. The Dow still plunged 3.13 percent because the data validated a Fed dot plot pointing to two more hikes in 2027.",
+    "kenapaPenting": "Unsurprising data can still move markets when its level locks in the rate path. For Indonesia, the dollar at 105.75 and the rupiah around Rp18,382 narrow Bank Indonesia's room."
+  },
+  "nvidia-ungkap-subpoena-megaspeed-nscale-tunda-pusat-data-anthropic": {
+    "judul": "AI Financing Starts to Stall",
+    "ringkasan": "Nvidia confirmed a grand jury subpoena over Megaspeed and warned data-center partners face capital strains, with guarantee exposure up to $118 billion. Nscale paused a $45 billion Anthropic data center because financing is not yet secured.",
+    "kenapaPenting": "The AI boom is now being tested not by demand but by financing, land and power. Contracted capacity can be delayed before a single server switches on."
+  },
+  "penjualan-mobil-november-2026-rekor-chery-q-byd-atto-1-teratas": {
+    "judul": "November Cars Hit a Record, Chinese EVs Lead",
+    "ringkasan": "Gaikindo recorded 84,985 wholesale units in November, the highest month of 2026. The Chery Q led models with 4,644 units, followed by the BYD Atto 1 at 4,605, while Toyota remained the top brand.",
+    "kenapaPenting": "Chinese electric cars now lead the model ranking rather than merely competing. BYD, Chery and Jaecoo together held about 16.1 percent of the November market."
+  },
   "google-luncurkan-gemini-minis-agen-kerja-punya-email-sendiri": {
     "judul": "Gemini Minis Get Their Own Email",
     "ringkasan": "Google is expanding its Gemini agent for business worldwide and launching minis, specialized subagents in Workspace. Team minis get their own accounts, email and Drive, and administrators can now choose Claude models and, next week, OpenAI models.",

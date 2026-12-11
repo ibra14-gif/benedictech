@@ -11,9 +11,87 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Kamis, 10 Desember 2026";
+export const SEED_DATE = "Jumat, 11 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "cpi-as-sesuai-ramalan-wall-street-jatuh-tiga-persen",
+    judul: "CPI AS Sesuai Ramalan, Wall Street Tetap Jatuh Tiga Persen",
+    dek: "Inflasi AS November turun 0,1 persen secara bulanan dan bertahan di 3,7 persen tahunan, persis seperti ramalan pasar. Namun Dow Jones tetap anjlok 3,13 persen karena data itu membenarkan jalur kenaikan suku bunga The Fed pada 2027, sementara kekhawatiran pendanaan AI memperdalam penjualan.",
+    kategori: "Bisnis",
+    sumber: "Bureau of Labor Statistics via Investor's Business Daily",
+    tanggal: "11 Des 2026",
+    urlSumber:
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_York_Stock_Exchange_August_2017_04.jpg/960px-New_York_Stock_Exchange_August_2017_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170929182409",
+    kreditGambar: "Arild Vågen via Wikimedia Commons",
+    isi: [
+      "Wall Street menutup perdagangan Kamis, 10 Desember 2026, dengan kejatuhan tajam meski data inflasi Amerika Serikat yang dirilis pagi itu persis sesuai ramalan. Dow Jones Industrial Average turun 1.586,58 poin atau 3,13 persen ke 49.148,59, penutupan pertamanya di bawah 50.000 sejak 23 November dan hari terburuknya sejak 5 November.",
+      "S&P 500 melemah 2,91 persen ke 7.046,57, berhenti hanya sekitar 9,5 poin di atas garis koreksi 10 persen dari rekor 6 Oktober di 7.818,93. Nasdaq Composite turun 3,03 persen ke 23.334,34 dan Nasdaq 100 melemah 3,25 persen ke 25.980,12. Penjualan berlangsung merata: 94 persen saham S&P 500 turun dan kesebelas sektornya berakhir negatif.",
+      "Biro Statistik Tenaga Kerja AS melaporkan indeks harga konsumen atau CPI turun 0,1 persen secara bulanan pada November, setelah naik 0,4 persen pada Oktober. Secara tahunan, inflasi bertahan di 3,7 persen. CPI inti, yang mengecualikan pangan dan energi, naik 0,2 persen secara bulanan dan 2,9 persen secara tahunan. Keempat angka itu sesuai konsensus ekonom.",
+      "Penurunan bulanan terutama digerakkan energi, yang turun 4,6 persen, dengan bensin merosot 8,6 persen. Tanpa penurunan energi itu, tekanan harga masih terlihat luas. CPI inti melambat dari kenaikan 0,3 persen selama tiga bulan berturut-turut menjadi 0,2 persen, kabar baik marjinal yang menunjukkan tekanan inti tidak lagi berakselerasi.",
+      "Masalahnya, level inflasi tahunan tetap jauh dari target 2 persen The Fed. Keluasan inflasi juga memburuk: 70,3 persen keranjang harga naik di atas 3 persen, naik dari 64,4 persen pada September, dan porsi yang naik di atas 4 persen mencapai 20,7 persen. Data yang sesuai ramalan karena itu tidak memberi alasan baru bagi bank sentral untuk melunak.",
+      "Sehari sebelumnya, FOMC menaikkan suku bunga 25 basis poin ke 4,00–4,25 persen dengan suara bulat 12–0, kenaikan kedua tahun ini. Dot plot Desember menempatkan median suku bunga akhir 2027 di 4,6 persen, setara dua kenaikan 25 basis poin lagi. Sembilan dari 18 pejabat melihat dua kenaikan pada 2027 dan delapan melihat tiga kenaikan.",
+      "CPI November, yang dirilis sesudah keputusan itu, membenarkan jalur hawkish tersebut alih-alih melemahkannya. Peluang kenaikan suku bunga pada Januari naik menjadi sekitar 80 persen menurut CME FedWatch. Swap pasar sesudah rilis masih memprice tiga kenaikan hingga pertengahan 2027.",
+      "Tekanan kedua datang dari pendanaan kecerdasan buatan. Nscale menunda proyek pusat data Anthropic senilai US$45 miliar di West Virginia karena pembiayaan penuh belum terkunci, sementara Nvidia turun sekitar 5,5 persen sesudah pengungkapan subpoena grand jury soal Megaspeed. Kombinasi suku bunga yang lebih tinggi lebih lama dan keraguan atas belanja AI menekan valuasi saham teknologi.",
+      "Dolar AS menguat 1,1 persen ke indeks 105,75, level terkuat sejak Maret 2025, dan yen melemah ke sekitar 161,7 per dolar. Imbal hasil obligasi justru turun tipis, dengan tenor dua tahun di 4,78 persen dan sepuluh tahun di 4,93 persen, tanda sebagian investor menilai kenaikan yang sudah terjadi cukup menekan inflasi atau mulai memprice risiko perlambatan.",
+      "Bagi Indonesia, kejatuhan Wall Street menjadi ujian bagi rebound IHSG pada Kamis. IHSG ditutup naik 0,95 persen ke 5.312,35, mengakhiri koreksi enam sesi, meski investor asing masih mencatat jual bersih sekitar Rp261,76 miliar. Rupiah spot bergerak di kisaran Rp18.380-an per dolar AS pada Jumat pagi, praktis datar dari penutupan Kamis.",
+      "Proyeksi pembukaan Asia pada Jumat menunjukkan tekanan lanjutan, dengan Nikkei diperkirakan turun 2,8 persen dan Hang Seng 2,0 persen. Pertanyaan untuk perdagangan Jakarta adalah apakah rebound Kamis bertahan ketika Asia menyerap kejatuhan Wall Street, dolar yang menguat, dan ruang Bank Indonesia yang menyempit menjelang rapat 15–16 Desember.",
+    ],
+  },
+  {
+    slug: "nvidia-ungkap-subpoena-megaspeed-nscale-tunda-pusat-data-anthropic",
+    judul: "Nvidia Ungkap Subpoena Megaspeed, Nscale Tunda Pusat Data Anthropic US$45 Miliar",
+    dek: "Laporan kuartalan Nvidia yang tertunda mengonfirmasi subpoena grand jury soal pelanggan cloud Megaspeed dan memperingatkan mitra pusat data AI kesulitan menggalang modal. Pada saat yang sama, Nscale yang didukung Nvidia menghentikan sementara pembangunan pusat data US$45 miliar untuk Anthropic.",
+    kategori: "AI",
+    sumber: "Reuters via WTBX",
+    tanggal: "11 Des 2026",
+    urlSumber:
+      "https://wtbx.com/2026/12/10/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/960px-CERN_Server_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090312142836",
+    kreditGambar: "Florian Hirzinger via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Laporan kuartalan Nvidia yang tertunda akhirnya terbit pada Rabu, 9 Desember 2026, dan meredakan satu kekhawatiran investor: tidak ada penyajian ulang laporan keuangan sebelumnya. Namun dokumen 10-Q itu membuka rangkaian risiko lain, dari penyelidikan federal dan gugatan hingga kesulitan pendanaan mitra pusat data kecerdasan buatan.",
+      "Nvidia mengungkapkan kelemahan material dalam pengendalian internalnya, tetapi menyatakan kelemahan itu tidak menghasilkan salah saji pada laporan yang sudah diterbitkan. Perusahaan tetap memperingatkan kemungkinan salah saji di masa depan, peringatan yang membuat analis menilai risiko pelaporan belum sepenuhnya hilang.",
+      "Pengungkapan paling sensitif menyangkut Megaspeed. Nvidia menyatakan menerima subpoena grand jury di California pada Desember 2025 yang meminta informasi tentang pelanggan cloud berbasis Singapura itu beserta entitas dan individu terkait. Megaspeed, yang membeli chip Nvidia senilai miliaran dolar, sedang diselidiki otoritas AS dan Singapura atas dugaan penyelundupan chip ke Tiongkok.",
+      "Laporan lain menyebut Megaspeed diduga memperoleh chip senilai sekitar US$7,5 miliar dan mengalihkannya secara ilegal ke Tiongkok. Nvidia juga memperingatkan sebagian pengiriman di Taiwan yang melibatkan satu pelanggan mungkin melanggar hukum pengendalian ekspor AS, dengan risiko denda yang dapat bersifat material.",
+      "Di sisi pendanaan, Nvidia untuk pertama kalinya memperingatkan mitra pusat data AI kesulitan menggalang modal serta mengamankan lahan dan listrik. Eksposur maksimum perusahaan di bawah jaminan untuk mitra naik US$9,5 miliar menjadi US$118 miliar, angka yang menunjukkan seberapa besar pembangunan infrastruktur AI bergantung pada dukungan neraca Nvidia.",
+      "Tekanan itu terlihat langsung pada Nscale, penyedia neocloud yang didukung Nvidia. Perusahaan Inggris itu menyatakan menghentikan sementara pembangunan pusat data di West Virginia yang dirancang memasok daya komputasi untuk Anthropic, karena pembiayaan penuh belum diperoleh. Proyek Monarch Compute Campus itu merupakan bagian dari kesepakatan US$45 miliar.",
+      "Nscale menyatakan belum memperoleh komitmen mengikat untuk pembiayaan yang dibutuhkan guna memenuhi perjanjian layanan Anthropic, dan tidak ada jaminan pembiayaan akan diperoleh dengan syarat yang dapat diterima atau sama sekali. Perusahaan memperkirakan penutupan pembiayaan yang dibutuhkan pada kuartal pertama 2027. Kampus tersebut diperkirakan menyediakan sekitar sepertiga kapasitas komputasi yang dikontrak Nscale untuk diserahkan.",
+      "Penundaan itu datang sehari sesudah Nscale membatalkan rencana akuisisi platform perangkat lunak Anyscale senilai US$1,65 miliar. IPO Nscale sendiri sudah digeser ke 2027. Urutan peristiwa itu memperkuat kekhawatiran pasar bahwa sebagian rencana ekspansi neocloud dibangun di atas pembiayaan yang belum terkunci.",
+      "Pasar membaca pengungkapan Nvidia dan penundaan Nscale sebagai satu cerita: permintaan komputasi AI tetap besar, tetapi rantai pembiayaannya rapuh ketika suku bunga naik. Saham Nvidia turun sekitar 5,5 persen pada Kamis, dan saham neocloud serta hyperscaler ikut melemah dalam penjualan Wall Street yang luas.",
+      "Bagi perusahaan yang membangun layanan di atas model AI, pelajaran praktisnya bukan sekadar harga chip. Kapasitas komputasi yang dijanjikan dalam kontrak jangka panjang dapat tertunda oleh pembiayaan, lahan, dan listrik, sehingga ketergantungan pada satu penyedia membawa risiko operasional yang nyata.",
+      "Bagi regulator, kasus Megaspeed menunjukkan pengendalian ekspor chip tidak berhenti pada penjualan langsung. Penyelidikan atas perantara cloud dan pengiriman pihak ketiga menentukan apakah pembatasan teknologi benar-benar menutup jalur penyelundupan, atau hanya menaikkan harga pasar gelapnya.",
+    ],
+  },
+  {
+    slug: "penjualan-mobil-november-2026-rekor-chery-q-byd-atto-1-teratas",
+    judul: "Penjualan Mobil November Cetak Rekor 2026, Chery Q dan BYD Atto 1 Teratas",
+    dek: "Gaikindo mencatat distribusi mobil 84.985 unit pada November 2026, tertinggi sepanjang tahun ini. Chery Q memimpin daftar model dengan 4.644 unit, disusul tipis BYD Atto 1 sebanyak 4.605 unit, sementara Toyota tetap menjadi merek nomor satu.",
+    kategori: "Bisnis",
+    sumber: "Gaikindo via The Outlook",
+    tanggal: "11 Des 2026",
+    urlSumber:
+      "https://theoutlook.id/news/toyota-memimpin-pasar-mobil-merek-china-perluas-jejak-di-indonesia?page=all",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2024_BYD_Atto_3_%28SC2E%29_in_South_Tangerang_looking_from_side.jpg/960px-2024_BYD_Atto_3_%28SC2E%29_in_South_Tangerang_looking_from_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250913071642",
+    kreditGambar: "VulcanSphere via Wikimedia Commons (CC BY 4.0)",
+    isi: [
+      "Pasar mobil Indonesia mencatat bulan penjualan tertinggi sepanjang 2026 pada November. Data Gabungan Industri Kendaraan Bermotor Indonesia atau Gaikindo menunjukkan wholesales, yakni distribusi kendaraan dari pabrik ke dealer, mencapai 84.985 unit, naik 4,27 persen dari 81.504 unit pada Oktober dan 14,64 persen dibandingkan November tahun lalu.",
+      "Penjualan ritel, yakni penyaluran dari dealer kepada konsumen, bergerak searah. Sebanyak 86.014 unit tercatat terjual pada November, naik 4,32 persen secara bulanan dan 8,41 persen secara tahunan. Kenaikan dua jalur itu menunjukkan permintaan konsumen menguat, bukan hanya pengiriman pabrik yang bertambah.",
+      "Secara kumulatif Januari–November 2026, wholesales mencapai 845.539 unit, naik 19,19 persen dibandingkan periode yang sama tahun lalu. Angka itu setara 99,48 persen dari target tahunan Gaikindo sebesar 850.000 unit, sehingga industri hanya membutuhkan tambahan sekitar 4.461 unit pada Desember untuk melewati target.",
+      "Daftar model terlaris memperlihatkan perubahan selera yang tajam. Chery Q menempati urutan pertama wholesales dengan 4.644 unit, disusul BYD Atto 1 sebanyak 4.605 unit, selisih hanya 39 unit. Kijang Innova berada di urutan ketiga dengan 4.283 unit, diikuti Gran Max pikap 3.986 unit dan Calya 3.881 unit.",
+      "Dua posisi teratas yang ditempati model listrik asal Tiongkok menandai pergeseran dari sekadar kehadiran menjadi kepemimpinan volume. Mobil listrik kini bersaing langsung di puncak daftar bulanan melawan model konvensional yang selama bertahun-tahun mendominasi penjualan Indonesia.",
+      "Pada level merek, Toyota tetap memimpin dengan 25.497 unit wholesales pada November dan pangsa Januari–November sekitar 29,2 persen. Daihatsu berada di urutan kedua dengan 9.782 unit, diikuti Mitsubishi Fuso 6.120 unit. BYD menempati urutan keempat dengan 5.740 unit, turun dari 6.639 unit pada Oktober, tetapi tetap menjadi merek mobil penumpang non-Jepang dengan wholesales terbesar.",
+      "Chery mencatat lonjakan paling mencolok: dari 640 unit pada Oktober menjadi 4.906 unit pada November, menempatkannya di urutan keenam, di atas Mitsubishi Motors yang membukukan 4.588 unit dan Honda 3.462 unit. Jaecoo, merek lain di bawah Chery Group, masuk urutan kesepuluh dengan 3.061 unit.",
+      "Gabungan BYD, Chery, dan Jaecoo mencapai 13.707 unit wholesales pada November, setara sekitar 16,1 persen pasar nasional. Angka itu menunjukkan merek Tiongkok tidak lagi berperan sebagai penantang pinggiran, melainkan blok pasar yang harus diperhitungkan dalam strategi harga, jaringan dealer, dan layanan purna jual merek Jepang.",
+      "Produksi kendaraan November tercatat 120.221 unit, turun 6,15 persen secara bulanan tetapi naik 30,36 persen secara tahunan. Secara kumulatif, produksi Januari–November mencapai 1.232.119 unit, memberi pasokan yang cukup untuk menjaga momentum penjualan akhir tahun.",
+      "Rekor November memberi uji daya tahan konsumsi domestik di tengah tekanan eksternal. Rupiah spot berada di kisaran Rp18.380-an per dolar AS dan suku bunga global sedang naik, tetapi pembelian kendaraan tetap menguat. Ketua Pengembangan Pasar Gaikindo Jongkie Sugiarto menilai target 850.000 unit akan terlampaui.",
+      "Pertanyaan berikutnya adalah keberlanjutan. Lonjakan Chery dari 640 menjadi 4.906 unit dalam sebulan perlu dibaca hati-hati: apakah itu permintaan ritel yang bertahan atau pengiriman awal ke jaringan dealer. Data Desember akan menunjukkan apakah kepemimpinan model listrik Tiongkok pada November adalah awal pola baru atau puncak sesaat.",
+    ],
+  },
   {
     slug: "google-luncurkan-gemini-minis-agen-kerja-punya-email-sendiri",
     judul: "Google Luncurkan Gemini Minis, Agen Kerja yang Punya Email Sendiri",

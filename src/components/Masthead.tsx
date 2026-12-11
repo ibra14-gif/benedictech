@@ -9,28 +9,28 @@ import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 const MARKET = [
   {
     label: "Bitcoin",
-    value: { id: "~US$48.109", en: "~$48,109" },
-    delta: { id: "▼ 4,6% Kamis malam", en: "▼ 4.6% Thu evening" },
+    value: { id: "~US$47.195", en: "~$47,195" },
+    delta: { id: "▼ 6,3% Jumat pagi", en: "▼ 6.3% Fri morning" },
   },
   {
     label: "Nasdaq",
-    value: { id: "▼ 1,3%", en: "▼ 1.3%" },
-    delta: { id: "futures Kamis malam", en: "Thu evening futures" },
+    value: { id: "▼ 2,9%", en: "▼ 2.9%" },
+    delta: { id: "futures Jumat pagi", en: "Fri morning futures" },
   },
   {
     label: "IHSG",
-    value: { id: "5.312,36", en: "5,312.36" },
+    value: { id: "5.312,35", en: "5,312.35" },
     delta: { id: "▲ 0,95% penutupan Kamis", en: "▲ 0.95% Thursday close" },
   },
   {
     label: "USD/IDR",
-    value: { id: "Rp18.365", en: "Rp18,365" },
-    delta: { id: "spot penutupan Kamis", en: "Thu closing spot" },
+    value: { id: "Rp18.382", en: "Rp18,382" },
+    delta: { id: "spot Jumat pagi", en: "Fri morning spot" },
   },
   {
     label: "Emas",
-    value: { id: "~US$3.770", en: "~$3,770" },
-    delta: { id: "▼ 1,6% Kamis malam", en: "▼ 1.6% Thu evening" },
+    value: { id: "~US$3.683", en: "~$3,683" },
+    delta: { id: "▼ 3,6% Jumat pagi", en: "▼ 3.6% Fri morning" },
   },
 ];
 
