@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getArticle, getRelated } from "@/lib/seed";
 import { StandardCard } from "@/components/ArticleCard";
-import { homeHref, localizedArticle, ui, type Lang } from "@/lib/i18n";
+import { localizedArticle, ui, type Lang } from "@/lib/i18n";
 
 export function articleMetadata(slug: string, lang: Lang): Metadata {
   const article = getArticle(slug);
@@ -110,14 +109,6 @@ export default function ArticlePageView({
             <StandardCard key={a.slug} article={a} lang={lang} />
           ))}
         </div>
-        <p className="mt-8 text-center">
-          <Link
-            href={homeHref(lang)}
-            className="font-label text-[12px] font-bold uppercase tracking-[0.18em] hover:underline"
-          >
-            {t.backHome}
-          </Link>
-        </p>
       </section>
     </article>
   );

@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { homeHref, ui, type Lang } from "@/lib/i18n";
+import { ui, type Lang } from "@/lib/i18n";
 
 export type InfoPageKey = "tentang" | "koreksi" | "privasi";
 
@@ -267,14 +266,6 @@ export default function InfoPageView({
         </ul>
       )}
 
-      <p className="mt-10 border-t border-hairline pt-4">
-        <Link
-          href={homeHref(lang)}
-          className="font-label text-[11px] font-bold uppercase tracking-[0.18em] text-meta underline-offset-4 hover:text-accent hover:underline"
-        >
-          {t.backHome}
-        </Link>
-      </p>
     </article>
   );
 }

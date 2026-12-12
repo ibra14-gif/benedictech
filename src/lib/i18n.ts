@@ -40,9 +40,8 @@ export const ui = {
     },
     source: "Sumber",
     summarizedFrom: "Artikel ini dirangkum dari",
-    readOriginal: "Baca sumber asli →",
+    readOriginal: "Baca sumber asli",
     related: "Artikel Terkait",
-    backHome: "← Kembali ke Beranda",
     footer: {
       about:
         "Benedictech adalah media berita bisnis dan teknologi berbahasa Indonesia yang terbit setiap pagi, merangkum dan membedah kabar terpenting agar pembaca memulai hari dengan jernih.",
@@ -97,9 +96,8 @@ export const ui = {
     },
     source: "Source",
     summarizedFrom: "This article is summarized from",
-    readOriginal: "Read the original source →",
+    readOriginal: "Read the original source",
     related: "Related Articles",
-    backHome: "← Back to Home",
     footer: {
       about:
         "Benedictech is an Indonesian-language business and technology news outlet published every morning, summarizing and examining the stories that matter so readers start the day informed.",
