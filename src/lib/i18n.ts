@@ -45,16 +45,23 @@ export const ui = {
     backHome: "← Kembali ke Beranda",
     footer: {
       about:
-        "Benedictech adalah proyek berita harian yang merangkum kabar terpenting dari dunia bisnis dan teknologi — ditulis setiap pagi, dibaca dengan tenang.",
+        "Benedictech adalah media berita bisnis dan teknologi berbahasa Indonesia yang terbit setiap pagi — merangkum dan membedah kabar terpenting agar pembaca memulai hari dengan jernih.",
+      rubrikTitle: "Rubrik",
+      aboutTitle: "Tentang Benedictech",
+      aboutText:
+        "Benedictech menyajikan edisi harian seputar bisnis, teknologi, karier, dan regulasi yang berdampak bagi pembaca Indonesia. Setiap artikel ditulis dengan atribusi sumber yang jelas, dan arsip edisi dipertahankan sebagai catatan publik.",
+      redaksiTitle: "Redaksi & Kebijakan",
+      redaksiText:
+        "Penanggung jawab redaksi: Redaksi Benedictech. Kesalahan fakta dikoreksi secara terbuka dengan catatan koreksi pada artikel terkait; artikel tidak dihapus diam-diam.",
+      tentangLink: "Tentang Kami",
+      koreksiLink: "Kebijakan Koreksi",
+      privasiLink: "Kebijakan Privasi",
       sourcesTitle: "Sumber Berita",
       sources:
         "Feed RSS: TechCrunch, The Verge, DailySocial, dan Ars Technica. Artikel pilihan redaksi merujuk pada sumber yang tercantum di setiap halaman berita.",
-      aboutTitle: "Tentang",
-      aboutText:
-        "Dibangun dengan Next.js dan dirawat setiap hari. Kritik, saran, dan kiriman berita dapat disampaikan melalui repositori proyek di GitHub.",
-      contactTitle: "Kontak",
+      contactTitle: "Kontak Redaksi",
       contactText:
-        "Kritik, saran, dan kiriman berita dapat disampaikan langsung ke redaksi:",
+        "Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan kepada Redaksi Benedictech melalui kanal resmi yang tercantum pada halaman Tentang Kami.",
       copyright: "© 2026 Benedictech · Berita Bisnis & Teknologi",
     },
   },
@@ -95,16 +102,23 @@ export const ui = {
     backHome: "← Back to Home",
     footer: {
       about:
-        "Benedictech is a daily news project summarizing the most important stories in business and technology — written every morning, read at leisure.",
+        "Benedictech is an Indonesian-language business and technology news outlet published every morning — summarizing and examining the stories that matter so readers start the day informed.",
+      rubrikTitle: "Sections",
+      aboutTitle: "About Benedictech",
+      aboutText:
+        "Benedictech publishes a daily edition on business, technology, careers, and regulation that affects Indonesian readers. Every article carries clear source attribution, and the edition archive is kept as a public record.",
+      redaksiTitle: "Newsroom & Policies",
+      redaksiText:
+        "Editorial responsibility: the Benedictech Newsroom. Factual errors are corrected openly with a correction note on the article concerned; articles are never quietly deleted.",
+      tentangLink: "About Us",
+      koreksiLink: "Corrections Policy",
+      privasiLink: "Privacy Policy",
       sourcesTitle: "News Sources",
       sources:
         "RSS feeds: TechCrunch, The Verge, DailySocial, and Ars Technica. Editor-selected articles cite the source listed on each article page.",
-      aboutTitle: "About",
-      aboutText:
-        "Built with Next.js and maintained daily. Feedback, suggestions, and news tips can be sent through the project repository on GitHub.",
-      contactTitle: "Contact",
+      contactTitle: "Contact the Newsroom",
       contactText:
-        "Feedback, suggestions, and news tips can be sent directly to the newsroom:",
+        "Feedback, right of reply, and news tips may be sent to the Benedictech Newsroom through the official channel listed on our About page.",
       copyright: "© 2026 Benedictech · Business & Technology News",
     },
   },
