@@ -9,28 +9,28 @@ import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 const MARKET = [
   {
     label: "Bitcoin",
-    value: { id: "~US$47.195", en: "~$47,195" },
-    delta: { id: "▼ 6,3% Jumat pagi", en: "▼ 6.3% Fri morning" },
+    value: { id: "~US$46.859", en: "~$46,859" },
+    delta: { id: "▼ 0,7% Sabtu pagi", en: "▼ 0.7% Sat morning" },
   },
   {
     label: "Nasdaq",
-    value: { id: "▼ 2,9%", en: "▼ 2.9%" },
-    delta: { id: "futures Jumat pagi", en: "Fri morning futures" },
+    value: { id: "▲ 1,1%", en: "▲ 1.1%" },
+    delta: { id: "penutupan Jumat", en: "Friday close" },
   },
   {
     label: "IHSG",
-    value: { id: "5.312,35", en: "5,312.35" },
-    delta: { id: "▲ 0,95% penutupan Kamis", en: "▲ 0.95% Thursday close" },
+    value: { id: "5.194,49", en: "5,194.49" },
+    delta: { id: "▼ 2,22% penutupan Jumat", en: "▼ 2.22% Friday close" },
   },
   {
     label: "USD/IDR",
-    value: { id: "Rp18.382", en: "Rp18,382" },
-    delta: { id: "spot Jumat pagi", en: "Fri morning spot" },
+    value: { id: "Rp18.408", en: "Rp18,408" },
+    delta: { id: "spot penutupan Jumat", en: "Friday closing spot" },
   },
   {
     label: "Emas",
-    value: { id: "~US$3.683", en: "~$3,683" },
-    delta: { id: "▼ 3,6% Jumat pagi", en: "▼ 3.6% Fri morning" },
+    value: { id: "~US$3.745", en: "~$3,745" },
+    delta: { id: "datar penutupan Jumat", en: "flat Friday close" },
   },
 ];
 
