@@ -133,6 +133,16 @@ export default async function HomePage({ lang }: { lang: Lang }) {
         </div>
       </section>
 
+      {/* Seksi Pendidikan */}
+      <section className="pt-8">
+        <SectionHeading id="pendidikan" title={t.sections.educationTitle} note={t.sections.educationNote} />
+        <div className="grid gap-8 py-2 md:grid-cols-3">
+          {byCategory(["Pendidikan"]).map((a) => (
+            <StandardCard key={a.slug} article={a} lang={lang} />
+          ))}
+        </div>
+      </section>
+
       {/* Terbaru dari RSS */}
       <section className="pt-8">
         <SectionHeading

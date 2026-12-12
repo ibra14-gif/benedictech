@@ -18,6 +18,7 @@ export const ui = {
       markets: "Pasar",
       security: "Keamanan",
       indonesia: "Indonesia",
+      education: "Pendidikan",
     },
     marketsToday: "Pasar Hari Ini",
     marketsAsOf: "Per 12 Des 2026",
@@ -34,6 +35,8 @@ export const ui = {
       securityTitle: "Keamanan",
       securityNote: "Siber & Data",
       indonesiaNote: "Ekonomi Digital",
+      educationTitle: "Pendidikan",
+      educationNote: "Beasiswa & Kampus",
       rssTitle: "Terbaru dari RSS",
       rssNote:
         "Feed diperbarui otomatis setiap 10 menit · Tautan RSS membuka sumber asli",
@@ -74,6 +77,7 @@ export const ui = {
       markets: "Markets",
       security: "Security",
       indonesia: "Indonesia",
+      education: "Education",
     },
     marketsToday: "Markets Today",
     marketsAsOf: "As of Dec 12, 2026",
@@ -90,6 +94,8 @@ export const ui = {
       securityTitle: "Security",
       securityNote: "Cyber & Data",
       indonesiaNote: "Digital Economy",
+      educationTitle: "Education",
+      educationNote: "Scholarships & Campus",
       rssTitle: "Latest From RSS",
       rssNote:
         "Feed updates automatically every 10 minutes · RSS links open the original source",

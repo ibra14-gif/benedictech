@@ -27,6 +27,7 @@ export default function SiteFooter() {
     { label: t.nav.markets, href: sectionHref("pasar") },
     { label: t.nav.security, href: sectionHref("keamanan") },
     { label: t.nav.indonesia, href: sectionHref("indonesia") },
+    { label: t.nav.education, href: sectionHref("pendidikan") },
   ];
 
   const kebijakan = [

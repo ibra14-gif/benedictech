@@ -190,6 +190,7 @@ export default function Masthead() {
     { label: t.nav.markets, href: sectionHref("pasar") },
     { label: t.nav.security, href: sectionHref("keamanan") },
     { label: t.nav.indonesia, href: sectionHref("indonesia") },
+    { label: t.nav.education, href: sectionHref("pendidikan") },
   ];
 
   const langToggle = (
@@ -285,12 +286,13 @@ export default function Masthead() {
       {/* Strip pasar gaya Market Snapshot */}
       <div
         id="pasar-strip"
-        className="flex flex-wrap items-baseline gap-x-8 gap-y-1.5 border-b border-hairline py-2.5 font-label text-[13px]"
+        className="flex flex-wrap items-baseline gap-x-10 gap-y-1.5 border-b border-hairline py-2.5 font-label text-[13px]"
       >
-        <span className="whitespace-nowrap">
+        <span className="shrink-0 whitespace-nowrap">
           <span className="font-bold">{t.marketsToday}</span>{" "}
           <span className="text-meta">{t.marketsAsOf}</span>
         </span>
+        <div className="flex min-w-0 flex-1 flex-wrap items-baseline justify-between gap-x-6 gap-y-1.5">
         {MARKET.map((m) => (
           <span key={m.label.id} className="whitespace-nowrap">
             <span className="font-bold">{m.label[lang]}</span>
@@ -306,6 +308,7 @@ export default function Masthead() {
             )}
           </span>
         ))}
+        </div>
       </div>
     </div>
     </>
