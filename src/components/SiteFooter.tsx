@@ -78,6 +78,23 @@ export default function SiteFooter() {
           <p className={bodyClass}>{f.sources}</p>
           <p className={`mt-5 ${headingClass}`}>{f.contactTitle}</p>
           <p className={bodyClass}>{f.contactText}</p>
+          <ul className="mt-3 space-y-1.5">
+            <li>
+              <a href="mailto:ibrahim14102914@gmail.com" className={linkClass}>
+                ibrahim14102914@gmail.com
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://wa.me/6281230943395"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={linkClass}
+              >
+                WhatsApp Redaksi
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 

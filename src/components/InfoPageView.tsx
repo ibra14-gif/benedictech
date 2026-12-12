@@ -31,7 +31,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Redaksi dan kontak",
           paragraphs: [
-            "Penanggung jawab redaksi: Redaksi Benedictech. Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan kepada redaksi; alamat email redaksi resmi akan diumumkan pada halaman ini. Selama alamat tersebut belum tercantum, pembaca dapat menyampaikan tanggapan melalui kanal resmi Benedictech yang diumumkan bersama peluncuran publiknya.",
+            "Penanggung jawab redaksi: Redaksi Benedictech. Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan langsung kepada redaksi melalui email atau WhatsApp berikut:",
           ],
         },
       ],
@@ -114,7 +114,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Newsroom and contact",
           paragraphs: [
-            "Editorial responsibility: the Benedictech Newsroom. Feedback, right of reply, and news tips may be sent to the newsroom; the official newsroom email address will be announced on this page. Until it is listed, readers may reach us through the official Benedictech channels announced with our public launch.",
+            "Editorial responsibility: the Benedictech Newsroom. Feedback, right of reply, and news tips may be sent directly to the newsroom by email or WhatsApp:",
           ],
         },
       ],
@@ -218,6 +218,29 @@ export default function InfoPageView({
           ))}
         </section>
       ))}
+
+      {page === "tentang" && (
+        <ul className="mt-4 space-y-1.5 font-body text-[18px] leading-[1.7]">
+          <li>
+            <a
+              href="mailto:ibrahim14102914@gmail.com"
+              className="text-[#222222] underline-offset-4 hover:text-accent hover:underline"
+            >
+              ibrahim14102914@gmail.com
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://wa.me/6281230943395"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#222222] underline-offset-4 hover:text-accent hover:underline"
+            >
+              WhatsApp Redaksi
+            </a>
+          </li>
+        </ul>
+      )}
 
       <p className="mt-10 border-t border-hairline pt-4">
         <Link

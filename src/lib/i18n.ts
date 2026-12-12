@@ -61,7 +61,7 @@ export const ui = {
         "Feed RSS: TechCrunch, The Verge, DailySocial, dan Ars Technica. Artikel pilihan redaksi merujuk pada sumber yang tercantum di setiap halaman berita.",
       contactTitle: "Kontak Redaksi",
       contactText:
-        "Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan kepada Redaksi Benedictech melalui kanal resmi yang tercantum pada halaman Tentang Kami.",
+        "Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan langsung kepada Redaksi Benedictech:",
       copyright: "© 2026 Benedictech · Berita Bisnis & Teknologi",
     },
   },
@@ -118,7 +118,7 @@ export const ui = {
         "RSS feeds: TechCrunch, The Verge, DailySocial, and Ars Technica. Editor-selected articles cite the source listed on each article page.",
       contactTitle: "Contact the Newsroom",
       contactText:
-        "Feedback, right of reply, and news tips may be sent to the Benedictech Newsroom through the official channel listed on our About page.",
+        "Feedback, right of reply, and news tips may be sent directly to the Benedictech Newsroom:",
       copyright: "© 2026 Benedictech · Business & Technology News",
     },
   },
