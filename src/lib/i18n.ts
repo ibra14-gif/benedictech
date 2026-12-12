@@ -45,7 +45,7 @@ export const ui = {
     backHome: "← Kembali ke Beranda",
     footer: {
       about:
-        "Benedictech adalah media berita bisnis dan teknologi berbahasa Indonesia yang terbit setiap pagi — merangkum dan membedah kabar terpenting agar pembaca memulai hari dengan jernih.",
+        "Benedictech adalah media berita bisnis dan teknologi berbahasa Indonesia yang terbit setiap pagi, merangkum dan membedah kabar terpenting agar pembaca memulai hari dengan jernih.",
       rubrikTitle: "Rubrik",
       aboutTitle: "Tentang Benedictech",
       aboutText:
@@ -102,7 +102,7 @@ export const ui = {
     backHome: "← Back to Home",
     footer: {
       about:
-        "Benedictech is an Indonesian-language business and technology news outlet published every morning — summarizing and examining the stories that matter so readers start the day informed.",
+        "Benedictech is an Indonesian-language business and technology news outlet published every morning, summarizing and examining the stories that matter so readers start the day informed.",
       rubrikTitle: "Sections",
       aboutTitle: "About Benedictech",
       aboutText:

@@ -18,7 +18,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
           heading: "Apa yang kami terbitkan",
           paragraphs: [
             "Setiap pagi Benedictech menyajikan edisi harian yang merangkum dan membedah kabar terpenting seputar bisnis, teknologi, karier, dan regulasi yang berdampak bagi pembaca Indonesia. Edisi disusun ringkas agar dapat dibaca tuntas sebelum hari kerja dimulai, dilengkapi strip pasar dan pilihan editor hari itu.",
-            "Rubrik kami meliputi Startup, Kecerdasan Buatan, Pasar, Keamanan, dan Indonesia — ekonomi digital dan kebijakan yang membentuknya.",
+            "Rubrik kami meliputi Startup, Kecerdasan Buatan, Pasar, Keamanan, dan Indonesia, ekonomi digital dan kebijakan yang membentuknya.",
           ],
         },
         {
@@ -40,7 +40,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
       kicker: "Kebijakan Redaksi",
       title: "Kebijakan Koreksi",
       intro:
-        "Kepercayaan pembaca dibangun dari ketepatan — dan dari keberanian mengakui kesalahan secara terbuka.",
+        "Kepercayaan pembaca dibangun dari ketepatan, dan dari keberanian mengakui kesalahan secara terbuka.",
       sections: [
         {
           heading: "Prinsip arsip permanen",
@@ -51,14 +51,14 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Bagaimana koreksi dilakukan",
           paragraphs: [
-            "Apabila ditemukan kesalahan fakta — angka, nama, tanggal, atribusi, atau konteks yang menyesatkan — redaksi memperbarui artikel dan menambahkan catatan koreksi yang terlihat jelas, menyebutkan apa yang diubah dan kapan perubahan dilakukan.",
+            "Apabila ditemukan kesalahan fakta (angka, nama, tanggal, atribusi, atau konteks yang menyesatkan) redaksi memperbarui artikel dan menambahkan catatan koreksi yang terlihat jelas, menyebutkan apa yang diubah dan kapan perubahan dilakukan.",
             "Kesalahan tipografi ringan yang tidak mengubah makna dapat diperbaiki tanpa catatan. Perubahan judul atau dek yang mengubah makna diperlakukan sebagai koreksi dan dicatat.",
           ],
         },
         {
           heading: "Hak jawab dan laporan kesalahan",
           paragraphs: [
-            "Pihak yang merasa dirugikan oleh pemberitaan berhak menyampaikan hak jawab, dan pembaca yang menemukan dugaan kesalahan dipersilakan melaporkannya kepada Redaksi Benedictech. Setiap laporan ditelaah, dan hasilnya — koreksi, klarifikasi, atau penjelasan — diterbitkan pada artikel terkait.",
+            "Pihak yang merasa dirugikan oleh pemberitaan berhak menyampaikan hak jawab, dan pembaca yang menemukan dugaan kesalahan dipersilakan melaporkannya kepada Redaksi Benedictech. Setiap laporan ditelaah, dan hasilnya (koreksi, klarifikasi, atau penjelasan) diterbitkan pada artikel terkait.",
           ],
         },
       ],
@@ -72,7 +72,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Data yang diproses",
           paragraphs: [
-            "Benedictech tidak mewajibkan pembaca membuat akun untuk membaca berita. Data teknis yang lazim dicatat oleh penyedia infrastruktur — seperti alamat IP, jenis peramban, dan halaman yang diakses — digunakan untuk keamanan, keandalan layanan, dan statistik kunjungan agregat.",
+            "Benedictech tidak mewajibkan pembaca membuat akun untuk membaca berita. Data teknis yang lazim dicatat oleh penyedia infrastruktur (seperti alamat IP, jenis peramban, dan halaman yang diakses) digunakan untuk keamanan, keandalan layanan, dan statistik kunjungan agregat.",
           ],
         },
         {
@@ -84,7 +84,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Perubahan kebijakan",
           paragraphs: [
-            "Apabila Benedictech kelak menyediakan layanan yang memerlukan data pribadi — misalnya buletin email — kebijakan ini akan diperbarui terlebih dahulu dan perubahan pentingnya diumumkan pada halaman ini.",
+            "Apabila Benedictech kelak menyediakan layanan yang memerlukan data pribadi (misalnya buletin email) kebijakan ini akan diperbarui terlebih dahulu dan perubahan pentingnya diumumkan pada halaman ini.",
           ],
         },
       ],
@@ -101,7 +101,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
           heading: "What we publish",
           paragraphs: [
             "Each morning Benedictech publishes a daily edition summarizing and examining the most important stories in business, technology, careers, and regulation affecting Indonesian readers. The edition is kept concise enough to finish before the workday begins, with a market strip and the editor's picks for the day.",
-            "Our sections cover Startups, Artificial Intelligence, Markets, Security, and Indonesia — its digital economy and the policies shaping it.",
+            "Our sections cover Startups, Artificial Intelligence, Markets, Security, and Indonesia, its digital economy and the policies shaping it.",
           ],
         },
         {
@@ -123,7 +123,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
       kicker: "Editorial Policy",
       title: "Corrections Policy",
       intro:
-        "Reader trust is built on accuracy — and on correcting mistakes openly.",
+        "Reader trust is built on accuracy, and on correcting mistakes openly.",
       sections: [
         {
           heading: "A permanent archive",
@@ -134,14 +134,14 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "How corrections are made",
           paragraphs: [
-            "When a factual error is found — a figure, name, date, attribution, or misleading context — the newsroom updates the article and adds a clearly visible correction note stating what changed and when.",
+            "When a factual error is found (a figure, name, date, attribution, or misleading context) the newsroom updates the article and adds a clearly visible correction note stating what changed and when.",
             "Minor typographical fixes that do not change meaning may be made without a note. Headline or summary changes that alter meaning are treated as corrections and recorded.",
           ],
         },
         {
           heading: "Right of reply and error reports",
           paragraphs: [
-            "Anyone who believes they have been harmed by our reporting has a right of reply, and readers who spot a possible error are invited to report it to the Benedictech Newsroom. Every report is reviewed, and the outcome — a correction, clarification, or explanation — is published on the article concerned.",
+            "Anyone who believes they have been harmed by our reporting has a right of reply, and readers who spot a possible error are invited to report it to the Benedictech Newsroom. Every report is reviewed, and the outcome (a correction, clarification, or explanation) is published on the article concerned.",
           ],
         },
       ],
@@ -155,7 +155,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Data processed",
           paragraphs: [
-            "Benedictech does not require readers to create an account to read the news. Technical data routinely recorded by infrastructure providers — such as IP address, browser type, and pages accessed — is used for security, service reliability, and aggregate visit statistics.",
+            "Benedictech does not require readers to create an account to read the news. Technical data routinely recorded by infrastructure providers (such as IP address, browser type, and pages accessed) is used for security, service reliability, and aggregate visit statistics.",
           ],
         },
         {
@@ -167,7 +167,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
         {
           heading: "Policy changes",
           paragraphs: [
-            "If Benedictech later offers services that require personal data — such as an email newsletter — this policy will be updated first and material changes announced on this page.",
+            "If Benedictech later offers services that require personal data (such as an email newsletter) this policy will be updated first and material changes announced on this page.",
           ],
         },
       ],
@@ -176,7 +176,7 @@ const CONTENT: Record<Lang, Record<InfoPageKey, PageContent>> = {
 };
 
 export function infoPageTitle(page: InfoPageKey, lang: Lang): string {
-  return `${CONTENT[lang][page].title} — Benedictech`;
+  return `${CONTENT[lang][page].title} | Benedictech`;
 }
 
 export default function InfoPageView({
@@ -224,8 +224,23 @@ export default function InfoPageView({
           <li>
             <a
               href="mailto:ibrahim14102914@gmail.com"
-              className="text-[#222222] underline-offset-4 hover:text-accent hover:underline"
+              className="inline-flex items-center gap-2 text-[#222222] underline-offset-4 hover:text-accent hover:underline"
             >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
               ibrahim14102914@gmail.com
             </a>
           </li>
@@ -234,8 +249,18 @@ export default function InfoPageView({
               href="https://wa.me/6281230943395"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#222222] underline-offset-4 hover:text-accent hover:underline"
+              className="inline-flex items-center gap-2 text-[#222222] underline-offset-4 hover:text-accent hover:underline"
             >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                className="shrink-0"
+              >
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
               WhatsApp Redaksi
             </a>
           </li>

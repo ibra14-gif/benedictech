@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import HomePage from "@/components/HomePage";
 
 export const metadata: Metadata = {
-  title: "Benedictech — Business & Technology News",
+  title: "Benedictech | Business & Technology News",
   description:
-    "Benedictech is a daily news project summarizing the most important stories in business and technology.",
+    "Benedictech is an Indonesian-language business and technology news outlet published every morning, summarizing and examining the most important stories in business and technology.",
 };
 
 export default function Page() {

@@ -37,9 +37,9 @@ const libre = Libre_Franklin({
 });
 
 export const metadata: Metadata = {
-  title: "Benedictech — Berita Bisnis & Teknologi",
+  title: "Benedictech | Berita Bisnis & Teknologi",
   description:
-    "Benedictech adalah proyek berita harian yang merangkum kabar terpenting dari dunia bisnis dan teknologi.",
+    "Benedictech adalah media berita bisnis dan teknologi berbahasa Indonesia yang terbit setiap pagi, merangkum dan membedah kabar terpenting dari dunia bisnis dan teknologi.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

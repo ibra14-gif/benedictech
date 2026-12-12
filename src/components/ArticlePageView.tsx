@@ -10,7 +10,7 @@ export function articleMetadata(slug: string, lang: Lang): Metadata {
   if (!article) return { title: "Benedictech" };
   const local = localizedArticle(article, lang);
   return {
-    title: `${local.judul} — Benedictech`,
+    title: `${local.judul} | Benedictech`,
     description: local.dek,
     openGraph: article.gambar
       ? { title: local.judul, description: local.dek, images: [article.gambar] }
