@@ -6,33 +6,52 @@ import { usePathname } from "next/navigation";
 import { EDITOR_PICKS_DATE } from "@/lib/editorPicks";
 import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 
+// Strip pasar gaya Market Snapshot: nama tebal, nilai, perubahan berwarna,
+// catatan basis singkat. direction menentukan warna perubahan:
+// "up" hijau, "down" merah, "flat" netral.
 const MARKET = [
   {
-    label: "Bitcoin",
+    label: { id: "Bitcoin", en: "Bitcoin" },
     value: { id: "~US$46.859", en: "~$46,859" },
-    delta: { id: "▼ 0,7% Sabtu pagi", en: "▼ 0.7% Sat morning" },
+    change: { id: "▼ 0,7%", en: "▼ 0.7%" },
+    direction: "down",
+    note: { id: "Sabtu pagi", en: "Sat morning" },
   },
   {
-    label: "Nasdaq",
-    value: { id: "▲ 1,1%", en: "▲ 1.1%" },
-    delta: { id: "penutupan Jumat", en: "Friday close" },
+    label: { id: "Nasdaq", en: "Nasdaq" },
+    value: { id: "", en: "" },
+    change: { id: "▲ 1,1%", en: "▲ 1.1%" },
+    direction: "up",
+    note: { id: "penutupan Jumat", en: "Friday close" },
   },
   {
-    label: "IHSG",
+    label: { id: "IHSG", en: "IHSG" },
     value: { id: "5.194,49", en: "5,194.49" },
-    delta: { id: "▼ 2,22% penutupan Jumat", en: "▼ 2.22% Friday close" },
+    change: { id: "▼ 2,22%", en: "▼ 2.22%" },
+    direction: "down",
+    note: { id: "penutupan Jumat", en: "Friday close" },
   },
   {
-    label: "USD/IDR",
+    label: { id: "USD/IDR", en: "USD/IDR" },
     value: { id: "Rp18.408", en: "Rp18,408" },
-    delta: { id: "spot penutupan Jumat", en: "Friday closing spot" },
+    change: { id: "", en: "" },
+    direction: "flat",
+    note: { id: "spot penutupan Jumat", en: "Friday closing spot" },
   },
   {
-    label: "Emas",
+    label: { id: "Emas", en: "Gold" },
     value: { id: "~US$3.745", en: "~$3,745" },
-    delta: { id: "datar penutupan Jumat", en: "flat Friday close" },
+    change: { id: "datar", en: "flat" },
+    direction: "flat",
+    note: { id: "penutupan Jumat", en: "Friday close" },
   },
-];
+] as const;
+
+const CHANGE_COLOR: Record<string, string> = {
+  up: "text-[#1a7f37]",
+  down: "text-accent",
+  flat: "text-meta",
+};
 
 function langFromPathname(pathname: string): Lang {
   return pathname === "/en" || pathname.startsWith("/en/") ? "en" : "id";
@@ -137,8 +156,9 @@ export default function Masthead() {
     </header>
 
     {/* Navigasi sticky: menu topik + toggle bahasa tetap terlihat saat scroll */}
-    <div ref={barRef} className="sticky top-0 z-40 border-b border-ink bg-paper/95 shadow-[0_1px_0_rgba(18,18,18,0.08)] backdrop-blur">
-      <div className="mx-auto flex w-full max-w-[1240px] items-center gap-4 px-4 md:px-6">
+    <div ref={barRef} className="sticky top-0 z-40 bg-paper/95 backdrop-blur">
+      <div className="mx-auto w-full max-w-[1240px] px-4 md:px-6">
+      <div className="flex items-center gap-4 border-b border-ink shadow-[0_1px_0_rgba(18,18,18,0.08)]">
         <nav
           className={`flex flex-1 flex-wrap items-center gap-x-6 gap-y-1 py-3 transition-all duration-300 md:gap-x-10 ${
             stuck ? "justify-start" : "justify-center"
@@ -156,33 +176,36 @@ export default function Masthead() {
         </nav>
         <div className="shrink-0">{langToggle}</div>
       </div>
+      </div>
     </div>
 
     <div className="mx-auto w-full max-w-[1240px] px-4 md:px-6">
 
-      {/* Strip pasar */}
+      {/* Strip pasar gaya Market Snapshot */}
       <div
         id="pasar-strip"
-        className="flex flex-wrap items-baseline gap-x-6 gap-y-1 py-2.5 font-label text-[12px]"
+        className="flex flex-wrap items-baseline gap-x-8 gap-y-1.5 border-b border-hairline py-2.5 font-label text-[13px]"
       >
-        <span className="font-bold uppercase tracking-[0.18em]">
-          {t.marketsToday}
-        </span>
-        <span className="uppercase tracking-[0.12em] text-meta">
-          {t.marketsAsOf}
+        <span className="whitespace-nowrap">
+          <span className="font-bold">{t.marketsToday}</span>{" "}
+          <span className="text-meta">{t.marketsAsOf}</span>
         </span>
         {MARKET.map((m) => (
-          <span key={m.label} className="whitespace-nowrap">
-            <span className="text-meta">{m.label} </span>
-            <span className="font-semibold">{m.value[lang]}</span>
-            {m.delta[lang] && (
-              <span className="text-meta"> {m.delta[lang]}</span>
+          <span key={m.label.id} className="whitespace-nowrap">
+            <span className="font-bold">{m.label[lang]}</span>
+            {m.value[lang] && <span> {m.value[lang]}</span>}
+            {m.change[lang] && (
+              <span className={`font-semibold ${CHANGE_COLOR[m.direction]}`}>
+                {" "}
+                {m.change[lang]}
+              </span>
+            )}
+            {m.note[lang] && (
+              <span className="text-[11px] text-meta"> {m.note[lang]}</span>
             )}
           </span>
         ))}
       </div>
-
-      <div className="rule-double" />
     </div>
     </>
   );
