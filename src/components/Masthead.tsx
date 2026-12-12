@@ -65,6 +65,94 @@ function counterpartHref(pathname: string, target: Lang): string {
   return stripped === "" ? "/" : stripped;
 }
 
+// Perpindahan bahasa mempertahankan posisi baca: sebelum navigasi, simpan
+// jangkar berupa indeks blok teks pertama yang terlihat di <main> beserta
+// jaraknya dari atas layar, plus proporsi scroll sebagai cadangan. Sesudah
+// halaman bahasa tujuan termuat, posisi dipulihkan ke blok yang sama.
+// Panjang teks ID dan EN berbeda, jadi jangkar blok lebih tepat daripada
+// piksel persis. Pemulihan hanya berlaku untuk klik toggle bahasa;
+// navigasi tautan lain tetap mulai dari atas seperti biasa.
+const LANG_SCROLL_KEY = "benedictech-lang-scroll";
+
+type LangScrollAnchor = {
+  href: string;
+  index: number;
+  offset: number;
+  ratio: number;
+};
+
+function contentBlocks(): HTMLElement[] {
+  return Array.from(
+    document.querySelectorAll<HTMLElement>(
+      "main h1, main h2, main h3, main p, main li, main blockquote",
+    ),
+  ).filter((el) => el.offsetHeight > 0);
+}
+
+function saveLangScroll(href: string) {
+  try {
+    const blocks = contentBlocks();
+    let index = -1;
+    let offset = 0;
+    for (let i = 0; i < blocks.length; i++) {
+      const rect = blocks[i].getBoundingClientRect();
+      if (rect.bottom > 80) {
+        index = i;
+        offset = rect.top;
+        break;
+      }
+    }
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const anchor: LangScrollAnchor = {
+      href,
+      index,
+      offset,
+      ratio: max > 0 ? window.scrollY / max : 0,
+    };
+    sessionStorage.setItem(LANG_SCROLL_KEY, JSON.stringify(anchor));
+  } catch {
+    // sessionStorage tidak tersedia; navigasi berjalan seperti biasa.
+  }
+}
+
+function restoreLangScroll(pathname: string) {
+  let anchor: LangScrollAnchor | null = null;
+  try {
+    const raw = sessionStorage.getItem(LANG_SCROLL_KEY);
+    if (!raw) return;
+    sessionStorage.removeItem(LANG_SCROLL_KEY);
+    anchor = JSON.parse(raw) as LangScrollAnchor;
+  } catch {
+    return;
+  }
+  if (!anchor || anchor.href !== pathname) return;
+
+  let cancelled = false;
+  const cancel = () => {
+    cancelled = true;
+  };
+  window.addEventListener("wheel", cancel, { passive: true, once: true });
+  window.addEventListener("touchmove", cancel, { passive: true, once: true });
+
+  const apply = () => {
+    if (cancelled || !anchor) return;
+    const blocks = contentBlocks();
+    if (anchor.index >= 0 && blocks[anchor.index]) {
+      const delta = blocks[anchor.index].getBoundingClientRect().top - anchor.offset;
+      if (Math.abs(delta) > 1) window.scrollBy(0, delta);
+    } else {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (max > 0) window.scrollTo(0, anchor.ratio * max);
+    }
+  };
+
+  // Beberapa percobaan untuk mengimbangi gambar/font yang termuat belakangan
+  // dan menggeser tata letak; berhenti begitu pembaca menggeser sendiri.
+  requestAnimationFrame(() => requestAnimationFrame(apply));
+  window.setTimeout(apply, 200);
+  window.setTimeout(apply, 600);
+}
+
 export default function Masthead() {
   const pathname = usePathname() ?? "/";
   const lang = langFromPathname(pathname);
@@ -74,6 +162,11 @@ export default function Masthead() {
   useEffect(() => {
     document.documentElement.lang = lang;
   }, [lang]);
+
+  // Pulihkan posisi baca sesudah perpindahan bahasa (bila ada jangkar).
+  useEffect(() => {
+    restoreLangScroll(pathname);
+  }, [pathname]);
 
   // Menu di tengah saat tampilan awal; bergeser ke kiri begitu bar sticky menempel.
   const barRef = useRef<HTMLDivElement>(null);
@@ -106,6 +199,10 @@ export default function Masthead() {
     >
       <Link
         href={counterpartHref(pathname, "id")}
+        scroll={false}
+        onClick={() => {
+          if (lang !== "id") saveLangScroll(counterpartHref(pathname, "id"));
+        }}
         aria-current={lang === "id" ? "true" : undefined}
         className={
           lang === "id"
@@ -118,6 +215,10 @@ export default function Masthead() {
       <span aria-hidden="true">|</span>
       <Link
         href={counterpartHref(pathname, "en")}
+        scroll={false}
+        onClick={() => {
+          if (lang !== "en") saveLangScroll(counterpartHref(pathname, "en"));
+        }}
         aria-current={lang === "en" ? "true" : undefined}
         className={
           lang === "en"
