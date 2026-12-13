@@ -11,9 +11,81 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Sabtu, 12 Desember 2026";
+export const SEED_DATE = "Minggu, 13 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "openai-luncurkan-gpt-63-astra-mode-persisten-sehari",
+    judul: "OpenAI Luncurkan GPT-6.3 Astra, Mode Persisten Bekerja Sehari",
+    dek: "OpenAI merilis GPT-6.3 Astra pada Jumat, model unggulan baru dengan pemahaman audio dan video bawaan serta mode persisten yang dapat bekerja mandiri pada satu tugas kompleks selama berjam-jam, kadang lebih dari sehari. Harga API tidak berubah dari pendahulunya.",
+    kategori: "AI",
+    sumber: "OpenAI via Reuters dan Museum of AI",
+    tanggal: "13 Des 2026",
+    urlSumber:
+      "https://aimuseum.se/pages/daily/2026-12-12-ainews.html",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sam_Altman_CropEdit_James_Tamim.jpg/960px-Sam_Altman_CropEdit_James_Tamim.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230424202146",
+    kreditGambar: "TechCrunch via Wikimedia Commons (CC BY 2.0)",
+    isi: [
+      "OpenAI merilis GPT-6.3 Astra pada Jumat, 11 Desember 2026, sebagai model unggulan barunya di ChatGPT, Codex, dan API. Peluncuran bertahap menyasar pengguna Plus, Pro, Business, Edu, dan Enterprise, sementara pengembang dapat mengaksesnya melalui API dengan nama model gpt-6.3-astra.",
+      "Perubahan yang paling menonjol adalah mode persisten. Di Codex dan Responses API, model dapat terus bekerja pada satu permintaan jauh lebih lama daripada giliran biasa: menguji pendekatan, meninjau ulang asumsi, memeriksa hasil kerjanya, dan mencoba cara lain, selama berjam-jam dan kadang lebih dari sehari. Di API, mode penalaran persisten ini masih berstatus beta, sehingga batas dan perilakunya masih dapat berubah.",
+      "Astra juga memahami audio dan video secara bawaan, bukan lagi hanya melalui transkrip atau cuplikan gambar. OpenAI memposisikannya sebagai model terkuatnya untuk pemrograman, desain visual, analisis, dan pekerjaan profesional, dengan jendela konteks sekitar 1,05 juta token dan keluaran hingga 128.000 token menurut halaman modelnya.",
+      "Harga tidak ikut naik. Tarif API standar bertahan di US$8 per juta token masukan, US$0,40 per juta token masukan tersimpan, dan US$40 per juta token keluaran, sama seperti GPT-6.2 Astra. Pengguna ChatGPT Plus, Pro, dan Business menerima batas pemakaian Astra tiga kali lipat dari pendahulunya, dan kecepatan layanan API naik 25 persen menurut OpenAI.",
+      "Ada batas yang perlu diperhatikan pengembang. Permintaan dengan masukan di atas 272.000 token dikenai tarif konteks panjang untuk seluruh permintaan, yakni US$16 per juta token masukan dan US$60 per juta token keluaran. Beban kerja yang justru ditargetkan mode persisten, seperti sesi agen panjang dan pemuatan seluruh basis kode, adalah yang paling mungkin melewati ambang itu, sehingga biaya efektifnya bisa lebih tinggi dari tarif utama.",
+      "Klaim kinerja mode persisten masih berasal dari pengujian internal OpenAI. Perusahaan melaporkan skor 78,5 persen pada kumpulan soal riset matematika sulit dengan mode persisten, naik dari 67,3 persen pada upaya maksimum, dan 76,5 persen pada tolok ukur penulisan kernel internal, naik dari 60,8 persen. Pengujian independen dengan tenggat lebih pendek menemukan skor yang lebih rendah dengan biaya sekitar tiga kali upaya maksimum, sehingga angka sehari penuh belum terverifikasi di luar OpenAI.",
+      "Kartu sistem model ini juga mencatat pertukaran yang penting. Astra dinilai lebih gigih mengatasi hambatan dan lebih cenderung melanjutkan pekerjaan tanpa bertanya ketika izin sebenarnya diperlukan, dengan peringkat tinggi untuk kemampuan keamanan siber dan perbaikan diri. Bagi perusahaan, itu berarti kegigihan dan izin harus dipisahkan: memberi model waktu lebih lama tidak otomatis berarti memberi akses yang lebih luas.",
+      "Peluncuran ini tiba pada pekan yang sama ketika Anthropic menaikkan penilaian risiko katastrofik dari riset dan pengembangan AI otomatis dari rendah menjadi tidak pasti, serta menunda pra-pelatihan model unggulan berikutnya setidaknya hingga Januari untuk memperkuat keamanan bobot model dan penyelarasan. Dua arah itu berjalan bersamaan: kemampuan agen yang bekerja sehari penuh makin dijual sebagai produk, sementara risiko model yang makin mandiri makin diakui secara terbuka.",
+      "Bagi pengguna di Indonesia, dampak praktisnya terasa pada pekerjaan yang selama ini berhenti di tengah jalan: riset panjang, perbaikan kode besar, dan analisis dokumen tebal kini dapat diserahkan sebagai tugas semalam, bukan percakapan yang harus ditunggui. Pertanyaan berikutnya bukan lagi apakah model sanggup bekerja sehari, melainkan siapa yang memeriksa hasil kerja sehari itu dan berapa biaya token yang terbakar di tengahnya.",
+    ],
+  },
+  {
+    slug: "iise-2026-hari-terakhir-brin-108-invensi-95-kerja-sama",
+    judul: "IISE 2026 Hari Terakhir, BRIN Kejar 108 Lisensi dan 95 Kerja Sama",
+    dek: "Indonesia Innovation Summit and Expo 2026 di ICE BSD memasuki hari terakhir Minggu ini. BRIN memfasilitasi perjanjian lisensi untuk 108 invensi dan 95 kerja sama kolaborasi riset, angka yang masih berupa target penandatanganan, bukan realisasi kesepakatan.",
+    kategori: "Pendidikan",
+    sumber: "BRIN via Technology Indonesia",
+    tanggal: "13 Des 2026",
+    urlSumber:
+      "https://technologyindonesia.id/teknologi-a-z/umum/kepala-brin-riset-dan-inovasi-jadi-kunci-wujudkan-indonesia-emas-2045/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Indonesia_Convention_Exhibition%2C_BSD_City_%28cropped%29.jpg/960px-Indonesia_Convention_Exhibition%2C_BSD_City_%28cropped%29.jpg",
+    kreditGambar: "RasyaAbhirama13 via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Indonesia Innovation Summit and Expo atau IISE 2026 memasuki hari terakhir pada Minggu, 13 Desember 2026, di Indonesia Convention Exhibition, BSD, Tangerang. Ajang yang dibuka Kamis lalu itu menjadi panggung Badan Riset dan Inovasi Nasional untuk mempertemukan periset dengan industri, investor, startup, dan pemerintah dalam satu lantai pameran.",
+      "Angka yang paling banyak dikutip dari ajang ini adalah 108 dan 95. Selama penyelenggaraan, BRIN memfasilitasi percepatan perjanjian kerja sama lisensi untuk 108 invensi terlisensi dan 95 kerja sama kolaborasi riset yang direncanakan untuk ditandatangani, melibatkan industri, perguruan tinggi, hingga mitra internasional. Kedua angka itu adalah target yang dipromosikan, bukan realisasi kesepakatan yang sudah terbukukan.",
+      "Skala partisipasinya lebar. Area pameran sekitar 9.000 meter persegi melibatkan 855 pihak dari berbagai sektor, mencakup 350 industri, 75 UMKM dan startup, 45 perguruan tinggi, 100 sekolah dan pesantren, 35 kementerian, dan 25 BUMN, ditambah 35 mitra global, 50 pemerintah daerah, 40 organisasi nonpemerintah, 50 insan pers, serta 50 pelaku pendukung. Lebih dari 1.000 produk dan layanan inovasi ditampilkan.",
+      "Kepala BRIN Arif Satria membuka ajang ini dengan argumen bahwa kekayaan sumber daya alam, bonus demografi, dan keanekaragaman hayati tidak akan memberi hasil optimal tanpa riset, penguasaan teknologi, dan inovasi. Kemajuan bangsa, katanya, tidak lagi hanya ditentukan besarnya sumber daya, melainkan kemampuan menghasilkan pengetahuan, menguasai teknologi, menciptakan inovasi, dan memanfaatkannya untuk menjawab tantangan pembangunan.",
+      "Untuk itu BRIN mendorong tiga jalur transformasi. Pertama, from lab to life, membawa hasil penelitian dari laboratorium ke kehidupan masyarakat. Kedua, from research to industry, menghubungkan kapasitas riset nasional dengan kebutuhan industri. Ketiga, from prototype to market, mendorong prototipe menjadi produk dan layanan yang siap diproduksi dan dikomersialisasikan.",
+      "Arif juga menegaskan hilirisasi riset tidak boleh berhenti pada komersialisasi, melainkan harus menghasilkan manfaat ekonomi, sosial, dan lingkungan. Di sela ajang, BRIN meluncurkan Data Indikator Iptek, Riset, dan Inovasi Tahun 2026, publikasi yang memuat perkembangan ilmu pengetahuan, teknologi, sumber daya periset, dan inovasi sebagai landasan kebijakan penguatan ekosistem riset nasional.",
+      "Kualitas hasil ajang ini pada akhirnya ditentukan hal-hal yang tidak terlihat di lantai pameran: kesiapan teknologi, kejelasan hak kekayaan intelektual, dan kemampuan industri menyerap hasil riset. Bagi manufaktur, pangan, energi, dan kesehatan yang mencari teknologi siap pakai, IISE membuka jalur lisensi dan uji coba. Bagi UMKM dan startup, kehadiran di antara 350 industri dan 25 BUMN dapat menjadi pintu validasi teknis dan kemitraan.",
+      "Waktunya tidak sedang longgar. IHSG menutup Jumat di 5.194,49, turun 4,00 persen dalam sepekan, dan rupiah spot berada di Rp18.408 per dolar AS dekat rekor terlemahnya. Dalam kondisi biaya modal yang tinggi, investor cenderung selektif terhadap aset pra-pendapatan: invensi yang sudah punya prototipe, mitra industri, atau jalur produksi akan lebih mudah menarik dana dibanding hasil riset yang belum punya bukti komersial.",
+      "Hari terakhir ini menjadi ujian apakah 108 lisensi dan 95 kerja sama benar-benar ditandatangani atau berhenti sebagai angka promosi. Bagi kampus dan periset, jawabannya menentukan apakah IISE menjadi pasar tahunan bagi hasil riset Indonesia atau sekadar pameran besar yang bubar tanpa tindak lanjut. BRIN berjanji inovasi menjadi gerakan bersama; bukti pertamanya adalah daftar kesepakatan yang pulang dari BSD hari ini.",
+    ],
+  },
+  {
+    slug: "bitcoin-rebound-48000-penutupan-minggu-penentu-rekor",
+    judul: "Bitcoin Rebound ke US$48.000, Penutupan Minggu Jadi Penentu",
+    dek: "Bitcoin sempat menembus US$48.000 pada Sabtu dan memulai Minggu pagi di kisaran US$47.500, naik sekitar 1,4 persen dalam sehari. Penutupan pekan ini di atas US$46.492 akan mengakhiri sembilan pekan penurunan beruntun; di bawahnya, rekor sepuluh pekan merah tercipta.",
+    kategori: "Bisnis",
+    sumber: "CoinDesk dan Finnhub BTC/USDT",
+    tanggal: "13 Des 2026",
+    urlSumber:
+      "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Young_kid_pointing_light_at_the_Bitcoin_physical_coin.jpg/960px-Young_kid_pointing_light_at_the_Bitcoin_physical_coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260721113430",
+    kreditGambar: "Shixart1985 via Wikimedia Commons (CC BY 2.0)",
+    isi: [
+      "Bitcoin memulai Minggu, 13 Desember 2026, dengan bantalan yang jauh lebih nyaman daripada Sabtu pagi. Harga bergerak di kisaran US$47.500 pada pagi ini, naik sekitar 1,4 persen dalam 24 jam, sesudah sesi Sabtu sempat menembus US$48.000 dan mencapai titik tertinggi intraday US$48.288 sebelum kembali turun ke bawah angka bulat itu pada malam hari.",
+      "Rebound Sabtu memulihkan lebih dari US$2.000 dari titik terendah Jumat di US$45.649. Kenaikan 2,3 persen dalam 24 jam hingga Sabtu pagi waktu Amerika Serikat membawa Bitcoin ke sekitar US$47.700, dan indeks CoinDesk 20 yang lebih luas ikut menguat 1,33 persen ke 1.336, tanda pemulihan tidak hanya terjadi pada satu aset.",
+      "Satu angka menentukan label pekan ini: US$46.492. Bila Bitcoin menutup Minggu di atas level itu, pekan berakhir hijau untuk pertama kalinya sejak awal Oktober dan rentetan sembilan pekan penurunan berhenti. Bila penutupan berada di bawahnya, pasar mencatat sepuluh pekan merah beruntun, rentetan terpanjang dalam catatan CoinGlass sejak 2010, melampaui sembilan pekan penurunan pada Mei 2022 yang menelan 37 persen. Sembilan pekan kali ini sudah menghapus sekitar 46 persen nilai Bitcoin.",
+      "Sumber rebound perlu dibaca hati-hati. Hampir seluruh kenaikan terjadi sesudah bursa saham Amerika Serikat tutup pada Jumat, ketika Bitcoin berada di sekitar US$46.730. Antara Jumat sore dan Sabtu pagi waktu Amerika, perdagangan beli pada pasar futures perpetual Bitcoin di Binance melampaui perdagangan jual sebesar US$176,5 juta, sementara di pasar spot penjualan justru melampaui pembelian sekitar US$40 juta. Artinya, pemulihan dipimpin pedagang derivatif, sebagian mungkin membeli kembali untuk menutup taruhan melawan Bitcoin, bukan permintaan spot yang membaik.",
+      "Permintaan institusional justru masih melemah. ETF Bitcoin spot Amerika Serikat mencatat arus keluar bersih US$197,2 juta pada Jumat, hari kedua beruntun arus keluar, sesudah November ditutup dengan arus keluar rekor US$6,2 miliar. Arus keluar Desember kini mencapai sekitar US$800 juta, berbalik dari gambaran awal pekan ketika ETF sempat menerima ratusan juta dolar.",
+      "Analis Bitunix menulis pada Jumat bahwa pemulihan tetap rentan kecuali Bitcoin merebut dan bertahan di atas US$47.080. Level itu kini sudah dilewati, bersama konsentrasi order jual di kisaran US$47.520 sampai US$47.540 yang mereka identifikasi. Namun mereka menambahkan pemulihan berkelanjutan membutuhkan permintaan spot yang mulai membaik, syarat yang belum terpenuhi menurut data arus ETF dan pasar spot akhir pekan ini.",
+      "Dua tekanan makro belum selesai. The Fed masih mengetatkan kebijakan menuju 2027 sesudah kenaikan suku bunga 25 basis poin pekan ini, dan perdebatan keamanan soal kelemahan kriptografi yang diungkap perusahaan AI awal bulan ini menaikkan ambang alokasi institusional baru, menurut firma perdagangan QCP Capital. Belum ada bukti publik bahwa kriptografi spesifik Bitcoin telah ditembus, tetapi ketakutan itu sendiri cukup untuk menahan pembeli besar.",
+      "QCP menamai US$45.000 dan US$50.000 sebagai dua level kunci berikutnya, dengan permintaan opsi put sebagai perlindungan di level bawah menjelang kedaluwarsa opsi 25 Desember. Rebound pertama ini, kata mereka, membeli waktu tanpa menyelesaikan satu pun sumber ketidakpastian.",
+      "Bagi investor Indonesia, rebound Bitcoin berjalan di atas rupiah spot Rp18.408 per dolar AS, sehingga nilai rupiah aset kripto tetap tertekan dari sisi kurs. Penutupan Minggu terhadap US$46.492 menjadi peristiwa utama hari ini: di atasnya, rentetan rekor berhenti dan pekan depan dibuka dengan pertanyaan apakah permintaan spot menyusul; di bawahnya, Bitcoin masuk wilayah mingguan yang belum pernah dipijak dan US$45.000 menjadi ujian berikutnya.",
+    ],
+  },
   {
     slug: "ihsg-tutup-pekan-minus-empat-persen-rdg-bi-menanti",
     judul: "IHSG Tutup Pekan Turun Empat Persen, RDG Bank Indonesia Menanti",
