@@ -21,7 +21,7 @@ export const ui = {
       education: "Pendidikan",
     },
     marketsToday: "Pasar Hari Ini",
-    marketsAsOf: "Per 13 Des 2026",
+    marketsAsOf: "Per 14 Des 2026",
     latest: "Terkini",
     byline: "Oleh Redaksi Benedictech",
     photo: "Foto",
@@ -80,7 +80,7 @@ export const ui = {
       education: "Education",
     },
     marketsToday: "Markets Today",
-    marketsAsOf: "As of Dec 13, 2026",
+    marketsAsOf: "As of Dec 14, 2026",
     latest: "Latest",
     byline: "By the Benedictech Newsroom",
     photo: "Photo",
@@ -143,6 +143,9 @@ const CATEGORY_EN: Record<string, string> = {
   "Ekonomi Digital": "Digital Economy",
   Startup: "Startups",
   AI: "AI",
+  Pendidikan: "Education",
+  Karir: "Careers",
+  Regulasi: "Regulation",
 };
 
 export function translateCategory(kategori: string, lang: Lang): string {

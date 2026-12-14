@@ -12,10 +12,10 @@ import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 const MARKET = [
   {
     label: { id: "Bitcoin", en: "Bitcoin" },
-    value: { id: "~US$47.522", en: "~$47,522" },
-    change: { id: "▲ 1,4%", en: "▲ 1.4%" },
+    value: { id: "~US$47.712", en: "~$47,712" },
+    change: { id: "▲ 0,4%", en: "▲ 0.4%" },
     direction: "up",
-    note: { id: "Minggu pagi", en: "Sun morning" },
+    note: { id: "Senin pagi", en: "Mon morning" },
   },
   {
     label: { id: "Nasdaq", en: "Nasdaq" },
@@ -40,10 +40,10 @@ const MARKET = [
   },
   {
     label: { id: "Emas", en: "Gold" },
-    value: { id: "~US$3.745", en: "~$3,745" },
-    change: { id: "datar", en: "flat" },
-    direction: "flat",
-    note: { id: "penutupan Jumat", en: "Friday close" },
+    value: { id: "~US$3.730", en: "~$3,730" },
+    change: { id: "▲ 1,2%", en: "▲ 1.2%" },
+    direction: "up",
+    note: { id: "spot penutupan Jumat", en: "Friday closing spot" },
   },
 ] as const;
 

@@ -8,6 +8,52 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi": {
+    "judul": "G20 Miami Summit Opens, Prabowo Brings Deregulation and AI Innovation",
+    "dek": "The G20 summit runs Dec. 14-15, 2026 at Trump National Doral Miami. President Prabowo Subianto joins three main sessions, growth and deregulation, energy abundance, and innovation, targeting investment, jobs, and downstreaming.",
+    "isi": [
+        "The Group of 20 summit opens on Monday, Dec. 14, 2026, at Trump National Doral Miami in the United States and runs through Tuesday. President Prabowo Subianto is accompanied by Coordinating Minister for Economic Affairs Airlangga Hartarto, who also leads Indonesia's G20 Sherpa track and coordinates national economic issues.",
+        "This year's United States G20 presidency takes a back-to-basics approach, returning the forum to economic growth and financial stability. Its four main topics are Growth and Deregulation, Energy Abundance, Innovation, and Trade. The draft Doral Leaders' Declaration was negotiated at the fourth Sherpa meeting in Miami on Dec. 10-12 and is scheduled for adoption at this summit.",
+        "Prabowo is scheduled to join three of the four main sessions: growth and deregulation, energy abundance, and innovation. Indonesia is pressing faster investment, job creation, energy security, industrial downstreaming, and critical mineral development as the priorities it brings to the negotiating table.",
+        "On growth, the draft declaration covers regulatory modernization, stronger micro, small and medium enterprises, human resource development, value chain resilience, macroeconomic stability, and developing country debt resolution. Indonesia is pushing for global growth that stays inclusive and leaves adequate policy space for developing countries.",
+        "On energy, members discuss security, affordability, and diversification of energy sources, stronger grids and infrastructure, and critical minerals. For Indonesia, this agenda connects directly to downstreaming and the place of critical minerals in global supply chains, two themes that also anchor the government's economic diplomacy in other forums.",
+        "The innovation agenda places new technology and artificial intelligence, including what it calls Super Intelligence, as a productivity driver with a human-centered, risk-based approach. That wording matters because a G20 declaration becomes policy language for many countries: AI is promoted as a productivity engine, but still framed by an obligation to manage its risks.",
+        "Beyond the formal sessions, Prabowo is scheduled to attend the leaders' dinner hosted by President Donald J. Trump at Mar-a-Lago in Palm Beach, along with several bilateral meetings. The Indonesian delegation is also preparing an Indonesia-US CEO Forum and exploring a number of business agreements, following the G20 Global Business Leaders Summit and CEO Reception.",
+        "The timing coincides with pressure in domestic markets. The IHSG closed Friday at 5,194.49, down 4.00 percent on the week, the rupiah spot rate sits at Rp18,408 per US dollar, and Bank Indonesia enters its board meeting on Dec. 15-16. In those conditions, the summit result that matters most for Indonesia is not the declaration's wording, but the business deals and market access that actually come home from Miami.",
+        "Airlangga said G20 success for Indonesia is measured not only by reaching a declaration, but by the forum's ability to produce real opportunities for growth and welfare. The test over the next two days is whether the deregulation, energy, and innovation agenda turns into investment and jobs, or stops as shared language among leaders."
+    ]
+  },
+  "permen-esdm-13-2026-perdagangan-karbon-enam-subsektor": {
+    "judul": "ESDM Regulation 13/2026 Socialized, Carbon Trading Reaches Six Subsectors",
+    "dek": "The Energy and Mineral Resources Ministry socializes Ministerial Regulation No. 13 of 2026 on carbon trading procedures in the energy sector on Monday in Jakarta. The rule under Presidential Regulation 110/2025 expands coverage to six subsectors and opens a new non-tax revenue source from carbon.",
+    "isi": [
+        "The Ministry of Energy and Mineral Resources socializes Ministerial Regulation No. 13 of 2026 on Carbon Trading Procedures in the Energy Sector on Monday, Dec. 14, 2026, at the Ayana Midplaza Hotel in Jakarta. The event is led by Director General of New, Renewable Energy and Energy Conservation Eniya Listiani Dewi, based on an invitation letter dated Dec. 11, 2026.",
+        "The regulation implements Presidential Regulation No. 110 of 2025 on carbon economic value instruments and national greenhouse gas emission control. It provides the legal basis for carbon trading in the energy sector and supports the national emission control target.",
+        "Its biggest change is scope. Greenhouse gas emission trading and offsets are no longer limited to power generation, but extend to six subsectors: power generation, oil and gas, transport, buildings, non-IPPU industry, and minerals and coal. In other words, nearly the whole Indonesian energy chain now sits inside the same carbon market framework.",
+        "The invitation list reflects that breadth. From the energy sector it includes PLN, PLN Indonesia Power, PLN Nusantara Power, Pertamina, Pertamina Hulu Energi, Medco E&P Indonesia, BP Berau, Kilang Pertamina Internasional, and Pertamina Geothermal Energy, plus ministries and agencies, industry associations, validation and verification bodies, and international development partners.",
+        "The agenda runs in two sessions. The first covers the regulation itself, including policy direction on energy sector emission offsets and power generation emission trading. The second, a panel from 1:30 to 4:00 p.m. Western Indonesia Time, covers offset implementation, carbon capture and storage or CCS/CCUS within carbon trading, and power generation emission trading, involving the renewable energy, oil and gas, and electricity directorates general.",
+        "There is a fiscal side that is not small. Eniya said the rule opens a new source of non-tax state revenue for the ministry from carbon, beyond geothermal, its existing source. She made the statement at an OJK national seminar in Jakarta on Nov. 30, 2026, and it gives the state a direct interest in making this market actually work, not merely exist on paper.",
+        "The starting capital is claimed to be sufficient. Energy sector carbon emission reductions through 2026 reached about 193 million tons of CO2, above the government target of 187 million tons, and serve as a footing toward a 358 million ton reduction target in 2030. Those are government-reported achievements; their market value depends on how credible the recording and verification are.",
+        "Parliamentary support has been stated. House Commission XII member Bambang Patijaya said the energy sector carbon economic value rule creates legal certainty and triggers low-carbon investment flows, and that his commission will oversee implementation so the energy transition delivers real economic benefit and opens state revenue.",
+        "For businesses, today's socialization is the start of homework: understanding offset and emission trading mechanisms, preparing verifiable emission data, and judging whether CCS/CCUS projects fit the scheme. The government targets carbon trading that is effective, transparent, accountable, and high in integrity. Those four words are the real test, because a carbon market is only worth something when buyers trust the units being traded."
+    ]
+  },
+  "54-persen-pekerja-indonesia-pakai-ai-perusahaan-tertinggal": {
+    "judul": "54 Percent of Indonesian Workers Use AI, Companies Still Lag",
+    "dek": "Generative AI penetration among Indonesian workers has reached 54 percent, among the highest in Southeast Asia, but only about 30 percent of organizations have integrated AI into work processes. That gap is now companies' homework.",
+    "isi": [
+        "Generative artificial intelligence penetration among Indonesian workers has reached 54 percent, one of the highest rates in Southeast Asia. The figure was presented by Workday ASEAN General Manager Jess O'Reilly at a media meeting in Jakarta and reported by Investor Daily on Sunday, Dec. 13, 2026.",
+        "The problem is that worker adoption is not matched by company readiness. Only about 30 percent of organizations have integrated AI into work processes, while 86 percent of respondents say AI improves their daily work experience. In some cases, AI adoption actually adds to employees' workload, a sign that work processes have not yet adjusted to the technology.",
+        "Jess called the gap between AI technology capability and company readiness one of the biggest challenges for businesses, in Indonesia and globally. The two main blockers are data management and change management: many companies still keep human resource and finance data scattered across different systems, making it hard for management to get a whole picture of the organization.",
+        "The example is concrete. One Indonesian bank uses different systems for recruitment, talent management, and payroll, while succession planning still runs on spreadsheets. AI quality depends heavily on the data it uses, so companies with strong, integrated data foundations tend to be readier to adopt AI with adequate controls.",
+        "The market potential is large. Indonesia's AI sector is projected to reach $10.88 billion in 2030 growing 28.7 percent a year, and the National AI Roadmap targets the technology lifting gross domestic product by 12 percent or $366 billion in 2030. Both figures are projections and targets, not achievements, and both depend on the readiness now in question.",
+        "The demographic capital helps. Indonesia's median workforce age is estimated at around 29, and younger workers tend to learn new technology faster. But Jess judged Indonesia neither significantly behind nor far ahead of other Southeast Asian countries, since the Philippines also has a relatively young workforce.",
+        "The next competition is talent. Companies are competing for digital and AI skilled workers across ASEAN, and the challenge is not only hiring, but retaining, reskilling, and supporting employees' career development. For workers, bargaining power shifts from merely being able to use AI to being able to change how work is done with AI.",
+        "AI's role in companies is also shifting, from automating manual work toward supporting decisions, including predictive analysis and AI agents for recruitment, payroll, taxation, and succession planning. Jess judged that what changes is not jobs disappearing, but tasks within jobs changing drastically, so companies must remap the division of tasks between people and technology.",
+        "There are examples of foundations already built. JAPFA integrated about 45,000 employees from several countries and business units onto one platform in eight months, BINUS University integrated human resources, finance, and business planning, and tiket.com digitized human resource administration that previously ran on spreadsheets. Jess also warned that AI agents developed outside controls risk accessing information or acting beyond their authority, so access rights and security policy must accompany them.",
+        "For working readers, this week's message is simple: 54 percent of workers have already made their own decision about AI. Companies that have not yet provided integrated data, usage rules, and training will bear the risk as ungoverned use, while those that move first turn employee habits into measurable productivity."
+    ]
+  },
   "openai-luncurkan-gpt-63-astra-mode-persisten-sehari": {
     "judul": "OpenAI Launches GPT-6.3 Astra, a Persistent Mode That Works for a Day",
     "dek": "OpenAI released GPT-6.3 Astra on Friday, a new flagship model with native audio and video understanding and a persistent mode that can work independently on one complex task for hours, sometimes more than a day. API prices are unchanged from its predecessor.",
@@ -638,6 +684,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi": {
+    "judul": "G20 Miami Opens, an Economic Diplomacy Test",
+    "ringkasan": "The G20 summit runs Dec. 14-15 at Trump National Doral Miami. Prabowo joins the growth and deregulation, energy abundance, and innovation sessions, plus an Indonesia-US CEO forum and prospective business agreements.",
+    "kenapaPenting": "The IHSG just fell 4.00 percent in a week and rupiah spot sits at Rp18,408. What matters is not the Doral declaration's wording, but the investment, market access, and jobs that actually come home from Miami."
+  },
+  "permen-esdm-13-2026-perdagangan-karbon-enam-subsektor": {
+    "judul": "Energy Carbon Market Widens to Six Subsectors",
+    "ringkasan": "The energy ministry socializes Regulation 13/2026 on Monday in Jakarta, attended by PLN, Pertamina, and industry players. Emission trading and offsets expand from power generation to oil and gas, transport, buildings, non-IPPU industry, and minerals and coal.",
+    "kenapaPenting": "The rule opens a new non-tax revenue source from carbon and claims 193 million tons of CO2 emission reductions in 2026 as starting capital. Its market value will be set by recording and verification credibility, not by the breadth of coverage."
+  },
+  "54-persen-pekerja-indonesia-pakai-ai-perusahaan-tertinggal": {
+    "judul": "Workers Already Use AI, Companies Lag",
+    "ringkasan": "Generative AI penetration among Indonesian workers has reached 54 percent, among the highest in Southeast Asia. Only about 30 percent of organizations have integrated AI into work processes, according to Workday ASEAN.",
+    "kenapaPenting": "That gap means AI use runs without integrated data and governance in many offices. Companies that move first turn employee habits into productivity; slow ones bear the risk."
+  },
   "openai-luncurkan-gpt-63-astra-mode-persisten-sehari": {
     "judul": "GPT-6.3 Astra Works a Full Day",
     "ringkasan": "OpenAI released GPT-6.3 Astra on Friday with native audio and video understanding and a persistent mode that can work independently on one task for hours, sometimes more than a day. API prices stay at $8 and $40 per million tokens.",

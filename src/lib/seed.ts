@@ -11,9 +11,82 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Minggu, 13 Desember 2026";
+export const SEED_DATE = "Senin, 14 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi",
+    judul: "KTT G20 Miami Dimulai, Prabowo Bawa Deregulasi dan Inovasi AI",
+    dek: "Konferensi Tingkat Tinggi G20 berlangsung 14-15 Desember 2026 di Trump National Doral Miami. Presiden Prabowo Subianto mengikuti tiga agenda utama, yakni pertumbuhan dan deregulasi, kelimpahan energi, serta inovasi, dengan target investasi, lapangan kerja, dan hilirisasi.",
+    kategori: "Bisnis",
+    sumber: "Kementerian Koordinator Bidang Perekonomian",
+    tanggal: "14 Des 2026",
+    urlSumber:
+      "https://www.ekon.go.id/publikasi/detail/7302/jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-agenda-ekonomi-global-indonesia",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Prabowo_Subianto_in_Brussels_-_2025_-_P067555-701105.jpg/960px-Prabowo_Subianto_in_Brussels_-_2025_-_P067555-701105.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250715121747",
+    kreditGambar: "Dati Bendo / Uni Eropa via Wikimedia Commons (CC BY)",
+    isi: [
+      "Konferensi Tingkat Tinggi atau KTT G20 dimulai pada Senin, 14 Desember 2026, di Trump National Doral Miami, Amerika Serikat, dan berlangsung hingga Selasa. Presiden Prabowo Subianto hadir didampingi Menteri Koordinator Bidang Perekonomian Airlangga Hartarto, yang juga mengampu jalur Sherpa G20 dan mengoordinasikan isu perekonomian nasional.",
+      "Presidensi G20 Amerika Serikat tahun ini mengusung pendekatan back-to-basics, mengembalikan forum pada pertumbuhan ekonomi dan stabilitas keuangan. Empat topik utamanya adalah Growth and Deregulation, Energy Abundance, Innovation, dan Trade. Rancangan Deklarasi Pemimpin Doral sudah dinegosiasikan pada Pertemuan Sherpa keempat di Miami pada 10-12 Desember dan dijadwalkan diadopsi pada KTT ini.",
+      "Prabowo dijadwalkan mengikuti tiga dari empat agenda utama: pertumbuhan dan deregulasi, kelimpahan energi, dan inovasi. Indonesia menyuarakan percepatan investasi, penciptaan lapangan kerja, ketahanan energi, hilirisasi industri, dan pengembangan mineral kritis sebagai prioritas yang dibawa ke meja perundingan.",
+      "Pada isu pertumbuhan, rancangan deklarasi mencakup modernisasi regulasi, penguatan usaha mikro, kecil, dan menengah, pengembangan sumber daya manusia, ketahanan rantai nilai, stabilitas makroekonomi, serta penyelesaian utang negara berkembang. Indonesia mendorong agar pertumbuhan global tetap inklusif dan memberi ruang kebijakan yang memadai bagi negara berkembang.",
+      "Pada isu energi, negara anggota membahas keamanan, keterjangkauan, dan diversifikasi sumber energi, penguatan jaringan dan infrastruktur, serta mineral kritis. Bagi Indonesia, agenda ini berkaitan langsung dengan hilirisasi dan posisi mineral kritis dalam rantai pasok global, dua tema yang juga menjadi andalan diplomasi ekonomi pemerintah di forum lain.",
+      "Agenda inovasi menempatkan teknologi baru dan kecerdasan buatan, termasuk yang disebut Super Intelligence, sebagai penggerak produktivitas dengan pendekatan berpusat pada manusia dan berbasis manajemen risiko. Rumusan itu penting karena deklarasi G20 menjadi acuan bahasa kebijakan banyak negara: AI didorong sebagai mesin produktivitas, tetapi tetap dibingkai kewajiban mengelola risikonya.",
+      "Di luar sesi resmi, Prabowo dijadwalkan menghadiri jamuan makan malam para pemimpin yang diselenggarakan Presiden Donald J. Trump di Mar-a-Lago, Palm Beach, serta sejumlah pertemuan bilateral. Delegasi Indonesia juga menyiapkan Indonesia-US CEO Forum dan penjajakan penandatanganan sejumlah kesepakatan bisnis, melanjutkan rangkaian G20 Global Business Leaders Summit dan CEO Reception.",
+      "Waktunya bertepatan dengan tekanan di pasar domestik. IHSG menutup Jumat di 5.194,49, turun 4,00 persen dalam sepekan, rupiah spot berada di Rp18.408 per dolar AS, dan Bank Indonesia masuk Rapat Dewan Gubernur pada 15-16 Desember. Dalam kondisi itu, hasil KTT yang paling terasa bagi Indonesia bukan bunyi deklarasinya, melainkan kesepakatan bisnis dan akses pasar yang benar-benar pulang dari Miami.",
+      "Airlangga menyatakan keberhasilan G20 bagi Indonesia tidak hanya diukur dari tercapainya deklarasi, tetapi dari kemampuan forum menghasilkan peluang nyata bagi pertumbuhan dan kesejahteraan. Ujian dua hari ke depan adalah apakah agenda deregulasi, energi, dan inovasi itu berubah menjadi investasi dan lapangan kerja, atau berhenti sebagai bahasa bersama para pemimpin.",
+    ],
+  },
+  {
+    slug: "permen-esdm-13-2026-perdagangan-karbon-enam-subsektor",
+    judul: "Permen ESDM 13/2026 Disosialisasikan, Perdagangan Karbon Jangkau Enam Subsektor",
+    dek: "Kementerian ESDM menyosialisasikan Peraturan Menteri ESDM Nomor 13 Tahun 2026 tentang Tata Cara Perdagangan Karbon Sektor Energi pada Senin ini di Jakarta. Aturan turunan Perpres 110/2025 itu memperluas cakupan ke enam subsektor dan membuka sumber PNBP baru dari karbon.",
+    kategori: "Regulasi",
+    sumber: "RuangEnergi dan Politik Indonesia",
+    tanggal: "14 Des 2026",
+    urlSumber:
+      "https://www.ruangenergi.com/era-bisnis-karbon-dimulai-esdm-libatkan-pertamina-pln-dan-pelaku-industri/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Energi_panas_bumi.jpg/960px-Energi_panas_bumi.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20231218035717",
+    kreditGambar: "Devanocturno via Wikimedia Commons (CC BY)",
+    isi: [
+      "Kementerian Energi dan Sumber Daya Mineral menyosialisasikan Peraturan Menteri ESDM Nomor 13 Tahun 2026 tentang Tata Cara Perdagangan Karbon Sektor Energi pada Senin, 14 Desember 2026, di Ayana Midplaza Hotel, Jakarta. Kegiatan dipimpin Direktur Jenderal Energi Baru, Terbarukan, dan Konservasi Energi Eniya Listiani Dewi, berdasarkan surat undangan tertanggal 11 Desember 2026.",
+      "Permen ini adalah aturan turunan Peraturan Presiden Nomor 110 Tahun 2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional. Ia menjadi landasan hukum penyelenggaraan perdagangan karbon di sektor energi, sekaligus instrumen pendukung pencapaian target pengendalian emisi nasional.",
+      "Perubahan terbesarnya adalah cakupan. Perdagangan dan offset emisi gas rumah kaca tidak lagi terbatas pada subsektor pembangkit tenaga listrik, melainkan diperluas ke enam subsektor: pembangkit listrik, minyak dan gas bumi, transportasi, bangunan, industri non-IPPU, serta mineral dan batubara. Dengan kata lain, hampir seluruh rantai energi Indonesia kini masuk kerangka pasar karbon yang sama.",
+      "Daftar undangan sosialisasi mencerminkan lebarnya cakupan itu. Dari sektor energi hadir antara lain PLN, PLN Indonesia Power, PLN Nusantara Power, Pertamina, Pertamina Hulu Energi, Medco E&P Indonesia, BP Berau, Kilang Pertamina Internasional, dan Pertamina Geothermal Energy, ditambah kementerian dan lembaga, asosiasi industri, lembaga validasi dan verifikasi, serta mitra pembangunan internasional.",
+      "Agenda hari ini dibagi dua sesi. Sesi pertama membahas sosialisasi permen, termasuk arahan kebijakan offset emisi sektor energi dan perdagangan emisi subsektor pembangkit. Sesi kedua, panel pada pukul 13.30 hingga 16.00 WIB, membahas implementasi offset, pelaksanaan penangkapan dan penyimpanan karbon atau CCS/CCUS dalam perdagangan karbon, serta perdagangan emisi pembangkit, melibatkan Ditjen EBTKE, Ditjen Migas, dan Ditjen Ketenagalistrikan.",
+      "Ada sisi fiskal yang tidak kecil. Eniya menyatakan aturan ini membuka sumber Penerimaan Negara Bukan Pajak baru bagi Kementerian ESDM dari karbon, di luar panas bumi yang selama ini menjadi sumbernya. Pernyataan itu disampaikan pada Seminar Nasional OJK di Jakarta, 30 November 2026, dan menjadi alasan negara berkepentingan agar pasar ini benar-benar berjalan, bukan hanya terbit di atas kertas.",
+      "Modal awalnya diklaim cukup. Realisasi penurunan emisi karbon sektor energi sepanjang 2026 mencapai sekitar 193 juta ton CO2, melampaui target pemerintah sebesar 187 juta ton CO2, dan menjadi pijakan menuju target penurunan 358 juta ton CO2 pada 2030. Angka-angka itu adalah capaian yang dilaporkan pemerintah; nilai pasarnya bergantung pada seberapa kredibel pencatatan dan verifikasinya.",
+      "Dukungan parlemen sudah dinyatakan. Anggota Komisi XII DPR RI Bambang Patijaya menilai aturan nilai ekonomi karbon sektor energi menciptakan kepastian hukum dan memicu arus investasi rendah karbon, dan menyatakan komisinya akan mengawal implementasinya agar transisi energi memberi manfaat ekonomi nyata dan membuka penerimaan negara.",
+      "Bagi pelaku usaha, sosialisasi hari ini adalah awal pekerjaan rumah: memahami mekanisme offset dan perdagangan emisi, menyiapkan data emisi yang dapat diverifikasi, dan menilai apakah proyek CCS/CCUS layak masuk skema. Pemerintah menargetkan perdagangan karbon berjalan efektif, transparan, akuntabel, dan berintegritas. Empat kata itu adalah ujian sebenarnya, karena pasar karbon hanya bernilai bila unit yang diperdagangkan dipercaya pembeli.",
+    ],
+  },
+  {
+    slug: "54-persen-pekerja-indonesia-pakai-ai-perusahaan-tertinggal",
+    judul: "54 Persen Pekerja Indonesia Pakai AI, Perusahaan Masih Tertinggal",
+    dek: "Penetrasi AI generatif di kalangan pekerja Indonesia mencapai 54 persen, salah satu yang tertinggi di Asia Tenggara, tetapi baru sekitar 30 persen organisasi yang mengintegrasikan AI ke proses kerja. Jurang itu kini menjadi pekerjaan rumah perusahaan.",
+    kategori: "Karir",
+    sumber: "Investor Daily via Investor.id",
+    tanggal: "14 Des 2026",
+    urlSumber:
+      "https://investor.id/business/465593/54-pekerja-indonesia-gunakan-ai-generatif-bagaimana-kesiapan-perusahaan",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/SCBD_Jakarta.jpg/960px-SCBD_Jakarta.jpg?utm_source=en.wikivoyage.org&utm_campaign=index&utm_content=thumbnail",
+    kreditGambar: "Rantemario via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Tingkat penetrasi kecerdasan buatan generatif di kalangan pekerja Indonesia telah mencapai 54 persen, salah satu yang tertinggi di kawasan Asia Tenggara. Angka itu dipaparkan General Manager Workday ASEAN Jess O'Reilly dalam pertemuan dengan media di Jakarta dan diberitakan Investor Daily pada Minggu, 13 Desember 2026.",
+      "Masalahnya, adopsi pekerja tidak diimbangi kesiapan perusahaan. Baru sekitar 30 persen organisasi yang telah mengintegrasikan AI ke dalam proses kerja, sementara 86 persen responden menyatakan AI meningkatkan pengalaman kerja sehari-hari mereka. Dalam sejumlah kasus, penerapan AI justru menambah beban pekerjaan karyawan, tanda proses kerja belum disesuaikan dengan teknologinya.",
+      "Jess menyebut kesenjangan antara kemampuan teknologi AI dan kesiapan perusahaan sebagai salah satu tantangan terbesar pelaku usaha, di Indonesia maupun secara global. Dua penghambat utamanya adalah pengelolaan data dan manajemen perubahan: data sumber daya manusia dan keuangan banyak perusahaan masih tersebar di berbagai sistem, sehingga manajemen sulit memperoleh gambaran menyeluruh organisasi.",
+      "Contohnya konkret. Sebuah perusahaan perbankan di Indonesia memakai sistem berbeda untuk rekrutmen, pengelolaan talenta, dan penggajian, sementara perencanaan suksesi masih dilakukan dengan lembar kerja elektronik. Kualitas AI sangat bergantung pada data yang digunakan, sehingga perusahaan dengan fondasi data yang kuat dan terintegrasi cenderung lebih siap mengadopsi AI dengan pengendalian yang memadai.",
+      "Potensi pasarnya besar. Nilai sektor AI Indonesia diproyeksikan mencapai US$10,88 miliar pada 2030 dengan pertumbuhan 28,7 persen per tahun, dan Peta Jalan Nasional AI menargetkan pemanfaatan teknologi ini mendorong produk domestik bruto naik 12 persen atau US$366 miliar pada 2030. Kedua angka itu adalah proyeksi dan target, bukan capaian, dan keduanya bergantung pada kesiapan yang justru sedang dipertanyakan.",
+      "Modal demografinya mendukung. Usia median tenaga kerja Indonesia diperkirakan berada di kisaran 29 tahun, dan pekerja muda cenderung lebih cepat mempelajari teknologi baru. Namun Jess menilai posisi Indonesia tidak tertinggal signifikan maupun jauh melampaui negara Asia Tenggara lain, karena Filipina juga memiliki populasi tenaga kerja yang relatif muda.",
+      "Persaingan berikutnya adalah talenta. Perusahaan berebut tenaga kerja berketerampilan digital dan AI di kawasan ASEAN, dan tantangannya bukan hanya merekrut, melainkan mempertahankan, membekali keterampilan baru, dan mendukung pengembangan karier karyawan. Bagi pekerja, ini berarti nilai tawar bergeser dari sekadar bisa memakai AI menjadi mampu mengubah cara kerja dengan AI.",
+      "Peran AI di perusahaan juga bergeser, dari otomatisasi pekerjaan manual menuju dukungan pengambilan keputusan, termasuk analisis prediktif dan agen AI untuk rekrutmen, penggajian, perpajakan, dan perencanaan suksesi. Jess menilai yang berubah bukan pekerjaan yang hilang, melainkan tugas di dalam pekerjaan yang berubah drastis, sehingga perusahaan harus memetakan ulang pembagian tugas antara manusia dan teknologi.",
+      "Ada contoh fondasi yang sudah dibangun. JAPFA mengintegrasikan sekitar 45.000 karyawan dari sejumlah negara dan unit bisnis ke satu platform dalam delapan bulan, BINUS University mengintegrasikan pengelolaan SDM, keuangan, dan perencanaan bisnis, dan tiket.com mendigitalisasi administrasi SDM yang sebelumnya berbasis lembar kerja. Jess juga mengingatkan agen AI yang dikembangkan di luar pengendalian berisiko mengakses informasi atau bertindak di luar kewenangan, sehingga hak akses dan kebijakan keamanan harus menyertainya.",
+      "Bagi pembaca yang bekerja, pesan pekan ini sederhana: 54 persen pekerja sudah mengambil keputusan mereka sendiri soal AI. Perusahaan yang belum menyediakan data terintegrasi, aturan pakai, dan pelatihan akan menanggung risikonya dalam bentuk pemakaian tanpa tata kelola, sementara yang bergerak lebih dulu mengubah kebiasaan karyawan menjadi produktivitas yang terukur.",
+    ],
+  },
   {
     slug: "openai-luncurkan-gpt-63-astra-mode-persisten-sehari",
     judul: "OpenAI Luncurkan GPT-6.3 Astra, Mode Persisten Bekerja Sehari",
