@@ -11,9 +11,84 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Senin, 14 Desember 2026";
+export const SEED_DATE = "Selasa, 15 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi",
+    judul: "Tujuh Kesepakatan RI-AS Senilai US$3,4 Miliar, Pemerintah Siapkan Tiga Langkah Realisasi",
+    dek: "Forum CEO Indonesia-AS di Miami menghasilkan tujuh kesepakatan senilai US$3,4 miliar. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengumumkan tiga strategi agar komitmen itu berubah menjadi proyek, bukan berhenti sebagai nota kesepahaman.",
+    kategori: "Bisnis",
+    sumber: "Investor Daily via ChatNews",
+    tanggal: "15 Des 2026",
+    urlSumber:
+      "https://chatnews.id/realisasi-investasi-ri-as-miami",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami%2C_Florida_%282019%29.jpg/960px-Miami%2C_Florida_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20221125223613",
+    kreditGambar: "Joe deSousa via Wikimedia Commons (CC0)",
+    isi: [
+      "Pemerintah menyiapkan tiga strategi untuk mempercepat realisasi tujuh kesepakatan kerja sama ekonomi Indonesia dan Amerika Serikat senilai US$3,4 miliar. Langkah itu diumumkan Menteri Koordinator Bidang Perekonomian Airlangga Hartarto pada Senin, 14 Desember 2026, setelah kesepakatan dicapai dalam forum bisnis di Miami, Florida, di sela Konferensi Tingkat Tinggi G20.",
+      "Tujuh kesepakatan itu lahir dari Indonesia-United States CEO Forum 2026 pada Minggu, 13 Desember 2026, yang dihadiri Presiden Prabowo Subianto bersama pimpinan perusahaan dan investor. Forum tersebut diselenggarakan Kamar Dagang dan Industri Indonesia bersama US-ASEAN Business Council.",
+      "Strategi pertama adalah percepatan pelaksanaan proyek investasi. Airlangga menekankan koordinasi pemerintah dan pelaku usaha agar komitmen investasi berubah menjadi proyek yang layak secara komersial, lengkap dengan target pelaksanaan serta penyelesaian hambatan regulasi dan pembiayaan.",
+      "Strategi kedua diarahkan pada pembangunan rantai pasok energi dan mineral kritis melalui investasi bersama, pengembangan teknologi, peningkatan nilai tambah, penguatan kapasitas sumber daya manusia, dan keterlibatan pemasok nasional. Strategi ketiga menghubungkan inovasi kecerdasan buatan, semikonduktor, pusat data, infrastruktur digital, keamanan siber, dan jasa keuangan dengan sektor riil untuk menaikkan produktivitas dan membuka pekerjaan berkualitas.",
+      "Kesepakatan terbesar melibatkan Danantara Development Management Fund dan Latitude Energy senilai US$2 miliar untuk pengembangan teknologi gasifikasi dan pembangkit listrik rendah emisi. Berikutnya, PT Pertamina dan Baker Hughes menyepakati kerja sama US$800 juta dalam teknologi energi, penyediaan peralatan, dan layanan industri minyak dan gas bumi.",
+      "Di sektor minyak dan gas, Danantara Investment Management dan HighPeak Energy menjalin kesepakatan US$250 juta, sementara PT Energi Mega Persada dan HighPeak Energy menyepakati kerja sama eksplorasi dan produksi senilai US$200 juta. Empat kesepakatan energi itu mendominasi nilai total paket Miami.",
+      "Di bidang teknologi dan industri, Danantara Development Management Fund dan D&M Holdings menyepakati investasi US$163 juta untuk pengembangan industri pertahanan dan fasilitas manufaktur. Kerja sama dengan Palo Alto Networks senilai US$100 juta mencakup keamanan siber, keamanan komputasi awan, dan pemanfaatan kecerdasan buatan. Kesepakatan terkecil, US$500 ribu antara Pertamina dan Colorado School of Mines, diarahkan pada riset, pengembangan teknologi, dan peningkatan kapasitas sumber daya manusia energi.",
+      "Paket Miami melanjutkan Indonesia-US Business Summit di Washington, D.C., pada Februari 2026 yang menghasilkan 11 kesepakatan komersial dan nota kesepahaman dengan nilai rencana pembelian serta investasi US$38,4 miliar. Perbandingan itu menunjukkan pola yang sama: nilai yang diumumkan besar, sedangkan ujian sebenarnya ada pada realisasi.",
+      "Pengembangan teknologi juga dibahas dalam US-Indonesia Global Leaders Reception yang diinisiasi Departemen Luar Negeri AS, Milken Institute, dan Danantara Indonesia. Pembahasannya mencakup ekosistem semikonduktor, termasuk kapasitas perakitan, pengujian, dan pengemasan cip di Batam dan Jawa Barat, desain cip, talenta digital, infrastruktur komputasi, dan penjajakan Pusat Finansial Internasional Indonesia untuk pembiayaan proyek teknologi jangka panjang.",
+      "Bagi pembaca bisnis, angka yang perlu dipantau berikutnya bukan US$3,4 miliar, melainkan berapa proyek yang mencapai keputusan investasi final, berapa pemasok nasional yang masuk rantai pasoknya, dan berapa lapangan kerja yang benar-benar tercipta. Tiga strategi yang diumumkan Senin adalah pengakuan pemerintah sendiri bahwa nota kesepahaman belum sama dengan investasi.",
+    ],
+  },
+  {
+    slug: "pengadaan-terpusat-ai-prabowo-target-hemat-us28-miliar",
+    judul: "Pengadaan Terpusat Berbasis AI, Prabowo Targetkan Hemat US$28 Miliar",
+    dek: "Presiden Prabowo Subianto mengumumkan rencana badan pengadaan terpusat berbasis digitalisasi dan kecerdasan buatan, dengan potensi penghematan US$28 miliar pada semester pertama 2027. Angka itu masih proyeksi, dan aturan pembentukannya belum terbit.",
+    kategori: "Teknologi",
+    sumber: "Sekretariat Presiden via Komunitas AI Batam",
+    tanggal: "15 Des 2026",
+    urlSumber:
+      "https://komunitas-ai.batam.app/news/ai-pengadaan-terpusat-indonesia-2027/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pharmacie_in_Paulista_Avenue.jpg/960px-Pharmacie_in_Paulista_Avenue.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170412123555",
+    kreditGambar: "Wilfredo Rodriguez via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Pemerintah menyiapkan perubahan besar dalam cara instansi negara membeli barang dan jasa. Dalam Indonesia-US CEO Forum di Miami pada Minggu, 13 Desember 2026, Presiden Prabowo Subianto menyampaikan rencana membentuk badan pengadaan terpusat yang memanfaatkan digitalisasi dan kecerdasan buatan. Pengumuman itu dipublikasikan Sekretariat Presiden pada Senin, 14 Desember 2026.",
+      "Dalam keterangan resmi, instansi pemerintah akan menyampaikan dan menegosiasikan kebutuhan mereka melalui satu badan terpusat. Harga barang yang sama ditargetkan lebih seragam secara nasional, dengan perbedaan yang memperhitungkan biaya transportasi.",
+      "Contoh masalah yang disebut Presiden adalah 514 rumah sakit daerah yang membeli obat yang sama secara terpisah, dengan harga yang dapat berbeda pada sekitar 18 hingga 25 tingkat harga. Angka dan contoh itu adalah keterangan Presiden dalam forum, bukan hasil audit independen yang disertakan dalam pengumuman.",
+      "Potensi penghematannya diperkirakan mencapai US$28 miliar pada enam bulan pertama 2027. Presiden juga menyampaikan bahwa bila separuh target itu tercapai, penghematannya masih sekitar US$14 miliar. Keduanya adalah estimasi pemerintah; realisasinya baru dapat dinilai setelah mekanisme, transaksi, dan laporan penghematan tersedia.",
+      "Pengumuman itu belum memuat spesifikasi teknis lengkap: model kecerdasan buatan yang dipakai, vendor teknologi, arsitektur data, dan proses pengambilan keputusan belum dijelaskan. Per 14 Desember 2026 malam, belum ada naskah aturan pembentukan badan, jadwal transisi rinci, mekanisme pengadaan yang akan dipakai, maupun metodologi penghitungan target US$28 miliar.",
+      "Indonesia tidak memulai dari nol. Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah sebelumnya memaparkan pengembangan ekosistem INAPROC, termasuk penguatan katalog, fitur harga terbaik, audit elektronik, integrasi data pengadaan, dan pemanfaatan kecerdasan buatan untuk kurasi, patroli, dan asisten pembelian. Rencana baru ini perlu dibaca sebagai konsolidasi tata kelola yang lebih luas, bukan sistem digital yang dimulai dari kosong.",
+      "Bagi pelaku usaha, terutama usaha mikro, kecil, dan menengah yang memasok kebutuhan pemerintah, perubahan ini membuka peluang sekaligus menaikkan standar kompetisi. Permintaan yang terpetakan lintas instansi memudahkan persiapan produk dan dokumen, tetapi persaingan harga berbasis data menuntut spesifikasi, mutu, layanan purna jual, dan biaya logistik yang transparan.",
+      "Risikonya juga jelas. Persyaratan yang terlalu berat dapat menyulitkan pemasok kecil, data produk yang tidak konsisten membuat sistem membandingkan barang yang tampak sama padahal mutunya berbeda, dan algoritma yang tidak transparan membuat rekomendasi harga atau pemasok sulit dipertanggungjawabkan. Sistem terpusat yang terganggu atau diserang siber dampaknya menjalar ke banyak instansi sekaligus.",
+      "Lima pertanyaan menentukan apakah target efisiensi ini dapat dibuktikan: siapa mengelola dan mengawasi badan terpusat, bagaimana usaha kecil tetap dapat bersaing, dari mana data harga pembanding berasal, bagaimana rekomendasi kecerdasan buatan dapat diaudit, dan bagaimana target penghematan dihitung terhadap garis dasar yang jelas.",
+      "Untuk pembaca yang berbisnis dengan pemerintah, langkah praktisnya tidak perlu menunggu aturan terbit: rapikan katalog produk, siapkan dokumen usaha, dan hitung biaya secara realistis termasuk pengiriman dan layanan purna jual. Untuk publik, pertanyaan sederhananya tetap sama: apakah sistem baru menghasilkan harga yang wajar, layanan yang lebih baik, dan penghematan yang dapat dibuktikan, bukan sekadar dijanjikan.",
+    ],
+  },
+  {
+    slug: "rdg-bi-dimulai-ihsg-5170-rupiah-18412-bi-rate-6-persen",
+    judul: "RDG BI Dimulai Hari Ini, IHSG di 5.170 dan Rupiah Rp18.412 Menguji BI-Rate 6 Persen",
+    dek: "Bank Indonesia menggelar Rapat Dewan Gubernur 15-16 Desember 2026 dengan BI-Rate di 6,00 persen. IHSG menutup Senin turun 0,46 persen ke 5.170,50 dan rupiah spot di Rp18.412, sehingga pilihan menahan atau menaikkan bunga sama-sama berbiaya.",
+    kategori: "Bisnis",
+    sumber: "Investor Daily dan Ajaib Research",
+    tanggal: "15 Des 2026",
+    urlSumber:
+      "https://investor.id/macroeconomy/465598/demi-jaga-daya-beli-dan-kredit-bi-disarankan-tahan-suku-bunga-acuan-di-6",
+    gambar:
+      "https://upload.wikimedia.org/wikipedia/commons/3/30/Indonesian_Rupiah_%28IDR%29_banknotes.png",
+    kreditGambar: "Bank Indonesia via Wikimedia Commons (domain publik)",
+    isi: [
+      "Bank Indonesia menggelar Rapat Dewan Gubernur pada Selasa hingga Rabu, 15-16 Desember 2026, dan mengumumkan keputusan suku bunga acuan pada Rabu. Rapat terakhir tahun ini dimulai dengan BI-Rate di 6,00 persen, setelah kenaikan 25 basis poin pada rapat November dan total kenaikan 125 basis poin sepanjang Mei hingga November 2026.",
+      "Pasar masuk pekan ini dalam keadaan tertekan. Indeks Harga Saham Gabungan menutup perdagangan Senin, 14 Desember 2026, turun 0,46 persen atau 23,99 poin ke 5.170,50, setelah sempat bergerak hingga 5.246 pada awal sesi. Investor asing mencatat jual bersih Rp252,79 miliar di pasar reguler, dengan tekanan terbesar pada saham Bank Central Asia sebesar Rp130,8 miliar.",
+      "Rupiah spot tercatat di Rp18.412 per dolar AS pada penutupan Senin, dekat rekor terlemahnya. Imbal hasil Surat Berharga Negara tenor 10 tahun bertahan di kisaran 7,92 hingga 7,98 persen, tanda pasar obligasi juga menuntut kompensasi lebih tinggi untuk memegang aset rupiah.",
+      "Tekanan eksternalnya datang dari Amerika Serikat. Bank sentral AS menaikkan suku bunga acuannya ke kisaran 4,00 hingga 4,25 persen pada 9 Desember, sehingga selisih imbal hasil aset rupiah terhadap aset dolar menyempit menjadi sekitar 175 basis poin, di bawah rata-rata historis 2,37 poin persentase sejak Agustus 2016.",
+      "Center of Reform on Economics Indonesia memperkirakan BI mempertahankan BI-Rate di 6 persen. Peneliti Yusuf Rendy Manilet menilai kenaikan November secara eksplisit dimaksudkan sebagai langkah antisipatif untuk menjaga inflasi 2026 dan 2027 dalam sasaran 2,5 persen plus minus 1 persen sekaligus memperkuat stabilitas rupiah, dan dampak penuhnya masih bekerja dalam beberapa bulan ke depan.",
+      "Data inflasi memberi ruang untuk menahan. Inflasi November turun ke 3,01 persen dan inflasi inti melandai ke 2,41 persen, sehingga tekanan harga domestik relatif terkendali. Untuk gejolak rupiah jangka pendek, BI masih memiliki intervensi pasar spot, Domestic Non-Deliverable Forward, Non-Deliverable Forward di luar negeri, dan insentif lindung nilai.",
+      "Argumen menahan juga menyangkut daya beli dan kredit. Yusuf menilai menahan suku bunga memberi ruang bernapas bagi daya beli kelas menengah dan penyaluran kredit menjelang 2027, sementara aktivitas ekonomi masih menunjukkan ketahanan dengan pertumbuhan triwulan III-2026 sebesar 5,47 persen dan indeks manajer pembelian manufaktur Oktober di 53,98.",
+      "Namun ekonom tidak sepakat. Sebagian memperkirakan kenaikan tambahan 25 basis poin ke 6,25 persen untuk menjaga daya tarik aset domestik dan mengurangi tekanan rupiah. Yusuf sendiri menyebut tambahan kenaikan sebesar itu masih cukup beralasan, sedangkan kenaikan yang lebih besar belum mendesak selama inflasi terkendali dan nilai tukar dapat dikelola.",
+      "Sisi fiskal ikut membebani sentimen. Realisasi anggaran pendapatan dan belanja negara hingga 30 November 2026 mencatat defisit Rp464,7 triliun atau 1,8 persen terhadap produk domestik bruto, dengan subsidi dan kompensasi energi Rp388 triliun, melampaui rancangan awal Rp338 triliun. Angka itu membuat pasar lebih sensitif terhadap setiap sinyal pelemahan rupiah.",
+      "Keputusan Rabu akan dibaca pasar sebagai pilihan prioritas: mempertahankan ruang kredit dan daya beli, atau membayar lebih mahal untuk pertahanan rupiah. Bagi pembaca yang memiliki cicilan, usaha, atau tabungan rupiah, yang terasa bukan label keputusannya, melainkan arah bunga pinjaman dan nilai tukar pada sisa tahun ini.",
+    ],
+  },
   {
     slug: "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi",
     judul: "KTT G20 Miami Dimulai, Prabowo Bawa Deregulasi dan Inovasi AI",

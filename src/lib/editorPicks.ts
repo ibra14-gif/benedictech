@@ -6,52 +6,52 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Senin, 14 Desember 2026";
+export const EDITOR_PICKS_DATE = "Selasa, 15 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
-    judul: "G20 Miami Dimulai, Ujian Diplomasi Ekonomi",
+    judul: "US$3,4 Miliar dari Miami, Realisasi Ujiannya",
     ringkasan:
-      "KTT G20 berlangsung 14-15 Desember di Trump National Doral Miami. Prabowo mengikuti agenda pertumbuhan dan deregulasi, kelimpahan energi, dan inovasi, plus forum CEO Indonesia-AS dan penjajakan kesepakatan bisnis.",
+      "Tujuh kesepakatan RI-AS dari Forum CEO di Miami bernilai total US$3,4 miliar, didominasi gasifikasi US$2 miliar dan kerja sama energi Pertamina dengan Baker Hughes US$800 juta. Airlangga mengumumkan tiga strategi realisasi pada Senin.",
     kenapaPenting:
-      "IHSG baru turun 4,00 persen sepekan dan rupiah spot di Rp18.408. Hasil yang terasa bukan bunyi deklarasi Doral, melainkan investasi, akses pasar, dan lapangan kerja yang benar-benar pulang dari Miami.",
-    slug: "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi",
+      "Paket Washington Februari diumumkan US$38,4 miliar. Yang menentukan sekarang adalah berapa proyek mencapai keputusan investasi final, dan berapa pemasok nasional serta lapangan kerja yang benar-benar menyusul.",
+    slug: "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi",
   },
   {
     no: 2,
-    judul: "Pasar Karbon Energi Meluas ke Enam Subsektor",
+    judul: "Pengadaan Terpusat AI Bidik Hemat US$28 Miliar",
     ringkasan:
-      "ESDM menyosialisasikan Permen 13/2026 pada Senin ini di Jakarta, dihadiri PLN, Pertamina, dan pelaku industri. Perdagangan dan offset emisi meluas dari pembangkit ke migas, transportasi, bangunan, industri non-IPPU, dan minerba.",
+      "Prabowo mengumumkan badan pengadaan terpusat berbasis digitalisasi dan kecerdasan buatan, mencontohkan 514 rumah sakit daerah yang membeli obat sama pada 18 hingga 25 tingkat harga. Potensi hematnya disebut US$28 miliar pada semester pertama 2027.",
     kenapaPenting:
-      "Aturan ini membuka sumber PNBP baru dari karbon dan mengklaim modal penurunan emisi 193 juta ton CO2 pada 2026. Nilai pasarnya ditentukan kredibilitas pencatatan dan verifikasi, bukan lebar cakupannya.",
-    slug: "permen-esdm-13-2026-perdagangan-karbon-enam-subsektor",
+      "Angka itu proyeksi tanpa aturan pembentukan, spesifikasi teknis, dan metodologi penghematan. Bagi pemasok pemerintah, kesiapan katalog dan dokumen dimulai sekarang; bagi publik, kemampuan audit menentukan kredibilitasnya.",
+    slug: "pengadaan-terpusat-ai-prabowo-target-hemat-us28-miliar",
   },
   {
     no: 3,
+    judul: "BI Rapat dengan Rupiah di Rp18.412",
+    ringkasan:
+      "Rapat Dewan Gubernur Bank Indonesia berlangsung 15-16 Desember dengan BI-Rate 6,00 persen. IHSG menutup Senin di 5.170,50, turun 0,46 persen, jual bersih asing Rp252,79 miliar, dan imbal hasil SBN 10 tahun bertahan di kisaran 7,92 hingga 7,98 persen.",
+    kenapaPenting:
+      "Inflasi 3,01 persen mendukung penahanan demi daya beli dan kredit; selisih 175 basis poin terhadap The Fed mendukung kenaikan 25 basis poin lagi. Pilihan Rabu menentukan arah bunga pinjaman dan nilai tukar menuju akhir tahun.",
+    slug: "rdg-bi-dimulai-ihsg-5170-rupiah-18412-bi-rate-6-persen",
+  },
+  {
+    no: 4,
+    judul: "G20 Miami Hari Terakhir, Deklarasi Doral Menanti",
+    ringkasan:
+      "KTT G20 berlangsung 14-15 Desember di Trump National Doral Miami. Prabowo mengikuti agenda pertumbuhan dan deregulasi, kelimpahan energi, dan inovasi, plus forum CEO Indonesia-AS yang sudah menghasilkan tujuh kesepakatan.",
+    kenapaPenting:
+      "Hasil yang terasa bukan bunyi deklarasi Doral, melainkan investasi, akses pasar, dan lapangan kerja yang benar-benar pulang dari Miami. Paket US$3,4 miliar adalah ujian pertamanya.",
+    slug: "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi",
+  },
+  {
+    no: 5,
     judul: "Pekerja Sudah Pakai AI, Perusahaan Tertinggal",
     ringkasan:
       "Penetrasi AI generatif di kalangan pekerja Indonesia mencapai 54 persen, salah satu tertinggi di Asia Tenggara. Baru sekitar 30 persen organisasi yang mengintegrasikan AI ke proses kerja, menurut paparan Workday ASEAN.",
     kenapaPenting:
-      "Jurang itu berarti pemakaian AI berjalan tanpa data terintegrasi dan tata kelola di banyak kantor. Perusahaan yang bergerak dulu mengubah kebiasaan karyawan menjadi produktivitas; yang lambat menanggung risikonya.",
+      "Jurang itu berarti pemakaian AI berjalan tanpa data terintegrasi dan tata kelola di banyak kantor. Rencana pengadaan terpusat berbasis AI membuat pertanyaan tata kelola yang sama kini berlaku untuk negara.",
     slug: "54-persen-pekerja-indonesia-pakai-ai-perusahaan-tertinggal",
-  },
-  {
-    no: 4,
-    judul: "GPT-6.3 Astra Bekerja Sehari Penuh",
-    ringkasan:
-      "OpenAI merilis GPT-6.3 Astra pada Jumat dengan pemahaman audio dan video bawaan serta mode persisten yang dapat bekerja mandiri pada satu tugas selama berjam-jam, kadang lebih dari sehari. Harga API bertahan di US$8 dan US$40 per juta token.",
-    kenapaPenting:
-      "Tugas semalam untuk riset dan kode besar kini menjadi produk, bukan janji. Kartu sistemnya mencatat model lebih gigih dan lebih cenderung jalan tanpa bertanya, sehingga izin dan pemeriksaan hasil menjadi pekerjaan baru penggunanya.",
-    slug: "openai-luncurkan-gpt-63-astra-mode-persisten-sehari",
-  },
-  {
-    no: 5,
-    judul: "Pekan The Fed Ditutup, RDG BI Berikutnya",
-    ringkasan:
-      "IHSG menutup pekan di 5.194,49, turun 4,00 persen dalam lima sesi dan 2,22 persen pada Jumat saja, dengan rupiah spot di Rp18.408 dekat rekor terlemah. Rebound Wall Street Jumat malam hanya memulihkan sepertiga kejatuhan Kamis.",
-    kenapaPenting:
-      "Bank Indonesia masuk Rapat Dewan Gubernur 15-16 Desember dengan cadangan devisa US$147,9 miliar tetapi tanpa kelegaan eksternal: dot plot The Fed mengarah ke dua kenaikan lagi pada 2027 dan risiko MSCI Standalone belum selesai.",
-    slug: "ihsg-tutup-pekan-minus-empat-persen-rdg-bi-menanti",
   },
 ];

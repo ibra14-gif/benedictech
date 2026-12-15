@@ -8,6 +8,54 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi": {
+    "judul": "Seven Indonesia-US Deals Worth $3.4 Billion, Government Prepares Three Steps to Deliver",
+    "dek": "The Indonesia-US CEO Forum in Miami produced seven deals worth $3.4 billion. Coordinating Minister for Economic Affairs Airlangga Hartarto announced three strategies to turn those commitments into projects rather than memorandums.",
+    "isi": [
+        "The government is preparing three strategies to speed up delivery of seven Indonesia-United States economic cooperation deals worth $3.4 billion. Coordinating Minister for Economic Affairs Airlangga Hartarto announced the steps on Monday, Dec. 14, 2026, after the deals were reached at a business forum in Miami, Florida, on the sidelines of the G20 summit.",
+        "The seven deals came out of the Indonesia-United States CEO Forum 2026 on Sunday, Dec. 13, 2026, attended by President Prabowo Subianto with company leaders and investors. The forum was organized by the Indonesian Chamber of Commerce and Industry with the US-ASEAN Business Council.",
+        "The first strategy is faster execution of investment projects. Airlangga stressed coordination between government and business so investment commitments become commercially viable projects, complete with delivery targets and resolution of regulatory and financing obstacles.",
+        "The second strategy targets energy and critical mineral supply chains through joint investment, technology development, added value, human resource capacity, and national supplier involvement. The third connects artificial intelligence, semiconductors, data centers, digital infrastructure, cybersecurity, and financial services with the real sector to raise productivity and open quality jobs.",
+        "The largest deal pairs Danantara Development Management Fund with Latitude Energy at $2 billion for gasification technology and low-emission power generation. Next, Pertamina and Baker Hughes agreed on $800 million in energy technology, equipment supply, and oil and gas industry services.",
+        "In oil and gas, Danantara Investment Management and HighPeak Energy agreed on $250 million, while Energi Mega Persada and HighPeak Energy agreed on $200 million in exploration and production cooperation. Those four energy deals dominate the Miami package's total value.",
+        "In technology and industry, Danantara Development Management Fund and D&M Holdings agreed on $163 million to develop defense industry and manufacturing facilities. A $100 million deal with Palo Alto Networks covers cybersecurity, cloud security, and artificial intelligence use. The smallest deal, $500,000 between Pertamina and Colorado School of Mines, targets research, technology development, and energy human resource capacity.",
+        "The Miami package follows the Indonesia-US Business Summit in Washington, D.C., in February 2026, which produced 11 commercial deals and memorandums with planned purchases and investment worth $38.4 billion. The comparison shows the same pattern: announced values are large, while the real test is delivery.",
+        "Technology development was also discussed at the US-Indonesia Global Leaders Reception initiated by the US State Department, the Milken Institute, and Danantara Indonesia. It covered the semiconductor ecosystem, including chip assembly, testing, and packaging capacity in Batam and West Java, chip design, digital talent, computing infrastructure, and exploration of an Indonesia International Financial Center to finance long-term technology projects.",
+        "For business readers, the number to watch next is not $3.4 billion, but how many projects reach final investment decisions, how many national suppliers enter their supply chains, and how many jobs actually appear. Monday's three strategies are the government's own admission that a memorandum is not yet an investment.",
+    ]
+  },
+  "pengadaan-terpusat-ai-prabowo-target-hemat-us28-miliar": {
+    "judul": "Centralized AI Procurement, Prabowo Targets $28 Billion in Savings",
+    "dek": "President Prabowo Subianto announced a plan for a centralized procurement body based on digitalization and artificial intelligence, with potential savings of $28 billion in the first half of 2027. The figure is still a projection, and its founding rules have not been issued.",
+    "isi": [
+        "The government is preparing a major change in how state agencies buy goods and services. At the Indonesia-US CEO Forum in Miami on Sunday, Dec. 13, 2026, President Prabowo Subianto announced a plan to form a centralized procurement body using digitalization and artificial intelligence. The announcement was published by the Presidential Secretariat on Monday, Dec. 14, 2026.",
+        "Under the official statement, government agencies will submit and negotiate their needs through one central body. Prices for the same goods are targeted to be more uniform nationally, with differences accounting for transport costs.",
+        "The example the President cited is 514 regional hospitals buying the same medicine separately, at prices that can differ across roughly 18 to 25 price levels. That figure and example come from the President's forum remarks, not from an independent audit included in the announcement.",
+        "Potential savings are estimated at $28 billion in the first six months of 2027. The President also said that if half the target is reached, savings would still be about $14 billion. Both are government estimates; delivery can only be judged once the mechanism, transactions, and savings reports exist.",
+        "The announcement carries no complete technical specification: the artificial intelligence model, technology vendor, data architecture, and decision process are not yet explained. As of the night of Dec. 14, 2026, there is no draft founding regulation, detailed transition schedule, procurement mechanism, or methodology behind the $28 billion target.",
+        "Indonesia is not starting from zero. The National Public Procurement Agency has previously presented its INAPROC ecosystem development, including catalog strengthening, a best price feature, electronic audit, procurement data integration, and artificial intelligence for curation, patrols, and a purchasing assistant. The new plan is better read as broader governance consolidation, not a digital system built from empty ground.",
+        "For businesses, especially micro, small and medium enterprises supplying government needs, the change opens opportunity while raising the competitive bar. Demand mapped across agencies makes product and document preparation easier, but data-based price competition demands transparent specifications, quality, after-sales service, and logistics costs.",
+        "The risks are equally clear. Overly heavy requirements can shut out small suppliers, inconsistent product data makes the system compare goods that look identical but differ in quality, and opaque algorithms make price or supplier recommendations hard to account for. A centralized system that fails or is attacked spreads its impact across many agencies at once.",
+        "Five questions decide whether this efficiency target can be proven: who manages and oversees the central body, how small businesses keep competing, where benchmark price data comes from, how artificial intelligence recommendations can be audited, and how savings are calculated against a clear baseline.",
+        "For readers who sell to government, practical steps need not wait for the rules: tidy product catalogs, prepare business documents, and cost realistically including delivery and after-sales service. For the public, the simple question stands: whether the new system delivers fair prices, better service, and savings that can be proven, not merely promised.",
+    ]
+  },
+  "rdg-bi-dimulai-ihsg-5170-rupiah-18412-bi-rate-6-persen": {
+    "judul": "BI Board Meeting Starts Today, IHSG at 5,170 and Rupiah at Rp18,412 Test the 6 Percent BI-Rate",
+    "dek": "Bank Indonesia holds its board meeting on Dec. 15-16, 2026 with the BI-Rate at 6.00 percent. The IHSG closed Monday down 0.46 percent at 5,170.50 and rupiah spot sits at Rp18,412, so holding or raising rates both carry a cost.",
+    "isi": [
+        "Bank Indonesia holds its board of governors meeting on Tuesday to Wednesday, Dec. 15-16, 2026, and announces its benchmark rate decision on Wednesday. The year's final meeting starts with the BI-Rate at 6.00 percent, after a 25 basis point rise at the November meeting and 125 basis points of increases from May to November 2026.",
+        "Markets enter the week under pressure. The Jakarta Composite Index closed Monday, Dec. 14, 2026, down 0.46 percent or 23.99 points at 5,170.50, after reaching 5,246 early in the session. Foreign investors recorded net selling of Rp252.79 billion in the regular market, with the largest pressure on Bank Central Asia shares at Rp130.8 billion.",
+        "Rupiah spot stood at Rp18,412 per US dollar at Monday's close, near its weakest record. The 10-year government bond yield held in a 7.92 to 7.98 percent range, a sign the bond market also demands higher compensation for holding rupiah assets.",
+        "The external pressure comes from the United States. The US central bank raised its benchmark rate to a 4.00 to 4.25 percent range on Dec. 9, narrowing the yield gap between rupiah and dollar assets to about 175 basis points, below the 2.37 percentage point historical average since August 2016.",
+        "The Center of Reform on Economics Indonesia expects BI to hold the BI-Rate at 6 percent. Researcher Yusuf Rendy Manilet said the November rise was explicitly intended as a pre-emptive step to keep 2026 and 2027 inflation within the 2.5 percent plus or minus 1 percent target while strengthening rupiah stability, and its full impact is still working through in coming months.",
+        "Inflation data leave room to hold. November inflation fell to 3.01 percent and core inflation eased to 2.41 percent, so domestic price pressure is relatively contained. For short-term rupiah volatility, BI still has spot market intervention, domestic non-deliverable forwards, offshore non-deliverable forwards, and hedging incentives.",
+        "The case for holding also concerns purchasing power and credit. Yusuf said holding rates gives breathing room to middle-class purchasing power and credit disbursement heading into 2027, while economic activity still shows resilience with third-quarter 2026 growth of 5.47 percent and October manufacturing purchasing managers' index at 53.98.",
+        "Economists do not agree, however. Some expect an additional 25 basis point rise to 6.25 percent to keep domestic assets attractive and reduce rupiah pressure. Yusuf himself called such an additional rise reasonably justified, while a larger rise is not yet urgent as long as inflation stays contained and the exchange rate manageable.",
+        "The fiscal side adds to sentiment. The state budget through Nov. 30, 2026 recorded a deficit of Rp464.7 trillion or 1.8 percent of gross domestic product, with energy subsidies and compensation at Rp388 trillion, above the initial Rp338 trillion plan. Those figures make markets more sensitive to any signal of rupiah weakness.",
+        "Wednesday's decision will be read as a choice of priorities: preserving credit and purchasing power room, or paying more for rupiah defense. For readers with installments, businesses, or rupiah savings, what matters is not the decision's label, but the direction of lending rates and the exchange rate for the rest of this year.",
+    ]
+  },
   "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi": {
     "judul": "G20 Miami Summit Opens, Prabowo Brings Deregulation and AI Innovation",
     "dek": "The G20 summit runs Dec. 14-15, 2026 at Trump National Doral Miami. President Prabowo Subianto joins three main sessions, growth and deregulation, energy abundance, and innovation, targeting investment, jobs, and downstreaming.",
@@ -684,6 +732,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi": {
+    "judul": "$3.4 Billion From Miami, Delivery Is the Test",
+    "ringkasan": "Seven Indonesia-US deals from the CEO Forum in Miami total $3.4 billion, dominated by $2 billion in gasification and $800 million in Pertamina and Baker Hughes energy cooperation. Airlangga announced three delivery strategies on Monday.",
+    "kenapaPenting": "The February Washington package was announced at $38.4 billion. What matters now is how many projects reach final investment decisions and how many national suppliers and jobs actually follow."
+  },
+  "pengadaan-terpusat-ai-prabowo-target-hemat-us28-miliar": {
+    "judul": "Centralized AI Procurement Targets $28 Billion",
+    "ringkasan": "Prabowo announced a centralized procurement body using digitalization and artificial intelligence, citing 514 regional hospitals buying the same medicine at 18 to 25 price levels. Potential savings are put at $28 billion in the first half of 2027.",
+    "kenapaPenting": "The figure is a projection without a founding regulation, technical specification, or savings methodology yet. For government suppliers, catalog and document readiness starts now; for the public, auditability decides credibility."
+  },
+  "rdg-bi-dimulai-ihsg-5170-rupiah-18412-bi-rate-6-persen": {
+    "judul": "BI Meets With Rupiah at Rp18,412",
+    "ringkasan": "Bank Indonesia's board meets Dec. 15-16 with the BI-Rate at 6.00 percent. The IHSG closed Monday at 5,170.50, down 0.46 percent, foreign net selling reached Rp252.79 billion, and the 10-year bond yield held near 7.92 to 7.98 percent.",
+    "kenapaPenting": "Inflation at 3.01 percent argues for holding to protect purchasing power and credit; a narrowed 175 basis point spread against the Fed argues for another 25 basis points. Wednesday's choice sets lending and exchange rate direction into year-end."
+  },
   "ktt-g20-miami-dimulai-prabowo-bawa-deregulasi-energi-inovasi": {
     "judul": "G20 Miami Opens, an Economic Diplomacy Test",
     "ringkasan": "The G20 summit runs Dec. 14-15 at Trump National Doral Miami. Prabowo joins the growth and deregulation, energy abundance, and innovation sessions, plus an Indonesia-US CEO forum and prospective business agreements.",
