@@ -11,9 +11,83 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Selasa, 15 Desember 2026";
+export const SEED_DATE = "Rabu, 16 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih",
+    judul: "Biznet Gio Cloud Kena Ransomware, Data Pelanggan Belum Dijamin Pulih",
+    dek: "Penyedia komputasi awan Biznet Gio Cloud mengonfirmasi gangguan besar sejak Senin disebabkan serangan ransomware. Perusahaan mengakui data pelanggan berpotensi hilang dan pemulihannya belum dapat dijamin sepenuhnya.",
+    kategori: "Keamanan",
+    sumber: "Cakrawala Media",
+    tanggal: "16 Des 2026",
+    urlSumber:
+      "https://cakrawala.media/biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg/960px-Wikimedia_Foundation_Servers_2015-88.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20151006190731",
+    kreditGambar: "Victor Grigas via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Penyedia komputasi awan Biznet Gio Cloud mengonfirmasi gangguan besar layanannya sejak Senin, 14 Desember 2026, disebabkan serangan ransomware. Perusahaan mengakui data pelanggan berpotensi hilang dan pemulihannya belum dapat dijamin 100 persen.",
+      "Konfirmasi itu disampaikan CEO PT Biznet Gio Nusantara Dondy Bappedyanto melalui akun Threads-nya pada Selasa, 15 Desember 2026. Ia menyatakan perusahaan terkena ransomware pada beberapa layanan dan timnya sejak Senin berupaya melakukan pemulihan.",
+      "Dalam pengumuman darurat Senin, manajemen menyebut gangguan sistem besar membuat sejumlah layanan pelanggan serta situs web resmi dan portal perusahaan tidak dapat diakses. Pada tahap awal itu perusahaan belum dapat memberikan estimasi waktu pemulihan dan mengarahkan dukungan pelanggan sementara melalui email.",
+      "Berdasarkan kronologi resmi perusahaan, aktivitas tidak normal pertama kali terdeteksi pada infrastruktur Object Storage pada Senin pukul 06.45 WIB. Sekitar satu jam kemudian gangguan juga ditemukan pada layanan GIO Enterprise Cloud, dan serangan terdeteksi berlangsung paralel terhadap sejumlah server.",
+      "Perusahaan membatasi trafik internasional pada pukul 09.30 WIB sebagai langkah mitigasi. Satu jam kemudian, tim teknis menemukan serangan telah mencapai dua klaster layanan NEO Lite.",
+      "Dalam pembaruan resmi Selasa pukul 11.44 WIB, layanan yang terdampak langsung meliputi NEO Object Storage, NEO Lite, GIO Enterprise Cloud, NEO Dedicated Hosting, NEO Elastic Storage, NEO Web Hosting, NEO Virtual Compute, NEO Apps, NEO WordPress v2, NEO Backup, GIO Backup, serta portal dan situs web Biznet Gio Cloud.",
+      "NEO Object Storage wilayah Jakarta dan Jawa Barat dinyatakan telah pulih sepenuhnya pada Selasa pukul 10.55 WIB. Sejumlah layanan lain masih mengalami gangguan atau hanya dapat digunakan sebagian, sementara layanan seperti NEO Lite Pro, NEO Metal, NEO GPU, NEO Spark, dan GIO Private terdampak tidak langsung oleh pembatasan akses jaringan internasional.",
+      "Serangan itu juga memengaruhi infrastruktur manajemen server, sistem pencadangan internal, serta sistem pendukung situs resmi dan portal perusahaan. Kondisi tersebut menghambat pengelolaan operasional sekaligus proses pemulihan.",
+      "Melalui pembaruan di akun LinkedIn resminya pada Selasa, perusahaan menyatakan sedang memeriksa potensi dampak insiden terhadap data pelanggan dan mengupayakan penyelamatan data. Perusahaan belum memaparkan jumlah pelanggan terdampak maupun potensi kehilangan data.",
+      "Biznet Gio mengimbau pelanggan yang layanannya masih dapat diakses agar segera melakukan pencadangan data secara mandiri. Perusahaan menjanjikan kompensasi dan restitusi setelah penanganan selesai sesuai syarat dan ketentuan, dengan komitmen ketersediaan 99,9 persen per bulan dan restitusi maksimal 30 persen dari biaya penggunaan bulanan bagi pelanggan yang memenuhi persyaratan.",
+      "Hingga pembaruan resmi Selasa pukul 11.44 WIB, perusahaan belum mengumumkan kelompok ransomware pelaku, jalur masuk penyerang, ada tidaknya tuntutan tebusan, ada tidaknya data yang dicuri, jumlah pelanggan terdampak, maupun estimasi waktu seluruh layanan pulih.",
+      "Bagi pelanggan bisnis, pertanyaan yang menentukan bukan hanya kapan layanan menyala lagi, melainkan data apa yang benar-benar hilang, cadangan mana yang selamat, dan bagaimana restitusi diterapkan bagi operasional yang berhenti berhari-hari. Insiden ini juga pengingat bahwa pencadangan di penyedia yang sama bukan pengganti cadangan mandiri di luar sistem utama.",
+    ],
+  },
+  {
+    slug: "pendanaan-startup-teknologi-us399-juta-satu-putaran-68-persen",
+    judul: "Pendanaan Startup Teknologi Capai US$399 Juta, Satu Putaran Sumbang 68 Persen",
+    dek: "Pendanaan ekuitas startup teknologi Indonesia mencapai hampir US$399 juta hingga Desember 2026 menurut Amvesindo. Nilainya membaik, tetapi satu putaran menyumbang sekitar 68 persen dari total dan jumlah kesepakatan justru menurun.",
+    kategori: "Startup",
+    sumber: "Periskop.id",
+    tanggal: "16 Des 2026",
+    urlSumber:
+      "https://periskop.id/pembiayaan/20261216/pendanaan-startup-teknologi-indonesia-capai-us399-juta-hingga-desember-2026",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/People_working_in_small_group_in_office.jpg/960px-People_working_in_small_group_in_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130227111747",
+    kreditGambar: "Ryan Hagerty via Wikimedia Commons (domain publik)",
+    isi: [
+      "Pendanaan ekuitas untuk startup teknologi di Indonesia mencapai hampir US$399 juta atau setara Rp7,34 triliun dengan kurs Rp18.392 hingga Desember 2026. Capaian itu menunjukkan perbaikan aktivitas investasi setelah industri modal ventura melewati periode perlambatan.",
+      "Bendahara Asosiasi Modal Ventura untuk Startup Indonesia (Amvesindo) Lugas Prancafitri mengatakan, berdasarkan pemantauan asosiasi hingga 11 Desember 2026, pendanaan startup teknologi mulai memperlihatkan momentum positif. Pernyataan itu disampaikan dalam Bisnis Indonesia Group Conference Economic Outlook 2027 pada Selasa, 15 Desember 2026.",
+      "Meski demikian, Lugas mengingatkan peningkatan nilai pendanaan belum mencerminkan pemulihan yang merata. Sebagian besar dana masih terkonsentrasi pada transaksi bernilai besar, sementara jumlah kesepakatan investasi justru menurun.",
+      "Satu putaran pendanaan menyumbang sekitar 68 persen dari total pendanaan yang tercatat. Kondisi tersebut menunjukkan kenaikan nilai investasi belum diikuti penyebaran pendanaan ke lebih banyak perusahaan rintisan, dan ukuran tiket transaksi makin besar.",
+      "Lugas juga membandingkan perkembangan pendanaan startup dengan potensi ekonomi digital Indonesia. Nilai ekonomi digital nasional diperkirakan hampir US$120 miliar dengan pertumbuhan sekitar 16 persen, sedangkan pendanaan startup teknologi tumbuh sekitar 12 persen.",
+      "Menurutnya, perbandingan tersebut memang tidak sepenuhnya setara. Namun pertumbuhan ekonomi digital yang lebih tinggi menunjukkan masih adanya ruang bagi pendanaan startup untuk berkembang.",
+      "Nilai pendanaan saat ini masih jauh di bawah capaian puncak industri pada 2021 yang mencapai sekitar US$6,9 miliar. Karena itu, peningkatan pendanaan pada 2026 belum cukup untuk menyatakan industri telah sepenuhnya pulih.",
+      "Bagi pendiri startup, angka US$399 juta perlu dibaca dengan hati-hati: pasar modal ventura kembali bergerak, tetapi uangnya mengumpul di sedikit transaksi besar. Startup tahap awal yang belum punya pendapatan kuat masih menghadapi seleksi yang jauh lebih ketat daripada masa puncak 2021.",
+    ],
+  },
+  {
+    slug: "beasiswa-jakarta-unggul-lpdp-s1-s3-luar-negeri-seleksi-2027",
+    judul: "Beasiswa Jakarta Unggul Gandeng LPDP, S1 hingga S3 Luar Negeri Seleksi 2027",
+    dek: "Pemprov DKI Jakarta menandatangani kerja sama dengan LPDP untuk Beasiswa Jakarta Unggul bagi warga kurang mampu ke luar negeri jenjang S1, S2, dan S3. Persiapan seleksi ditargetkan selesai kuartal I 2027, dan penerima tidak boleh menerima pendanaan ganda.",
+    kategori: "Pendidikan",
+    sumber: "Investor Daily dan Teras Jakarta",
+    tanggal: "16 Des 2026",
+    urlSumber:
+      "https://investor.id/national/465885/gandeng-lpdp-pemprov-dki-kembangkan-beasiswa-jakarta-unggul",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Belajar_Bersama.jpg/960px-Belajar_Bersama.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230720140418",
+    kreditGambar: "Masnaufal.f via Wikimedia Commons",
+    isi: [
+      "Pemerintah Provinsi DKI Jakarta resmi menjalin kerja sama dengan Lembaga Pengelola Dana Pendidikan (LPDP) Kementerian Keuangan untuk memperkuat pengelolaan program beasiswa daerah. Kesepakatan ditandatangani pada Selasa, 15 Desember 2026, di Balai Kota DKI Jakarta dan menjadi langkah awal pengembangan Beasiswa Jakarta Unggul.",
+      "Penandatanganan dilakukan Sekretaris Daerah DKI Jakarta Uus Kuswanto bersama Direktur Utama LPDP Yon Arsal, disaksikan Gubernur DKI Jakarta Pramono Anung. Program ini disiapkan untuk membuka kesempatan pendidikan tinggi ke luar negeri bagi masyarakat kurang mampu pada jenjang S1, S2, dan S3.",
+      "Pramono mengatakan kerja sama itu diperlukan agar Pemprov DKI dapat mempelajari sistem pengelolaan beasiswa LPDP Pusat, khususnya dalam proses seleksi dan penentuan penerima. Ruang lingkupnya mencakup penyusunan desain program, seleksi dan pemantapan penerima, peningkatan kapasitas pengelolaan, serta pertukaran data dan informasi.",
+      "Kedua pihak juga menyepakati konsultasi mengenai persiapan dana abadi daerah untuk mendukung keberlanjutan program. Opsi penitipan dana abadi milik Pemprov DKI kepada LPDP Pusat turut dibahas, meskipun belum diputuskan.",
+      "Syarat utama calon penerima adalah memiliki KTP Jakarta, disertai standar indeks prestasi dan kompetensi yang mengacu pada ketentuan LPDP Pusat. Kelompok sasarannya meliputi masyarakat dari keluarga rentan atau tidak mampu, penyandang disabilitas, alumni Kartu Jakarta Mahasiswa Unggul (KJMU), serta penduduk Kepulauan Seribu.",
+      "Warga boleh mendaftar ke LPDP Pusat maupun Beasiswa Jakarta Unggul, tetapi pendanaan yang diterima hanya boleh satu. Pramono menegaskan penerima tidak diperkenankan menerima pendanaan dari kedua sumber secara bersamaan.",
+      "Penerima beasiswa wajib menjalani masa pengabdian dua kali masa studi, mengikuti skema LPDP Pusat. Penerima berstatus aparatur sipil negara diharapkan kembali bekerja di lingkungan Pemprov DKI, sedangkan ketentuan bagi penerima bukan ASN masih akan dibahas lebih lanjut.",
+      "Pemprov DKI berharap jumlah penerima program ini melampaui 50 orang dan mahasiswa terpilih dapat diberangkatkan pada tahun depan. Direktur Utama LPDP Yon Arsal menyebut kerja sama dengan Pemprov DKI sebagai kolaborasi pertama LPDP dengan pemerintah daerah, dengan pendampingan teknis dari pendaftaran, seleksi esai dan wawancara, penyaluran dana, hingga pemantauan alumni.",
+      "Persiapan tahapan seleksi Beasiswa Jakarta Unggul ditargetkan selesai pada kuartal I 2027. Artinya, pendaftaran belum dibuka sekarang: calon pendaftar ber-KTP Jakarta sebaiknya memantau pengumuman resmi Pemprov DKI dan LPDP, serta menyiapkan dokumen akademik dan kompetensi dari sekarang tanpa mengandalkan tenggat yang belum diumumkan.",
+    ],
+  },
   {
     slug: "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi",
     judul: "Tujuh Kesepakatan RI-AS Senilai US$3,4 Miliar, Pemerintah Siapkan Tiga Langkah Realisasi",

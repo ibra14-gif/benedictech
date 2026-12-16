@@ -8,6 +8,53 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih": {
+    "judul": "Biznet Gio Cloud Hit by Ransomware, Customer Data Recovery Not Guaranteed",
+    "dek": "Cloud provider Biznet Gio Cloud confirmed that its major outage since Monday was caused by a ransomware attack. The company acknowledges customer data may be lost and full recovery cannot yet be guaranteed.",
+    "isi": [
+        "Cloud provider Biznet Gio Cloud has confirmed that the major outage of its services since Monday, Dec. 14, 2026, was caused by a ransomware attack. The company acknowledges that customer data may be lost and recovery cannot yet be guaranteed in full.",
+        "The confirmation came from PT Biznet Gio Nusantara CEO Dondy Bappedyanto through his Threads account on Tuesday, Dec. 15, 2026. He said the company was hit by ransomware on several services and his team had been working on recovery since Monday.",
+        "In Monday's emergency announcement, management said a major system outage made a number of customer services as well as the company's official website and portal inaccessible. At that early stage the company could not give a recovery time estimate and directed customer support temporarily through email.",
+        "Under the company's official chronology, abnormal activity was first detected on Object Storage infrastructure on Monday at 06.45 Western Indonesian Time. About an hour later a disruption was also found on GIO Enterprise Cloud, and the attack was detected running in parallel against a number of servers.",
+        "The company restricted international traffic at 09.30 as a mitigation step. An hour later, the technical team found the attack had reached two NEO Lite service clusters.",
+        "In the official update on Tuesday at 11.44, directly affected services included NEO Object Storage, NEO Lite, GIO Enterprise Cloud, NEO Dedicated Hosting, NEO Elastic Storage, NEO Web Hosting, NEO Virtual Compute, NEO Apps, NEO WordPress v2, NEO Backup, GIO Backup, and the Biznet Gio Cloud portal and website.",
+        "NEO Object Storage for the Jakarta and West Java regions was declared fully restored on Tuesday at 10.55. Several other services remained disrupted or only partly usable, while services such as NEO Lite Pro, NEO Metal, NEO GPU, NEO Spark, and GIO Private were indirectly affected by international network access restrictions.",
+        "The attack also affected server management infrastructure, internal backup systems, and supporting systems for the official site and company portal. That condition hampers both operational management and the recovery process.",
+        "Through an update on its official LinkedIn account on Tuesday, the company said it was examining the incident's potential impact on customer data and working to rescue data. It has not yet disclosed how many customers are affected or the potential data loss.",
+        "Biznet Gio urged customers whose services remain accessible to back up their data independently right away. The company promised compensation and restitution after handling is complete under the applicable terms, with a 99.9 percent monthly availability commitment and restitution of up to 30 percent of monthly usage fees for eligible customers.",
+        "As of the official Tuesday 11.44 update, the company had not announced the ransomware group behind the attack, the entry path, whether a ransom was demanded, whether data was stolen, how many customers are affected, or an estimate for full service restoration.",
+        "For business customers, the decisive question is not only when services switch back on, but what data is truly lost, which backups survived, and how restitution applies to operations halted for days. The incident is also a reminder that backups at the same provider are no substitute for independent copies outside the main system.",
+    ]
+  },
+  "pendanaan-startup-teknologi-us399-juta-satu-putaran-68-persen": {
+    "judul": "Tech Startup Funding Reaches $399 Million, One Round Supplies 68 Percent",
+    "dek": "Equity funding for Indonesian technology startups reached almost $399 million through December 2026, according to Amvesindo. The value improved, but one round supplied about 68 percent of the total and the number of deals fell.",
+    "isi": [
+        "Equity funding for technology startups in Indonesia reached almost $399 million, equivalent to Rp7.34 trillion at an exchange rate of Rp18,392, through December 2026. The figure shows improving investment activity after the venture capital industry passed through a slowdown.",
+        "Lugas Prancafitri, treasurer of the Indonesian Venture Capital Association for Startups (Amvesindo), said that based on the association's monitoring through Dec. 11, 2026, technology startup funding is starting to show positive momentum. He spoke at the Bisnis Indonesia Group Conference Economic Outlook 2027 on Tuesday, Dec. 15, 2026.",
+        "Even so, Lugas warned that the rise in funding value does not yet reflect an even recovery. Most funds remain concentrated in large transactions, while the number of investment deals has actually declined.",
+        "One funding round supplied about 68 percent of total recorded funding. That shows the rise in investment value has not been followed by funding spreading to more startups, and transaction ticket sizes keep growing.",
+        "Lugas also compared startup funding growth with Indonesia's digital economy potential. The national digital economy is estimated at almost $120 billion with growth of about 16 percent, while technology startup funding grew about 12 percent.",
+        "In his view, the comparison is not entirely equivalent. But faster digital economy growth shows there is still room for startup funding to expand.",
+        "Current funding remains far below the industry's 2021 peak of about $6.9 billion. The 2026 increase is therefore not enough to declare the industry fully recovered.",
+        "For startup founders, the $399 million figure needs careful reading: the venture market is moving again, but the money gathers in a few large deals. Early-stage startups without strong revenue still face far tighter selection than in the 2021 peak.",
+    ]
+  },
+  "beasiswa-jakarta-unggul-lpdp-s1-s3-luar-negeri-seleksi-2027": {
+    "judul": "Jakarta Unggul Scholarship Partners With LPDP, Overseas S1 to S3 Selection in 2027",
+    "dek": "The Jakarta provincial government signed a cooperation deal with LPDP for the Jakarta Unggul scholarship for low-income residents to study overseas at bachelor, master, and doctoral levels. Selection preparation targets the first quarter of 2027, and recipients may not take double funding.",
+    "isi": [
+        "The Jakarta provincial government has formally entered cooperation with the Education Endowment Fund Agency (LPDP) of the Ministry of Finance to strengthen management of its regional scholarship program. The agreement was signed on Tuesday, Dec. 15, 2026, at Jakarta City Hall and is the first step in developing the Jakarta Unggul scholarship.",
+        "The signing was carried out by Jakarta Regional Secretary Uus Kuswanto with LPDP President Director Yon Arsal, witnessed by Jakarta Governor Pramono Anung. The program is being prepared to open overseas higher education opportunities for low-income residents at bachelor, master, and doctoral levels.",
+        "Pramono said the cooperation is needed so the Jakarta government can learn LPDP's scholarship management system, especially selection and recipient determination. Its scope covers program design, selection and recipient preparation, management capacity building, and data and information exchange.",
+        "The two sides also agreed to consult on preparing a regional endowment fund to support program sustainability. The option of placing Jakarta's endowment fund with LPDP was discussed, though not yet decided.",
+        "The main requirement for candidates is holding a Jakarta ID card, alongside grade point and competency standards referring to LPDP rules. Target groups include people from vulnerable or low-income families, people with disabilities, alumni of the Jakarta Outstanding Student Card (KJMU), and residents of the Thousand Islands.",
+        "Residents may apply to both central LPDP and Jakarta Unggul, but may accept funding from only one. Pramono stressed recipients are not permitted to receive funding from both sources at once.",
+        "Recipients must serve a service period of twice their study duration, following the LPDP scheme. Recipients who are civil servants are expected to return to work within the Jakarta government, while terms for non-civil-servant recipients will be discussed further.",
+        "The Jakarta government hopes recipients will exceed 50 people and selected students can depart next year. LPDP President Director Yon Arsal called the cooperation LPDP's first collaboration with a regional government, with technical assistance from registration, essay and interview selection, and fund disbursement to alumni monitoring.",
+        "Preparation of the Jakarta Unggul selection stages targets completion in the first quarter of 2027. Registration is therefore not open yet: prospective applicants with Jakarta ID cards should watch official Jakarta government and LPDP announcements and prepare academic and competency documents now, without relying on any deadline that has not been announced.",
+    ]
+  },
   "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi": {
     "judul": "Seven Indonesia-US Deals Worth $3.4 Billion, Government Prepares Three Steps to Deliver",
     "dek": "The Indonesia-US CEO Forum in Miami produced seven deals worth $3.4 billion. Coordinating Minister for Economic Affairs Airlangga Hartarto announced three strategies to turn those commitments into projects rather than memorandums.",
@@ -732,6 +779,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih": {
+    "judul": "Biznet Gio Ransomware, Data Not Guaranteed Back",
+    "ringkasan": "Biznet Gio Cloud confirmed ransomware behind its outage since Monday. Directly affected services span NEO Object Storage to GIO Backup, and the company cannot yet guarantee all customer data can be restored.",
+    "kenapaPenting": "For business customers, the decisive issues are what data is truly lost, which backups survived, and how restitution of up to 30 percent of monthly fees applies to operations halted for days."
+  },
+  "pendanaan-startup-teknologi-us399-juta-satu-putaran-68-persen": {
+    "judul": "$399 Million in Startup Funding, One Round Takes 68 Percent",
+    "ringkasan": "Amvesindo recorded almost $399 million in equity funding for Indonesian tech startups through Dec. 11, 2026. One round supplied about 68 percent of the total while the number of deals declined.",
+    "kenapaPenting": "The venture market is moving again but money gathers in a few large tickets, far from the $6.9 billion peak of 2021. Early-stage founders still face tight selection."
+  },
+  "beasiswa-jakarta-unggul-lpdp-s1-s3-luar-negeri-seleksi-2027": {
+    "judul": "Jakarta Unggul Scholarship, Selection Prepared for 2027",
+    "ringkasan": "Jakarta signed cooperation with LPDP on Tuesday for overseas bachelor to doctoral scholarships for low-income residents, people with disabilities, KJMU alumni, and Thousand Islands residents. A Jakarta ID card is the main requirement.",
+    "kenapaPenting": "Registration is not open yet and double funding with central LPDP is barred. Selection preparation targets the first quarter of 2027, with recipients hoped to exceed 50 people."
+  },
   "tujuh-kesepakatan-ri-as-us34-miliar-tiga-langkah-realisasi": {
     "judul": "$3.4 Billion From Miami, Delivery Is the Test",
     "ringkasan": "Seven Indonesia-US deals from the CEO Forum in Miami total $3.4 billion, dominated by $2 billion in gasification and $800 million in Pertamina and Baker Hughes energy cooperation. Airlangga announced three delivery strategies on Monday.",
