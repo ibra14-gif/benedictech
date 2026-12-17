@@ -11,9 +11,81 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Rabu, 16 Desember 2026";
+export const SEED_DATE = "Kamis, 17 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis",
+    judul: "BI Rate Naik ke 6,25 Persen, IHSG Turun ke 5.076 dan Rupiah Menguat Tipis",
+    dek: "Bank Indonesia menaikkan BI Rate 25 basis poin menjadi 6,25 persen pada Rabu untuk menjaga stabilitas rupiah. IHSG ditutup melemah 0,87 persen ke 5.076,01, sedangkan rupiah spot berbalik menguat tipis ke Rp18.385 per dolar AS.",
+    kategori: "Bisnis",
+    sumber: "Bloomberg Technoz dan Bareksa",
+    tanggal: "17 Des 2026",
+    urlSumber:
+      "https://www.bloombergtechnoz.com/detail-news/130906/ihsg-ditutup-melemah-saat-bi-rate-naik-25-bps-jadi-6-25",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gedung_Bank_Indonesia_di_Jakarta_%282026%29_02.jpg/960px-Gedung_Bank_Indonesia_di_Jakarta_%282026%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261018153958",
+    kreditGambar: "Medelam via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Bank Indonesia (BI) menaikkan suku bunga acuan BI Rate sebesar 25 basis poin menjadi 6,25 persen dalam Rapat Dewan Gubernur (RDG) 15 sampai 16 Desember 2026. Suku bunga Deposit Facility ikut naik menjadi 5,50 persen dan Lending Facility menjadi 7,00 persen.",
+      "Keputusan itu diumumkan Rabu, 16 Desember 2026, dan menjadi kenaikan kedua berturut-turut. BI menyebut langkah tersebut sebagai upaya pre-emptive untuk memperkuat stabilisasi rupiah dan menjaga inflasi 2027 tetap berada dalam sasaran, di tengah tekanan eksternal yang membuat rupiah sempat menyentuh titik terendah sepanjang masa di kisaran Rp18.420 per dolar AS.",
+      "Pasar saham merespons dengan pelemahan. Indeks Harga Saham Gabungan (IHSG) ditutup turun 0,87 persen atau 44,50 poin ke level 5.076,01 pada Rabu, posisi penutupan terendah sejak 9 November 2026. Sepanjang perdagangan indeks bergerak fluktuatif di rentang 5.057 sampai 5.122, dan sempat menembus sementara level support 5.062 sebelum ditutup di atasnya.",
+      "Data Bursa Efek Indonesia mencatat total transaksi Rabu hanya Rp5,99 triliun dari 18,96 miliar saham, dengan frekuensi 1,17 juta kali. Sebanyak 501 saham melemah, 169 saham menguat, dan 166 saham stagnan. Sektor infrastruktur turun 2,31 persen, kesehatan 1,41 persen, dan konsumen primer 1,31 persen menjadi pemberat utama.",
+      "Berbeda dengan IHSG, rupiah justru berbalik menguat seusai pengumuman BI. Di pasar spot, rupiah ditutup menguat 0,14 persen ke Rp18.385 per dolar AS. BI menilai rupiah sudah terlalu murah atau undervalued dan memperkirakan mata uang itu kembali menguat bila stabilitas terjaga.",
+      "Tekanan pasar saham juga datang dari arus dana asing. BI mencatat aliran modal asing keluar dari pasar saham sebesar US$1,31 miliar pada kuartal IV 2026 hingga 14 Desember, sementara pasar surat berharga negara serta penerbitan sukuk dan obligasi global justru mencatat aliran masuk bersih US$5,09 miliar. Imbal hasil SUN acuan tenor 10 tahun sempat menyentuh 8,134 persen, tertinggi dalam enam tahun.",
+      "Bagi dunia usaha dan rumah tangga, kenaikan BI Rate berarti biaya dana yang lebih mahal. Bunga pinjaman perusahaan dan kredit konsumsi berpotensi ikut naik, menekan laba emiten dan daya beli dalam jangka pendek. Sektor yang paling sensitif adalah properti, barang konsumsi, dan perbankan, meski kredit perbankan masih tumbuh 13,79 persen dan modal bank dinilai kuat.",
+      "BI memperkirakan pertumbuhan ekonomi tetap terjaga di kisaran 4,9 sampai 5,7 persen pada 2026 dan meningkat ke 5,2 sampai 6 persen pada 2027, ditopang konsumsi rumah tangga, investasi swasta, dan manufaktur yang ekspansif. Namun bank sentral juga memberi sinyal siap memperketat kebijakan lagi bila rupiah dan inflasi kembali tertekan.",
+      "Ujian berikutnya datang Kamis ini, ketika IHSG diprediksi menguji level support 4.920 sampai 5.030. Yang menentukan arah pasar bukan hanya angka 6,25 persen, melainkan apakah rupiah benar-benar stabil setelah kenaikan ini, atau BI harus menaikkan suku bunga sekali lagi di awal 2027.",
+    ],
+  },
+  {
+    slug: "nvidia-hentikan-kiriman-chip-ai-ke-tiongkok-empat-produk",
+    judul: "Nvidia Hentikan Kiriman Empat Chip AI ke Tiongkok, Padahal Masih Diizinkan Aturan AS",
+    dek: "Nvidia memberi tahu pelanggan di Tiongkok bahwa pengiriman beberapa chip AI yang sebenarnya masih boleh dijual menurut aturan ekspor AS ditangguhkan. Pembatalan chip RTX Pro 5500 ikut memukul rencana belanja ByteDance, Alibaba, dan Tencent senilai lebih dari US$35 miliar.",
+    kategori: "Teknologi",
+    sumber: "Reuters via TechCrunch",
+    tanggal: "17 Des 2026",
+    urlSumber:
+      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSCx3%40VIS.jpg/960px-Nvidia%405nm%40AdaLovelace%40AD102%40GeForce_RTX_4090%40S_TW_2324A1_U2F028.MOW_AD102-301-A1_DSCx3%40VIS.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20231006143607",
+    kreditGambar: "Fritzchens Fritz via Wikimedia Commons (CC0)",
+    isi: [
+      "Nvidia memberi tahu pelanggan di Tiongkok bahwa perusahaan menangguhkan pengiriman beberapa chip kecerdasan buatan (AI) yang sebenarnya masih diizinkan dijual ke Tiongkok menurut aturan pengendalian ekspor Amerika Serikat. Kabar itu dilaporkan Reuters pada Selasa, 15 Desember 2026, mengutip dua orang yang mengetahui persoalan tersebut.",
+      "Penangguhan mencakup empat produk, termasuk L20, RTX Pro 5000, dan RTX Pro 6000D, yang dipakai untuk menjalankan model AI dan melatih model yang lebih kecil. Para narasumber tidak menyebutkan alasan penghentian maupun berapa lama penangguhan akan berlangsung, dan Nvidia belum memberikan komentar resmi.",
+      "Nvidia juga memberi tahu pelanggan bahwa rencana pengiriman skala kecil chip baru RTX Pro 5500 pada Desember dibatalkan. Perusahaan semula berencana menjual sistem rak yang menghubungkan 256 kartu RTX Pro 5500, tetapi pelanggan diberi tahu produk itu dibatalkan karena daya komputasi gabungannya akan melampaui batas aturan ekspor AS. Pengiriman komersial RTX Pro 5500 semula diharapkan mulai kuartal I 2027.",
+      "Pembatalan itu memukul raksasa teknologi Tiongkok ByteDance, Alibaba, dan Tencent, yang secara kolektif telah menyiapkan lebih dari US$35 miliar untuk kartu RTX Pro 5500. Bagi ketiga perusahaan, pasokan chip yang patuh aturan sekalipun kini tidak lagi bisa dianggap pasti.",
+      "Langkah ini menandai pembalikan tajam strategi Nvidia di Tiongkok, yang selama bertahun-tahun berupaya memaksimalkan penjualan di pasar tersebut. Baru dua pekan lalu, CEO Jensen Huang membela strategi itu dengan mengatakan menjual chip ke Tiongkok dengan pembatasan adalah cara terbaik menjaga dominasi AS di infrastruktur AI, dan perusahaan telah mematuhi semua aturan pengendalian ekspor dan keamanan nasional yang berlaku.",
+      "Perubahan sikap datang di tengah pengawasan bipartisan di AS terhadap praktik bisnis Nvidia dan dugaan pengalihan chip AI berkemampuan tinggi ke Tiongkok. Pada akhir November, Nvidia juga memperkenalkan pengendalian baru pada chipnya, termasuk persyaratan pelacakan.",
+      "Bulan lalu, menyusul aturan ekspor baru AS yang bertujuan menghambat perusahaan Tiongkok memakai chip AI canggih lewat pusat data di negara lain, Nvidia dilaporkan menunda pengiriman chip ke beberapa negara Asia Tenggara, termasuk Malaysia, Thailand, Singapura, dan Indonesia.",
+      "Menteri Perdagangan AS Howard Lutnick dijadwalkan bersaksi di hadapan Komite Perbankan Senat pada Kamis, 17 Desember 2026, soal Nvidia dan pengendalian ekspor chip AI canggih ke Tiongkok. Kesaksian itu akan menjadi petunjuk apakah penangguhan ini langkah sementara atau awal pengetatan yang lebih luas.",
+      "Bagi perusahaan Indonesia yang membangun layanan AI, pelajarannya jelas: akses chip kini ditentukan politik ekspor, bukan hanya harga dan stok. Rencana kapasitas pusat data yang bergantung pada satu pemasok dan satu yurisdiksi perlu diuji ulang, termasuk opsi chip alternatif dan penyedia awan di kawasan.",
+    ],
+  },
+  {
+    slug: "beasiswa-ppbp-bca-batch-2-dibuka-tenggat-25-januari-2027",
+    judul: "Beasiswa PPBP BCA Batch 2 Dibuka, Tenggat 25 Januari 2027 untuk Lulusan SMA dan SMK",
+    dek: "BCA kembali membuka pendaftaran batch 2 Beasiswa Program Pendidikan Bisnis dan Perbankan (PPBP) 2027 hingga 25 Januari 2027. Penerima belajar 2,5 tahun tanpa biaya di BCA Learning Institute Sentul, mendapat uang saku dan asrama, serta berpeluang ditawari kerja di BCA.",
+    kategori: "Pendidikan",
+    sumber: "BCA",
+    tanggal: "17 Des 2026",
+    urlSumber:
+      "https://www.pilot.bca.co.id/id/tentang-bca/media-riset/pressroom/siaran-pers/2026/12/14/15/01/beasiswa-ppbp-bca-kembali-dibuka-tawarkan-bantuan-untuk-pendidikan",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ohio_University_Lecture_Hall.jpg/960px-Ohio_University_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240603224214",
+    kreditGambar: "Garden Sprite via Wikimedia Commons (CC0)",
+    isi: [
+      "PT Bank Central Asia Tbk (BCA) kembali membuka pendaftaran batch 2 Beasiswa Program Pendidikan Bisnis dan Perbankan (PPBP) tahun ajaran 2027. Masa pendaftaran dibuka hingga 25 Januari 2027 melalui laman resmi karir.bca.co.id/beasiswa-bca, menurut siaran pers BCA tertanggal 14 Desember 2026.",
+      "Beasiswa PPBP ditujukan bagi generasi muda yang ingin memperdalam pengetahuan dan keterampilan di bidang bisnis, pemasaran, keuangan, dan perbankan. Program ini dapat diikuti siswa kelas XII maupun lulusan SMA dan SMK dari berbagai jurusan yang berencana melanjutkan pendidikan tinggi pada 2027.",
+      "Penerima beasiswa akan menjalani pendidikan selama 2,5 tahun di BCA Learning Institute, Sentul, Bogor, tanpa biaya pendidikan. Mereka juga mendapatkan uang saku bulanan, fasilitas penunjang belajar, dan asrama selama program berlangsung.",
+      "Setelah menyelesaikan program, penerima berpeluang menerima penawaran kerja di BCA. Mereka juga dapat melanjutkan penyelesaian tugas akhir di universitas rekanan untuk memperoleh gelar sarjana (S1), sehingga jalur ini menggabungkan pelatihan vokasi perbankan dengan kesempatan meraih gelar.",
+      "Syarat pendaftaran meliputi warga negara Indonesia, siswa kelas XII atau lulusan SMA dan SMK yang akan melanjutkan pendidikan pada tahun ajaran 2027, serta usia maksimum 19 tahun saat mendaftar. Rata-rata nilai rapor kelas X, XI, dan XII minimal 75,00, begitu pula rata-rata nilai Matematika dan nilai penjurusan pada jenjang yang sama.",
+      "Pendaftar juga harus mampu berbahasa Inggris dasar, tidak pernah tinggal kelas sejak SD hingga SMA atau SMK, tidak pernah terlibat narkoba dan pelanggaran hukum lainnya, serta lulus seleksi. Informasi lengkap mengenai persyaratan, tahapan seleksi, dan proses pendaftaran tersedia di laman resmi beasiswa BCA.",
+      "EVP Corporate Communication dan Social Responsibility BCA Hera F. Haryn mengatakan kesempatan ini dapat dimanfaatkan pelajar yang punya semangat belajar dan keinginan mengembangkan potensi diri. Melalui Beasiswa PPBP, BCA hendak memberi kesempatan generasi muda memperoleh pendidikan berkualitas dan mempersiapkan diri memasuki dunia profesional.",
+      "Beasiswa PPBP merupakan inisiatif BCA di bawah payung Bakti BCA yang telah hadir sejak 1996. Pada 2026, jumlah penerima Beasiswa PPBP dan Program Pendidikan Teknik Informatika (PPTI) mencapai 195 orang, dan 92 persen lulusan kedua program pada tahun yang sama berhasil bergabung sebagai karyawan tetap BCA.",
+      "Bagi siswa kelas XII dan lulusan SMA atau SMK yang mengincar karier perbankan, tenggat 25 Januari 2027 adalah batas yang perlu ditandai sekarang. Siapkan rapor kelas X sampai XII dan pastikan rata-rata nilai memenuhi syarat minimal 75,00 sebelum mendaftar, dan hanya gunakan laman resmi BCA karena proses pendaftaran dan seleksi tidak dipungut biaya.",
+    ],
+  },
   {
     slug: "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih",
     judul: "Biznet Gio Cloud Kena Ransomware, Data Pelanggan Belum Dijamin Pulih",

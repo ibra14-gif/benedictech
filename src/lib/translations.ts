@@ -8,6 +8,51 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis": {
+    "judul": "BI Rate Rises to 6.25 Percent, IHSG Falls to 5,076 as Rupiah Edges Up",
+    "dek": "Bank Indonesia raised the BI Rate by 25 basis points to 6.25 percent on Wednesday to defend rupiah stability. The IHSG closed down 0.87 percent at 5,076.01, while the spot rupiah reversed to strengthen slightly to Rp18,385 per US dollar.",
+    "isi": [
+        "Bank Indonesia (BI) raised its benchmark BI Rate by 25 basis points to 6.25 percent at its Board of Governors Meeting on Dec. 15 to 16, 2026. The Deposit Facility rate rose to 5.50 percent and the Lending Facility rate to 7.00 percent.",
+        "The decision, announced Wednesday, Dec. 16, 2026, is the second consecutive increase. BI called it a pre-emptive step to strengthen rupiah stabilization and keep 2027 inflation within target, amid external pressure that had pushed the rupiah to a record low near Rp18,420 per US dollar.",
+        "The stock market responded by weakening. The Jakarta Composite Index (IHSG) closed down 0.87 percent, or 44.50 points, at 5,076.01 on Wednesday, its lowest close since Nov. 9, 2026. The index swung between 5,057 and 5,122 during the session and briefly broke the 5,062 support level before closing above it.",
+        "Indonesia Stock Exchange data put Wednesday's total transactions at only Rp5.99 trillion from 18.96 billion shares, across 1.17 million trades. Some 501 stocks fell, 169 rose, and 166 were flat. Infrastructure fell 2.31 percent, health care 1.41 percent, and primary consumer goods 1.31 percent, leading the decline.",
+        "Unlike the IHSG, the rupiah reversed to strengthen after BI's announcement. In the spot market it closed up 0.14 percent at Rp18,385 per US dollar. BI judges the rupiah undervalued and expects it to strengthen again if stability holds.",
+        "Equity pressure also came from foreign flows. BI recorded US$1.31 billion in foreign outflows from stocks in the fourth quarter of 2026 through Dec. 14, while government bonds plus sukuk and global bond issuance drew US$5.09 billion in net inflows. The 10-year government bond yield briefly touched 8.134 percent, a six-year high.",
+        "For businesses and households, a higher BI Rate means more expensive funding. Corporate lending rates and consumer credit may rise, pressuring earnings and purchasing power in the short term. Property, consumer goods, and banking are the most rate-sensitive sectors, though bank credit still grew 13.79 percent and bank capital is judged strong.",
+        "BI expects economic growth to hold at 4.9 to 5.7 percent in 2026 and rise to 5.2 to 6 percent in 2027, supported by household consumption, private investment, and expanding manufacturing. But the central bank also signaled readiness to tighten further if the rupiah and inflation come under pressure again.",
+        "The next test comes Thursday, when the IHSG is expected to probe support at 4,920 to 5,030. What sets the market's direction is not only the 6.25 percent figure, but whether the rupiah truly stabilizes after this hike, or BI must raise rates once more in early 2027.",
+    ]
+  },
+  "nvidia-hentikan-kiriman-chip-ai-ke-tiongkok-empat-produk": {
+    "judul": "Nvidia Halts Four AI Chip Shipments to China, Though US Rules Still Allow Them",
+    "dek": "Nvidia told customers in China it is suspending shipments of several AI chips it is still permitted to sell under US export rules. Cancellation of the RTX Pro 5500 also hits more than $35 billion in planned spending by ByteDance, Alibaba, and Tencent.",
+    "isi": [
+        "Nvidia has told customers in China that it is suspending shipments of several artificial intelligence chips it is still permitted to sell to China under United States export controls. Reuters reported the move on Tuesday, Dec. 15, 2026, citing two people familiar with the matter.",
+        "The suspension covers four products, including the L20, RTX Pro 5000, and RTX Pro 6000D, used to run AI models and train smaller ones. The sources did not say why shipments were paused or how long the halt would last, and Nvidia has not commented officially.",
+        "Nvidia also told customers it cancelled planned small-scale December shipments of its newly developed RTX Pro 5500 chip. The company had planned to sell rack-level systems linking 256 RTX Pro 5500 cards, but customers were told the product was cancelled because its aggregate computing power would have exceeded US export limits. Commercial RTX Pro 5500 deliveries had been expected to begin in the first quarter of 2027.",
+        "The cancellation hits Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for RTX Pro 5500 cards. For the three companies, even rule-compliant chip supply can no longer be taken for granted.",
+        "The move marks a sharp reversal of Nvidia's China strategy, which for years sought to maximize sales in that market. Only two weeks ago, chief executive Jensen Huang defended the strategy, saying selling chips to China with limitations is the best way to preserve American dominance in AI infrastructure, and that the company had complied with all applicable export control and national security laws.",
+        "The shift comes amid bipartisan US scrutiny of Nvidia's business practices and the alleged diversion of powerful AI chips to China. In late November, Nvidia also introduced new controls on its chips, including tracking requirements.",
+        "Last month, following new US export controls aimed at hindering Chinese companies' use of advanced AI chips through data centers in other countries, Nvidia reportedly paused chip shipments to several Southeast Asian countries, including Malaysia, Thailand, Singapore, and Indonesia.",
+        "US Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on Thursday, Dec. 17, 2026, about Nvidia and US controls on exports of advanced AI chips to China. That testimony will signal whether this suspension is temporary or the start of broader tightening.",
+        "For Indonesian companies building AI services, the lesson is clear: chip access is now set by export politics, not only price and stock. Data center capacity plans that depend on one supplier and one jurisdiction need retesting, including alternative chips and regional cloud providers.",
+    ]
+  },
+  "beasiswa-ppbp-bca-batch-2-dibuka-tenggat-25-januari-2027": {
+    "judul": "BCA PPBP Scholarship Batch 2 Opens, Jan. 25, 2027 Deadline for High School Graduates",
+    "dek": "BCA has reopened batch 2 applications for its 2027 Business and Banking Education Programme (PPBP) scholarship until Jan. 25, 2027. Recipients study free for two and a half years at the BCA Learning Institute in Sentul, receive a monthly allowance and dormitory housing, and may be offered work at BCA.",
+    "isi": [
+        "PT Bank Central Asia Tbk (BCA) has reopened batch 2 applications for its Business and Banking Education Programme (PPBP) scholarship for the 2027 academic year. Applications are open until Jan. 25, 2027 through the official page karir.bca.co.id/beasiswa-bca, according to BCA's Dec. 14, 2026 press release.",
+        "The PPBP scholarship is aimed at young people who want to deepen knowledge and skills in business, marketing, finance, and banking. It is open to grade 12 students and graduates of general and vocational senior high schools (SMA and SMK) from all fields who plan to pursue higher education in 2027.",
+        "Recipients will study for two and a half years at the BCA Learning Institute in Sentul, Bogor, free of tuition. They also receive a monthly allowance, learning facilities, and dormitory accommodation during the program.",
+        "After completing the program, recipients may receive a job offer from BCA. They can also continue their final assignment at a partner university to earn a bachelor's degree (S1), so the pathway combines vocational banking training with a chance at a degree.",
+        "Requirements include Indonesian citizenship, being a grade 12 student or SMA or SMK graduate planning to continue education in the 2027 academic year, and a maximum age of 19 at application. Average report card grades for grades 10, 11, and 12 must be at least 75.00, as must average Mathematics and specialization subject grades over the same years.",
+        "Applicants must also have basic English ability, never have repeated a grade from elementary through senior high school, never have been involved in drugs or other legal violations, and pass selection. Full details on requirements, selection stages, and the application process are on BCA's official scholarship page.",
+        "BCA EVP Corporate Communication and Social Responsibility Hera F. Haryn said the opportunity can be used by students with a spirit of learning and a desire to develop their potential. Through the PPBP scholarship, BCA aims to give young people quality education and prepare them to enter the professional world.",
+        "The PPBP scholarship is a BCA initiative under Bakti BCA, present since 1996. In 2026, recipients of the PPBP and Informatics Engineering Education Programme (PPTI) scholarships reached 195 people, and 92 percent of both programs' graduates that year joined BCA as permanent employees.",
+        "For grade 12 students and SMA or SMK graduates aiming at a banking career, the Jan. 25, 2027 deadline is the date to mark now. Prepare report cards from grades 10 to 12 and confirm averages meet the 75.00 minimum before applying, and use only BCA's official page, since registration and selection are free of charge.",
+    ]
+  },
   "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih": {
     "judul": "Biznet Gio Cloud Hit by Ransomware, Customer Data Recovery Not Guaranteed",
     "dek": "Cloud provider Biznet Gio Cloud confirmed that its major outage since Monday was caused by a ransomware attack. The company acknowledges customer data may be lost and full recovery cannot yet be guaranteed.",
@@ -779,6 +824,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis": {
+    "judul": "BI Rate at 6.25 Percent, Rupiah Stability on Trial",
+    "ringkasan": "Bank Indonesia raised the BI Rate by 25 basis points to 6.25 percent on Wednesday, a second consecutive increase. The IHSG closed down 0.87 percent at 5,076.01, its lowest since Nov. 9, while the spot rupiah edged up to Rp18,385 per US dollar.",
+    "kenapaPenting": "Corporate funding costs and household credit will rise, while foreigners have already pulled US$1.31 billion from stocks in the fourth quarter. What matters is whether the rupiah truly stabilizes, or BI must raise rates again in early 2027."
+  },
+  "nvidia-hentikan-kiriman-chip-ai-ke-tiongkok-empat-produk": {
+    "judul": "Nvidia Stops Shipping Legal Chips to China",
+    "ringkasan": "Nvidia suspended shipments of four AI chips to China that US export rules still allow, including the L20 and RTX Pro 6000D. Cancelling the RTX Pro 5500 hits more than $35 billion in planned spending by ByteDance, Alibaba, and Tencent.",
+    "kenapaPenting": "Chip access is now set by export politics, not only price and stock. Indonesia was included in last month's shipment pauses, so AI capacity plans depending on one supplier need retesting."
+  },
+  "beasiswa-ppbp-bca-batch-2-dibuka-tenggat-25-januari-2027": {
+    "judul": "BCA PPBP Scholarship, Jan. 25, 2027 Deadline",
+    "ringkasan": "BCA opened batch 2 of its 2027 PPBP scholarship until Jan. 25, 2027 for grade 12 students and SMA or SMK graduates. The two-and-a-half-year program in Sentul is free, with an allowance, dormitory housing, and a possible BCA job offer.",
+    "kenapaPenting": "Requirements are concrete: maximum age 19 and average report card grades from grades 10 to 12 of at least 75.00. In 2026, 92 percent of PPBP and PPTI graduates joined BCA as permanent employees, making this a career pathway, not just a scholarship."
+  },
   "biznet-gio-cloud-ransomware-data-pelanggan-belum-dijamin-pulih": {
     "judul": "Biznet Gio Ransomware, Data Not Guaranteed Back",
     "ringkasan": "Biznet Gio Cloud confirmed ransomware behind its outage since Monday. Directly affected services span NEO Object Storage to GIO Backup, and the company cannot yet guarantee all customer data can be restored.",
