@@ -8,6 +8,51 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah": {
+    "judul": "IHSG Falls for Fifth Day to 5,061 as Rupiah Closes at Rp18,430",
+    "dek": "The BI Rate hike has not stopped market pressure. The IHSG closed down 0.29 percent at 5,061.28 on Thursday, while the spot rupiah weakened to Rp18,430 per US dollar after touching Rp18,450.",
+    "isi": [
+        "The Jakarta Composite Index (IHSG) closed down 0.29 percent, or 14.72 points, at 5,061.28 on Thursday, Dec. 17, 2026. The fall was the fifth consecutive daily decline and took the index to its lowest close since Nov. 6, 2026.",
+        "During the session the IHSG swung widely between 5,036.21 and 5,100.18. Some 369 stocks fell, 283 rose, and 185 were flat. Shares of PT Bank Central Asia Tbk (BBCA) and PT Kalbe Farma Tbk (KLBF) were among the main drags on the composite index.",
+        "Financials fell the most at 0.78 percent, followed by primary consumer goods at 0.61 percent and transport and property at 0.51 percent each. Infrastructure weakened 0.45 percent. Pressure came from negative regional sentiment, tightening liquidity, and foreign outflows amid a global trend of rising interest rates.",
+        "The rupiah also came under renewed pressure a day after Bank Indonesia (BI) raised the BI Rate to 6.25 percent. In the spot market based on Bloomberg data, the rupiah closed weaker at Rp18,430 per US dollar. Other data providers put the close at Rp18,420 to Rp18,425, after the rupiah touched Rp18,450 during Thursday's session.",
+        "Phintraco Sekuritas noted the rupiah weakened even though BI has raised the BI Rate by a total of 150 basis points during 2026 through its Dec. 16 Board of Governors Meeting. BI may still tighten monetary policy further if the rupiah keeps weakening amid a stronger US dollar and a high dollar index.",
+        "Pressure was also visible in the bond market. The 10-year benchmark government bond yield sat near 8 percent, reflecting investors' demand for higher returns to hold rupiah assets. The combination of a weak rupiah, high yields, and falling bank stocks pushes corporate funding costs higher.",
+        "For listed companies, the current rupiah level means heavier imported input costs and dollar-denominated debt burdens. For households, the risk comes through import prices and lending rates that may stay high for longer, because BI's room to ease policy is narrow while the rupiah remains unstable.",
+        "For Friday's trading, Phintraco Sekuritas expects the IHSG to move sideways between 5,000 and 5,100. The psychological 5,000 level is the key marker: as long as the index holds above it, the correction still reads as liquidity pressure rather than broad panic.",
+        "What readers should watch is not only today's close, but the rupiah's direction in the final week of 2026. If the rupiah weakens past Rp18,450 again, the market will start pricing in another BI Rate hike, and that means more expensive borrowing entering 2027.",
+    ]
+  },
+  "google-gemini-titanium-dikunci-partner-temukan-140-celah-chromium": {
+    "judul": "Google Locks Gemini Titanium to Vetted Partners, Finds 140 Chromium Flaws",
+    "dek": "Google introduced Gemini Titanium, an AI model built for cybersecurity and opened only to critical infrastructure operators, allied governments, and authorized security testers through the Fairwind Beacon tier. In Chrome testing, it found 140 previously unknown flaws.",
+    "isi": [
+        "Google has introduced Gemini Titanium, a frontier artificial intelligence model built specifically for cybersecurity. It is designed to help organizations find software vulnerabilities, assess security weaknesses, and investigate cyber threats, but access is not open to the public.",
+        "Titanium is part of the Fairwind Program, Google's scheme for giving AI cybersecurity capabilities to trusted defenders. For this model Google created a new tier called Fairwind Beacon, with stricter governance, eligibility requirements, and safeguards than the existing Fairwind tier.",
+        "Fairwind Beacon access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet Google's additional review standards. The regular Fairwind tier continues to serve vetted enterprises, application security and security operations teams, and defensive security vendors.",
+        "Google's reported test results show aggressive capability. The Chrome security team used CodeMender, Google's automated vulnerability discovery and patching agent, to test Titanium on Chromium's multi-process C++ codebase. The model found 140 previously unknown vulnerabilities, five times more verified flaws than competing models in its class, with higher-quality patches in more than 97 percent of tested cases.",
+        "In another test, Wiz used Titanium through Red Agent, its AI-powered penetration tester. In one authorized test, the model found a hidden route in a JavaScript file and chained it with an internal proxy allowlist bypass to gain unauthenticated cloud access, finishing in 15 minutes after more than 370 previous agent-hours had found no critical findings.",
+        "Google also shared Titanium with five cybersecurity researchers and research groups for 48 hours. They discovered and reported more than 100 zero-day vulnerabilities affecting critical systems across the internet, and all findings are undergoing responsible disclosure.",
+        "Titanium is built around seven cybersecurity capabilities, covering vulnerability discovery and validation, penetration testing and patching, reverse engineering, enterprise security operations, and AI red teaming. Google says the last three were not previously trained into Gemini models. API pricing is set at $6 per million input tokens and $30 per million output tokens.",
+        "Partners that have tested Titanium include Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler. In the coming weeks Titanium will also become available inside CodeMender for Fairwind Beacon partners, and Google plans to expand access through agents such as CodeMender and Red Agent.",
+        "For Indonesian companies, the lesson is not about using Titanium tomorrow morning, because access is deliberately locked. The lesson is that the defense standard has moved up a class: cyberattacks are increasingly automated, while the best defensive tools are restricted to the vetted. Companies that just watched ransomware cripple a local cloud provider need separated data backups, regular penetration testing, and a recovery plan that has actually been exercised.",
+    ]
+  },
+  "snpmb-2027-diluncurkan-kuota-snbp-naik-tka-wajib": {
+    "judul": "SNPMB 2027 Launched, SNBP Quotas Rise for B and C Schools and TKA Scores Required",
+    "dek": "The SNPMB committee officially launched the 2027 state university admissions process on Dec. 15, 2026. Eligible-student SNBP quotas rise to 30 percent for B-accredited schools and 20 percent for C-accredited schools, complete TKA scores become a requirement, and school quotas are announced on Dec. 29, 2026.",
+    "isi": [
+        "The National Selection for New Student Admissions (SNPMB) implementation team officially launched information on SNPMB 2027 in Jakarta on Tuesday, Dec. 15, 2026. The three admission pathways remain in place: the National Selection Based on Achievement (SNBP), the National Selection Based on Tests (SNBT), and Independent Selection by each state university (PTN).",
+        "The committee announced five important changes covering achievement-pathway quota adjustments, academic score requirements, UTBK subtest nomenclature, the school data entry mechanism, and rules for participants declared admitted through SNBP.",
+        "The first change adjusts eligible-student SNBP quotas by school accreditation. B-accredited schools receive a 30 percent quota, while C-accredited and other-category schools receive 20 percent. A-accredited schools remain at 40 percent, and schools that fill the School and Student Database (PDSS) with complete e-Report data receive an additional 5 percent quota.",
+        "The higher quota is the number of top students a school may register for SNBP, not the number of seats at state universities. The policy aims to provide affirmation and widen opportunities for students from B- and C-accredited schools in the achievement pathway.",
+        "The second change introduces the complete Academic Ability Test (TKA) score requirement. A complete TKA score from the Ministry of Primary and Secondary Education (Kemendikdasmen) becomes one of the requirements for students applying through SNBP, alongside report card grades and supporting achievements.",
+        "The third change concerns UTBK subtest nomenclature. The Indonesian Language Literacy subtest is renamed Science Literacy, while other subtests keep the previous year's provisions.",
+        "The fourth change adds a Hybrid option for PDSS data entry. Beyond the e-Report mechanism used in SNPMB 2026, schools can now pull grades from e-Report while adding subject grades not yet registered, then confirm completion by downloading the PDSS finalization proof.",
+        "The fifth change restricts participants declared admitted through SNBP 2027. They may not register for UTBK-SNBT or Independent Selection at any state university, as part of managing participant commitment across admission stages.",
+        "The nearest dates to mark are the school quota announcement on Dec. 29, 2026, the quota objection period from Dec. 29, 2026 to Jan. 15, 2027, and school SNPMB account registration from Jan. 4 to 22, 2027. SNBP registration opens Feb. 2 to 16, 2027 with results announced Mar. 30, 2027, while UTBK runs Apr. 20 to 29, 2027 and SNBT results are announced Jun. 1, 2027. Official information is at snpmb.id, and final-year students should confirm complete TKA scores and school report data starting now.",
+    ]
+  },
   "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis": {
     "judul": "BI Rate Rises to 6.25 Percent, IHSG Falls to 5,076 as Rupiah Edges Up",
     "dek": "Bank Indonesia raised the BI Rate by 25 basis points to 6.25 percent on Wednesday to defend rupiah stability. The IHSG closed down 0.87 percent at 5,076.01, while the spot rupiah reversed to strengthen slightly to Rp18,385 per US dollar.",
@@ -824,6 +869,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah": {
+    "judul": "IHSG Down Five Days, Rupiah at Rp18,430",
+    "ringkasan": "The IHSG closed down 0.29 percent at 5,061.28 on Thursday, a fifth consecutive daily decline and the lowest close since Nov. 6. The spot rupiah weakened to Rp18,430 per US dollar and touched Rp18,450, a day after the BI Rate rose to 6.25 percent.",
+    "kenapaPenting": "Rate hikes totaling 150 basis points during 2026 have not stabilized the rupiah. If it breaks past Rp18,450 again, the market will price in another BI Rate hike and more expensive borrowing entering 2027."
+  },
+  "google-gemini-titanium-dikunci-partner-temukan-140-celah-chromium": {
+    "judul": "Gemini Titanium Locked, 140 Flaws Found",
+    "ringkasan": "Google introduced Gemini Titanium, a cybersecurity AI model opened only through the Fairwind Beacon tier for critical infrastructure operators, allied governments, and authorized testers. In Chrome testing, it found 140 previously unknown Chromium flaws.",
+    "kenapaPenting": "The defense standard has moved up a class while access to the best tools is restricted to the vetted. After ransomware crippled a local cloud provider, separated backups and a tested recovery plan are basics, not extras."
+  },
+  "snpmb-2027-diluncurkan-kuota-snbp-naik-tka-wajib": {
+    "judul": "SNPMB 2027: Quotas Up, TKA Required",
+    "ringkasan": "SNPMB 2027 was officially launched on Dec. 15, 2026 with five important changes. Eligible-student SNBP quotas rise to 30 percent for B-accredited schools and 20 percent for C-accredited schools, and complete TKA scores become an SNBP requirement.",
+    "kenapaPenting": "The school quota announcement on Dec. 29, 2026 is the nearest deadline. Final-year students should confirm complete TKA scores and correct school report data now, because SNBP admission bars UTBK-SNBT and Independent Selection."
+  },
   "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis": {
     "judul": "BI Rate at 6.25 Percent, Rupiah Stability on Trial",
     "ringkasan": "Bank Indonesia raised the BI Rate by 25 basis points to 6.25 percent on Wednesday, a second consecutive increase. The IHSG closed down 0.87 percent at 5,076.01, its lowest since Nov. 9, while the spot rupiah edged up to Rp18,385 per US dollar.",

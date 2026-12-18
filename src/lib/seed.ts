@@ -11,9 +11,81 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Kamis, 17 Desember 2026";
+export const SEED_DATE = "Jumat, 18 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah",
+    judul: "IHSG Turun Lima Hari Beruntun ke 5.061, Rupiah Ditutup di Rp18.430",
+    dek: "Kenaikan BI Rate belum menghentikan tekanan pasar. IHSG ditutup melemah 0,29 persen ke 5.061,28 pada Kamis, sedangkan rupiah spot melemah ke Rp18.430 per dolar AS dan sempat menyentuh Rp18.450.",
+    kategori: "Bisnis",
+    sumber: "Bloomberg Technoz dan FXStreet Indonesia",
+    tanggal: "18 Des 2026",
+    urlSumber:
+      "https://www.bloombergtechnoz.com/detail-news/131004/saham-saham-pemberat-ihsg-hingga-ditutup-melemah",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bundaran_HI_Jakarta_-_panoramio_%281%29.jpg/960px-Bundaran_HI_Jakarta_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20161122185718",
+    kreditGambar: "alhafis via Wikimedia Commons (CC BY 3.0)",
+    isi: [
+      "Indeks Harga Saham Gabungan (IHSG) ditutup melemah 0,29 persen atau 14,72 poin ke level 5.061,28 pada Kamis, 17 Desember 2026. Penurunan itu menjadi pelemahan hari kelima berturut-turut dan membawa indeks ke penutupan terendah sejak 6 November 2026.",
+      "Sepanjang perdagangan, IHSG bergerak sangat fluktuatif di rentang 5.036,21 sampai 5.100,18. Sebanyak 369 saham melemah, 283 saham menguat, dan 185 saham stagnan. Saham PT Bank Central Asia Tbk (BBCA) dan PT Kalbe Farma Tbk (KLBF) tercatat menjadi pemberat indeks komposit.",
+      "Sektor keuangan turun paling dalam sebesar 0,78 persen, diikuti konsumen primer 0,61 persen serta transportasi dan properti masing-masing 0,51 persen. Sektor infrastruktur melemah 0,45 persen. Tekanan datang dari sentimen regional yang negatif, likuiditas yang mengetat, dan arus keluar investor asing di tengah tren kenaikan suku bunga global.",
+      "Rupiah juga kembali tertekan sehari setelah Bank Indonesia (BI) menaikkan BI Rate menjadi 6,25 persen. Di pasar spot berdasarkan data Bloomberg, rupiah ditutup melemah di Rp18.430 per dolar AS. Penyedia data lain mencatat penutupan di kisaran Rp18.420 sampai Rp18.425, setelah rupiah sempat menyentuh Rp18.450 pada sesi Kamis.",
+      "Phintraco Sekuritas menilai pelemahan rupiah terjadi meskipun BI telah menaikkan BI Rate total 150 basis poin sepanjang 2026 hingga Rapat Dewan Gubernur 16 Desember. BI masih berpotensi memperketat kebijakan moneter lebih lanjut jika rupiah meneruskan pelemahan di tengah penguatan dolar AS dan indeks dolar yang berada di level tinggi.",
+      "Tekanan juga terlihat di pasar surat utang. Imbal hasil surat berharga negara acuan tenor 10 tahun berada di kisaran 8 persen, mencerminkan tuntutan imbal hasil yang lebih tinggi dari investor untuk memegang aset rupiah. Kombinasi rupiah lemah, imbal hasil tinggi, dan saham perbankan yang turun membuat biaya dana perusahaan ikut tertekan naik.",
+      "Bagi emiten, level rupiah saat ini berarti beban impor bahan baku dan utang berdenominasi dolar yang lebih berat. Bagi rumah tangga, risikonya datang lewat harga barang impor dan bunga kredit yang berpotensi bertahan tinggi lebih lama, karena ruang BI untuk melonggarkan kebijakan menjadi sempit selama rupiah belum stabil.",
+      "Untuk perdagangan Jumat, Phintraco Sekuritas memperkirakan IHSG bergerak sideways di kisaran 5.000 sampai 5.100. Level psikologis 5.000 menjadi penanda penting: selama indeks bertahan di atasnya, koreksi masih terbaca sebagai tekanan likuiditas, bukan kepanikan menyeluruh.",
+      "Yang perlu dipantau pembaca bukan hanya angka penutupan hari ini, melainkan arah rupiah pada pekan terakhir 2026. Jika rupiah kembali melemah melewati Rp18.450, pasar akan mulai memperhitungkan kenaikan BI Rate berikutnya, dan itu berarti biaya pinjaman yang lebih mahal memasuki 2027.",
+    ],
+  },
+  {
+    slug: "google-gemini-titanium-dikunci-partner-temukan-140-celah-chromium",
+    judul: "Google Kunci Gemini Titanium untuk Partner Terverifikasi, Temukan 140 Celah Chromium",
+    dek: "Google memperkenalkan Gemini Titanium, model AI khusus keamanan siber yang hanya dibuka untuk operator infrastruktur kritis, pemerintah sekutu, dan penguji keamanan terotorisasi lewat tier Fairwind Beacon. Dalam pengujian Chrome, model ini menemukan 140 celah yang belum dikenal.",
+    kategori: "Keamanan",
+    sumber: "Google via FoneArena",
+    tanggal: "18 Des 2026",
+    urlSumber:
+      "https://www.fonearena.com/blog/498900/google-gemini-titanium-features.html",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Google_Campus_Mountain_View_California_-_panoramio.jpg/960px-Google_Campus_Mountain_View_California_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170401014419",
+    kreditGambar: "Noah_Loverbear via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Google memperkenalkan Gemini Titanium, model kecerdasan buatan (AI) kelas frontier yang dibangun khusus untuk keamanan siber. Model ini dirancang membantu organisasi menemukan celah perangkat lunak, menilai kelemahan keamanan, dan menyelidiki ancaman siber, tetapi aksesnya tidak dibuka untuk publik.",
+      "Titanium menjadi bagian dari Fairwind Program, skema Google yang memberi kemampuan AI keamanan siber kepada pembela tepercaya. Untuk model ini Google membuat tier baru bernama Fairwind Beacon dengan tata kelola, syarat kelayakan, dan pengaman yang lebih ketat dari tier Fairwind yang sudah ada.",
+      "Akses Fairwind Beacon dibatasi untuk operator infrastruktur kritis yang disetujui, pemerintah negara sekutu, serta penyedia red team dan riset keamanan terotorisasi yang memenuhi standar peninjauan tambahan Google. Tier Fairwind biasa tetap melayani perusahaan terverifikasi, tim keamanan aplikasi dan pusat operasi keamanan, serta vendor keamanan defensif.",
+      "Hasil pengujian yang dilaporkan Google menunjukkan kemampuan yang agresif. Tim keamanan Chrome memakai CodeMender, agen pencari dan penambal celah otomatis Google, untuk menguji Titanium pada basis kode C++ multiproses Chromium. Model itu menemukan 140 celah yang sebelumnya tidak dikenal, lima kali lebih banyak celah terverifikasi dibanding model pesaing sekelas, dengan tambalan berkualitas lebih tinggi pada lebih dari 97 persen kasus yang diuji.",
+      "Dalam pengujian lain, Wiz memakai Titanium lewat Red Agent, penguji penetrasi berbasis AI miliknya. Pada satu uji terotorisasi, model menemukan rute tersembunyi di berkas JavaScript dan merangkainya dengan celah daftar izin proksi internal hingga memperoleh akses cloud tanpa autentikasi, selesai dalam 15 menit setelah lebih dari 370 jam kerja agen sebelumnya tidak menemukan temuan kritis.",
+      "Google juga membagikan Titanium kepada lima peneliti dan kelompok riset keamanan siber selama 48 jam. Mereka menemukan dan melaporkan lebih dari 100 celah zero-day yang memengaruhi sistem kritis di internet, dan seluruh temuan sedang menjalani proses pengungkapan bertanggung jawab.",
+      "Titanium dibangun di sekitar tujuh kemampuan keamanan siber, mencakup penemuan dan validasi celah, pengujian penetrasi dan penambalan, rekayasa balik, operasi keamanan perusahaan, serta red teaming AI. Google menyebut tiga kemampuan terakhir belum pernah dilatihkan pada model Gemini sebelumnya. Harga API-nya ditetapkan US$6 per satu juta token masukan dan US$30 per satu juta token keluaran.",
+      "Partner yang sudah menguji Titanium antara lain Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, dan Zscaler. Dalam beberapa pekan ke depan Titanium juga akan tersedia di dalam CodeMender untuk partner Fairwind Beacon, dan Google berencana memperluas akses lewat agen seperti CodeMender dan Red Agent.",
+      "Bagi perusahaan Indonesia, pelajarannya bukan soal ikut memakai Titanium besok pagi, karena aksesnya memang dikunci. Pelajarannya adalah standar pertahanan naik kelas: serangan siber makin otomatis, sementara alat pertahanan terbaik justru dibatasi untuk yang terverifikasi. Perusahaan yang baru saja melihat ransomware melumpuhkan penyedia cloud lokal perlu memastikan cadangan data terpisah, pengujian penetrasi berkala, dan rencana pemulihan yang benar-benar pernah diuji.",
+    ],
+  },
+  {
+    slug: "snpmb-2027-diluncurkan-kuota-snbp-naik-tka-wajib",
+    judul: "SNPMB 2027 Diluncurkan, Kuota SNBP Sekolah B dan C Naik dan Nilai TKA Jadi Syarat",
+    dek: "Panitia SNPMB resmi meluncurkan penyelenggaraan seleksi masuk PTN 2027 pada 15 Desember 2026. Kuota siswa eligible SNBP naik menjadi 30 persen untuk sekolah akreditasi B dan 20 persen untuk akreditasi C, nilai lengkap TKA menjadi syarat, dan kuota sekolah diumumkan 29 Desember 2026.",
+    kategori: "Pendidikan",
+    sumber: "Panitia SNPMB via UIN Jakarta",
+    tanggal: "18 Des 2026",
+    urlSumber:
+      "https://www.uinjkt.ac.id/id/snpmb-2027-diluncurkan-panitia-nasional-tetapkan-lima-perubahan-penting",
+    gambar:
+      "https://indonesiaeco.com/media/2026/11/f5cf4bbddf5ba5d23cea2d70f984a863-960.jpg",
+    kreditGambar: "Rachman 17 via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Tim Pelaksana Seleksi Nasional Penerimaan Mahasiswa Baru (SNPMB) resmi meluncurkan informasi penyelenggaraan SNPMB Tahun 2027 di Jakarta pada Selasa, 15 Desember 2026. Tiga jalur penerimaan tetap berlaku, yaitu Seleksi Nasional Berdasarkan Prestasi (SNBP), Seleksi Nasional Berdasarkan Tes (SNBT), dan Seleksi Mandiri oleh masing-masing perguruan tinggi negeri (PTN).",
+      "Panitia mengumumkan lima perubahan penting yang mencakup penyesuaian kuota jalur prestasi, persyaratan nilai akademik, nomenklatur subtes Ujian Tulis Berbasis Komputer (UTBK), mekanisme pengisian data sekolah, dan ketentuan bagi peserta yang dinyatakan lulus SNBP.",
+      "Perubahan pertama adalah penyesuaian kuota siswa eligible SNBP berdasarkan akreditasi sekolah. Sekolah terakreditasi B memperoleh kuota 30 persen, sedangkan sekolah terakreditasi C dan kategori lainnya memperoleh kuota 20 persen. Sekolah akreditasi A tetap 40 persen, dan sekolah yang mengisi Pangkalan Data Sekolah dan Siswa (PDSS) dengan e-Rapor lengkap memperoleh tambahan kuota 5 persen.",
+      "Kuota yang naik adalah jumlah siswa terbaik yang boleh didaftarkan sekolah untuk mengikuti SNBP, bukan jumlah kursi di PTN. Kebijakan ini diarahkan untuk memberi afirmasi dan memperluas kesempatan bagi siswa dari sekolah berakreditasi B dan C dalam seleksi jalur prestasi.",
+      "Perubahan kedua adalah pemberlakuan nilai lengkap Tes Kemampuan Akademik (TKA). Nilai lengkap TKA yang diselenggarakan Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen) menjadi salah satu persyaratan bagi siswa yang mendaftar melalui jalur SNBP, di samping nilai rapor dan prestasi pendukung.",
+      "Perubahan ketiga menyangkut nomenklatur subtes UTBK. Nama subtes Literasi dalam Bahasa Indonesia disesuaikan menjadi Literasi Ilmu Pengetahuan, sementara subtes lainnya tetap mengikuti ketentuan tahun sebelumnya.",
+      "Perubahan keempat adalah penambahan opsi pengisian PDSS melalui Cara Hybrid. Selain mekanisme e-Rapor yang diterapkan pada SNPMB 2026, sekolah kini dapat menarik nilai dari e-Rapor sekaligus menambahkan nilai mata pelajaran yang belum terdaftar, lalu memastikan penyelesaian tahap dengan mengunduh tanda bukti finalisasi PDSS.",
+      "Perubahan kelima adalah pembatasan bagi peserta yang dinyatakan lulus SNBP 2027. Mereka tidak diperkenankan mendaftar UTBK-SNBT maupun Seleksi Mandiri di PTN mana pun, sebagai bagian dari pengaturan komitmen peserta dalam tahapan seleksi penerimaan mahasiswa baru.",
+      "Jadwal terdekat yang perlu ditandai adalah pengumuman kuota sekolah pada 29 Desember 2026, masa sanggah kuota 29 Desember 2026 sampai 15 Januari 2027, dan registrasi akun SNPMB sekolah pada 4 sampai 22 Januari 2027. Pendaftaran SNBP dibuka 2 sampai 16 Februari 2027 dengan hasil diumumkan 30 Maret 2027, sedangkan UTBK dilaksanakan 20 sampai 29 April 2027 dan hasil SNBT diumumkan 1 Juni 2027. Informasi resmi tersedia di snpmb.id, dan siswa kelas akhir sebaiknya memastikan nilai TKA lengkap serta data rapor sekolahnya sejak sekarang.",
+    ],
+  },
   {
     slug: "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis",
     judul: "BI Rate Naik ke 6,25 Persen, IHSG Turun ke 5.076 dan Rupiah Menguat Tipis",
