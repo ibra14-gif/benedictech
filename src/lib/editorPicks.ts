@@ -6,11 +6,38 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Jumat, 18 Desember 2026";
+export const EDITOR_PICKS_DATE = "Sabtu, 19 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
+    judul: "IHSG Rebound 2,57 Persen, Terbaik di Asia",
+    ringkasan:
+      "IHSG ditutup melonjak 2,57 persen ke 5.191,49 pada Jumat, kenaikan terbaik di bursa Asia hari itu, mengakhiri pelemahan lima hari beruntun. Rupiah spot menguat 0,12 persen ke Rp18.408 per dolar AS, dua hari sesudah BI Rate naik ke 6,25 persen.",
+    kenapaPenting:
+      "Satu hari rebound belum mengubah rupiah di kisaran Rp18.400 dan imbal hasil obligasi acuan di atas 8 persen. Jika penguatan berlanjut, tekanan kenaikan BI Rate berikutnya mereda; jika rupiah kembali melewati Rp18.450, pasar kembali memperhitungkan pengetatan.",
+    slug: "ihsg-rebound-257-persen-5191-rupiah-rp18408",
+  },
+  {
+    no: 2,
+    judul: "Biznet Gio Hari Kelima: Data Mungkin Hilang",
+    ringkasan:
+      "Lima hari sesudah serangan ransomware sejak Senin, Biznet Gio mengakui data pelanggan pada layanan terdampak berpotensi hilang dan cakupannya belum dapat dipastikan. Sebagian besar layanan sudah pulih, tetapi NEO Virtual Compute Jakarta dan beberapa layanan lain masih dalam pemulihan.",
+    kenapaPenting:
+      "Backup internal ikut diserang, sehingga cadangan yang seharusnya menjadi jalan keluar ikut terdampak. Kompensasi baru dibahas sesudah penanganan selesai, jadi perusahaan pelanggan perlu cadangan terpisah yang pemulihannya benar-benar pernah diuji.",
+    slug: "biznet-gio-hari-kelima-ransomware-data-pelanggan-berpotensi-hilang",
+  },
+  {
+    no: 3,
+    judul: "AI Camp 2027: 80.000 Kursi Gratis",
+    ringkasan:
+      "Kemenko PMK bersama Dicoding membuka beasiswa AI Camp 2027 powered by DBS Foundation yang sepenuhnya gratis bagi 80.000 peserta, dengan tiga jalur dari microlearning sampai intensif. Kuota intensif 3.000 peserta terpilih dari siswa SMK dan mahasiswa.",
+    kenapaPenting:
+      "Batas pendaftaran intensif bagi siswa SMK adalah 31 Desember 2026, kurang dari dua pekan lagi, sedangkan jalur lain dibuka hingga 31 Januari 2027. Jalur progresif dan intensif mengarah ke peran AI Engineer dan Data Scientist lengkap dengan proyek nyata.",
+    slug: "beasiswa-ai-camp-2027-80000-peserta-tenggat-smk-31-desember",
+  },
+  {
+    no: 4,
     judul: "IHSG Turun Lima Hari, Rupiah Rp18.430",
     ringkasan:
       "IHSG ditutup melemah 0,29 persen ke 5.061,28 pada Kamis, pelemahan hari kelima berturut-turut dan penutupan terendah sejak 6 November. Rupiah spot melemah ke Rp18.430 per dolar AS dan sempat menyentuh Rp18.450, sehari setelah BI Rate naik ke 6,25 persen.",
@@ -19,39 +46,12 @@ export const editorPicks: EditorPick[] = [
     slug: "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah",
   },
   {
-    no: 2,
+    no: 5,
     judul: "Gemini Titanium Dikunci, 140 Celah Ditemukan",
     ringkasan:
       "Google memperkenalkan Gemini Titanium, model AI keamanan siber yang hanya dibuka lewat tier Fairwind Beacon untuk operator infrastruktur kritis, pemerintah sekutu, dan penguji terotorisasi. Dalam pengujian Chrome, model ini menemukan 140 celah Chromium yang belum dikenal.",
     kenapaPenting:
       "Standar pertahanan naik kelas sementara akses alat terbaik dibatasi untuk yang terverifikasi. Sesudah ransomware melumpuhkan penyedia cloud lokal, cadangan data terpisah dan rencana pemulihan yang teruji menjadi kebutuhan dasar, bukan pelengkap.",
     slug: "google-gemini-titanium-dikunci-partner-temukan-140-celah-chromium",
-  },
-  {
-    no: 3,
-    judul: "SNPMB 2027: Kuota Naik, TKA Wajib",
-    ringkasan:
-      "SNPMB 2027 resmi diluncurkan pada 15 Desember 2026 dengan lima perubahan penting. Kuota siswa eligible SNBP naik menjadi 30 persen untuk sekolah akreditasi B dan 20 persen untuk akreditasi C, dan nilai lengkap TKA menjadi syarat pendaftaran SNBP.",
-    kenapaPenting:
-      "Pengumuman kuota sekolah pada 29 Desember 2026 adalah tenggat terdekat. Siswa kelas akhir perlu memastikan nilai TKA lengkap dan data rapor sekolah benar sejak sekarang, karena lulus SNBP berarti tidak boleh ikut UTBK-SNBT maupun Seleksi Mandiri.",
-    slug: "snpmb-2027-diluncurkan-kuota-snbp-naik-tka-wajib",
-  },
-  {
-    no: 4,
-    judul: "BI Rate 6,25 Persen, Rupiah Diuji Stabil",
-    ringkasan:
-      "Bank Indonesia menaikkan BI Rate 25 basis poin menjadi 6,25 persen pada Rabu, kenaikan kedua berturut-turut. IHSG ditutup turun 0,87 persen ke 5.076,01, terendah sejak 9 November, sedangkan rupiah spot menguat tipis ke Rp18.385 per dolar AS.",
-    kenapaPenting:
-      "Biaya dana perusahaan dan kredit rumah tangga akan naik, sementara asing sudah keluar US$1,31 miliar dari saham pada kuartal IV. Yang menentukan adalah apakah rupiah benar-benar stabil, atau BI harus menaikkan suku bunga lagi di awal 2027.",
-    slug: "bi-rate-naik-625-persen-ihsg-5076-rupiah-menguat-tipis",
-  },
-  {
-    no: 5,
-    judul: "Nvidia Berhenti Kirim Chip Legal ke Tiongkok",
-    ringkasan:
-      "Nvidia menangguhkan pengiriman empat chip AI ke Tiongkok yang sebenarnya masih diizinkan aturan ekspor AS, termasuk L20 dan RTX Pro 6000D. Pembatalan RTX Pro 5500 memukul rencana belanja ByteDance, Alibaba, dan Tencent senilai lebih dari US$35 miliar.",
-    kenapaPenting:
-      "Akses chip kini ditentukan politik ekspor, bukan hanya harga dan stok. Indonesia ikut terdampak penundaan pengiriman bulan lalu, sehingga rencana kapasitas AI yang bergantung pada satu pemasok perlu diuji ulang.",
-    slug: "nvidia-hentikan-kiriman-chip-ai-ke-tiongkok-empat-produk",
   },
 ];

@@ -11,9 +11,80 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Jumat, 18 Desember 2026";
+export const SEED_DATE = "Sabtu, 19 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ihsg-rebound-257-persen-5191-rupiah-rp18408",
+    judul: "IHSG Rebound 2,57 Persen ke 5.191, Terbaik di Asia, Rupiah Menguat ke Rp18.408",
+    dek: "IHSG ditutup melonjak 2,57 persen ke 5.191,49 pada Jumat, kenaikan terbaik di bursa Asia hari itu, mengakhiri pelemahan lima hari beruntun. Rupiah spot ikut menguat 0,12 persen ke Rp18.408 per dolar AS.",
+    kategori: "Bisnis",
+    sumber: "Bloomberg Technoz",
+    tanggal: "19 Des 2026",
+    urlSumber:
+      "https://www.bloombergtechnoz.com/detail-news/131117/penyebab-ihsg-ditutup-menguat-2-57-terbaik-di-bursa-asia",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jakarta_skyline_at_night._Business_District_area_at_Jalan_Rasuna_Said%2C_South_Jakarta%2C_as_seen_from_Kuningan_District%2C_South_Jakarta%2C_Indonesia.jpg/960px-Jakarta_skyline_at_night._Business_District_area_at_Jalan_Rasuna_Said%2C_South_Jakarta%2C_as_seen_from_Kuningan_District%2C_South_Jakarta%2C_Indonesia.jpg?utm_source=en.wikivoyage.org&utm_campaign=index&utm_content=thumbnail",
+    kreditGambar: "Robin Widjaja via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Indeks Harga Saham Gabungan (IHSG) ditutup melonjak 2,57 persen ke level 5.191,49 pada Jumat, 18 Desember 2026. Kenaikan itu menjadi yang terbaik di antara bursa-bursa Asia yang dipantau Bloomberg pada hari yang sama, sekaligus mengakhiri pelemahan lima hari berturut-turut yang membawa indeks ke 5.061,28 pada Kamis.",
+      "Sepanjang perdagangan, IHSG bergerak di rentang 5.094,38 sampai 5.191,49 dan ditutup di titik tertingginya. Volume perdagangan melibatkan 21,45 miliar saham dengan nilai transaksi Rp10,87 triliun dalam 1,06 juta kali transaksi. Sebanyak 406 saham menguat, 261 saham melemah, dan 167 saham stagnan.",
+      "Sebagai perbandingan regional, Nikkei 225 Jepang naik 1,21 persen, Topix 0,74 persen, dan PSEi Filipina 0,67 persen. Hang Seng Hong Kong menguat 0,61 persen, sedangkan bursa lain seperti KLCI Malaysia dan Shanghai Composite hanya naik sekitar 0,11 persen. Artinya, rebound Jakarta bukan sekadar mengikuti kawasan, melainkan jauh melampauinya.",
+      "Saham energi, keuangan, dan kesehatan menjadi penopang utama dengan kenaikan masing-masing 2,31 persen, 1,93 persen, dan 1,54 persen. Sejumlah saham mencatat lonjakan luar biasa, antara lain PT Raharja Energi Cepu Tbk (RATU) yang melejit 25 persen, PT Rukun Raharja Tbk (RAJA) 15,6 persen, PT Rockfields Properti Indonesia Tbk (ROCK) 13,6 persen, dan PT Bayan Resources Tbk (BYAN) 12,8 persen.",
+      "Sentimen pendukung datang dari rupiah. Di pasar spot, rupiah menguat sepanjang hari dan ditutup di posisi terkuat intraday pada Rp18.408 per dolar AS, menguat 0,12 persen secara point to point. Penguatan itu terjadi dua hari setelah Bank Indonesia menaikkan BI Rate menjadi 6,25 persen, dan setelah rupiah sempat menyentuh Rp18.450 pada Kamis.",
+      "Investor juga memburu surat utang negara berimbal hasil tinggi. Berdasarkan data realtime Bloomberg, imbal hasil di hampir semua tenor bergerak turun, dengan tenor acuan 10 tahun terpangkas 2,2 basis poin ke 8,16 persen. Ruang penguatan mata uang Asia terbuka setelah indeks dolar AS sedikit tergelincir hingga menyentuh level 106.",
+      "Bagi emiten, rupiah yang menguat berpotensi memangkas beban utang luar negeri, terutama bagi perusahaan yang pendapatannya terkumpul dalam rupiah. Jika laba emiten tumbuh, peluang dividen ikut terbuka. Namun satu hari rebound belum mengubah fakta bahwa rupiah masih berada di kisaran Rp18.400 dan imbal hasil obligasi acuan masih di atas 8 persen.",
+      "Yang perlu dipantau pekan depan adalah apakah penguatan ini berlanjut atau hanya pantulan teknis sesudah lima hari turun. Selama rupiah bertahan menguat dan asing kembali masuk ke saham serta surat utang, tekanan untuk kenaikan BI Rate berikutnya mereda. Jika rupiah kembali melemah melewati Rp18.450, pasar akan kembali memperhitungkan pengetatan lanjutan memasuki 2027.",
+    ],
+  },
+  {
+    slug: "biznet-gio-hari-kelima-ransomware-data-pelanggan-berpotensi-hilang",
+    judul: "Hari Kelima Ransomware, Biznet Gio Akui Data Pelanggan Berpotensi Hilang",
+    dek: "Lima hari sesudah serangan ransomware sejak Senin, Biznet Gio mengakui data pelanggan pada layanan terdampak berpotensi hilang dan cakupannya belum dapat dipastikan. Sebagian besar layanan sudah pulih, tetapi pemulihan beberapa layanan masih berjalan dan kompensasi baru dibahas sesudah penanganan selesai.",
+    kategori: "Keamanan",
+    sumber: "Inilah.com",
+    tanggal: "19 Des 2026",
+    urlSumber:
+      "https://inilahkalsel.com/5-hari-diserang-ransomware-biznet-gio-akui-data-pelanggan-berpotensi-hilang/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wikimedia_Foundation_Servers_2015-54.jpg/960px-Wikimedia_Foundation_Servers_2015-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20151006192707",
+    kreditGambar: "Victor Grigas via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Penyedia layanan komputasi awan Biznet Gio Cloud mengakui ada kemungkinan data pelanggan hilang akibat serangan ransomware yang melumpuhkan layanannya sejak Senin, 14 Desember 2026. Hingga Jumat, 18 Desember 2026, perusahaan belum bisa memastikan seberapa banyak data yang hilang dan apakah data itu masih bisa dipulihkan.",
+      "Pengakuan itu disampaikan CEO PT Biznet Gio Nusantara Dondy Bappedyanto dalam pernyataan resmi terbaru pada Jumat pukul 15.09 WIB. Berdasarkan temuan sementara, terdapat kemungkinan kehilangan data pelanggan pada layanan yang terdampak, dan cakupan kehilangan data serta kemungkinan pemulihannya belum dapat dipastikan.",
+      "Situasi makin rumit karena serangan tidak hanya mengenai layanan pelanggan. Ransomware juga menghantam infrastruktur manajemen server dan sistem backup internal Biznet Gio, termasuk infrastruktur pendukung situs dan portal pelanggan. Kondisi ini ikut menghambat proses pemulihan, karena cadangan yang seharusnya menjadi jalan keluar ikut terdampak.",
+      "Biznet Gio menjelaskan serangan pertama terdeteksi pada Senin pukul 06.45 WIB, berupa aktivitas mencurigakan pada salah satu infrastruktur Object Storage. Sejam kemudian, gangguan merembet ke layanan GIO Enterprise Cloud di tengah serangan yang disebut berlangsung paralel dan masif terhadap sejumlah server. Pukul 09.30 WIB perusahaan memblokir trafik internasional, tetapi pada pukul 10.00 WIB serangan sudah mencapai dua cluster layanan NEO Lite.",
+      "Lima hari berselang, sebagian besar layanan sudah kembali. NEO DNS, NEO Object Storage wilayah Jawa Barat dan Jakarta, NEO Web Hosting, NEO WordPress versi 1 dan 2, NEO Apps, serta portal dan situs resmi Biznet Gio telah tersedia lagi. GIO Enterprise Cloud wilayah Banten dan Bali juga sudah pulih, begitu pula NEO Virtual Compute wilayah Banten dan Jawa Barat.",
+      "Namun sejumlah layanan belum tuntas. NEO Virtual Compute wilayah Jakarta masih dalam pemulihan. NEO Lite dan NEO Elastic Storage Jawa Barat masih dalam tahap pemulihan dan pemantauan, sedangkan NEO Dedicated Hosting baru pulih sebagian. Layanan yang sebelumnya hanya terdampak pembatasan trafik internasional sudah normal sejak 15 sampai 16 Desember.",
+      "Sejak Selasa, 15 Desember 2026 pukul 12.00 WIB, Biznet Gio melibatkan konsultan keamanan siber independen untuk menjalankan investigasi forensik, agar tim internal bisa fokus memulihkan layanan pelanggan. Perusahaan juga berjanji memberikan kompensasi dan restitusi setelah penanganan selesai, sesuai syarat dan ketentuan yang berlaku, tanpa merinci bentuk maupun besarannya.",
+      "Sebagai langkah antisipasi, Biznet Gio mengimbau pelanggan yang layanannya tidak terdampak langsung dan masih bisa diakses untuk segera mencadangkan data secara mandiri. Status layanan dapat dipantau di status.biznetgio.com, dan pembaruan berikutnya dijadwalkan sebelum pukul 12.00 WIB pada Sabtu, 19 Desember 2026.",
+      "Serangan ini menjadi insiden siber besar kedua yang menimpa perusahaan teknologi Indonesia dalam kurun kurang dari sebulan, sesudah penyedia perangkat lunak bisnis Mekari menonaktifkan sebagian besar layanannya pada akhir November. Pelajarannya sama untuk semua perusahaan: cadangan data harus terpisah dari penyedia utama, tidak dapat diubah penyerang, dan pemulihannya benar-benar pernah diuji, bukan hanya dijanjikan di dokumen.",
+    ],
+  },
+  {
+    slug: "beasiswa-ai-camp-2027-80000-peserta-tenggat-smk-31-desember",
+    judul: "Beasiswa AI Camp 2027 Dibuka untuk 80.000 Peserta, Jalur Intensif SMK Tutup 31 Desember",
+    dek: "Kemenko PMK bersama Dicoding membuka beasiswa AI Camp 2027 powered by DBS Foundation yang sepenuhnya gratis bagi 80.000 peserta. Ada tiga jalur pembelajaran, dengan kuota intensif 3.000 peserta terpilih dari siswa SMK dan mahasiswa, dan batas pendaftaran intensif bagi siswa SMK pada 31 Desember 2026.",
+    kategori: "Pendidikan",
+    sumber: "Kemenko PMK",
+    tanggal: "19 Des 2026",
+    urlSumber:
+      "https://www.kemenkopmk.go.id/node/6641",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Students_using_a_computer.jpg/960px-Students_using_a_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240630233923",
+    kreditGambar: "Bright Kwame Ayisi via Wikimedia Commons (CC0)",
+    isi: [
+      "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Kemenko PMK) bersama Dicoding Indonesia memperluas akses pelatihan kecerdasan artifisial (AI) gratis bagi 80.000 peserta dari Sabang hingga Merauke melalui program beasiswa AI Camp 2027 powered by DBS Foundation. Program itu disosialisasikan secara daring pada Kamis, 17 Desember 2026.",
+      "Sebanyak 1.000 peserta mengikuti sosialisasi melalui Zoom dan siaran langsung YouTube, berasal dari kementerian dan lembaga terkait, dinas pendidikan, kantor wilayah Kementerian Agama, Lembaga Layanan Pendidikan Tinggi (LLDIKTI), serta pelajar SMA, Madrasah Aliyah, SMK sederajat, dan mahasiswa.",
+      "Director of Government Affairs Dicoding Indonesia Mutiara Arumsari menjelaskan AI Camp 2027 dirancang untuk memperluas akses pembelajaran AI, meningkatkan kompetensi digital, serta mempersiapkan masyarakat menghadapi perubahan dunia kerja. Program ini sepenuhnya gratis dan menyediakan tiga jalur pembelajaran.",
+      "Jalur pertama adalah Beasiswa Microlearning, berupa pembelajaran dasar yang singkat dan fleksibel untuk masyarakat umum. Jalur kedua adalah Beasiswa Progresif, pembelajaran lanjutan untuk memperdalam kompetensi sebagai AI Engineer atau Data Scientist. Jalur ketiga adalah Beasiswa Intensif dengan kuota 3.000 peserta terpilih dari kalangan siswa SMK dan mahasiswa.",
+      "Jalur intensif mencakup pelatihan teknis, pendampingan praktisi industri, pengembangan soft skills, dan pengerjaan proyek nyata. Program ini juga mengedepankan inklusivitas dengan membuka kesempatan bagi perempuan, penyandang disabilitas, masyarakat dengan keterbatasan ekonomi, serta mereka yang selama ini memiliki keterbatasan akses terhadap pelatihan teknologi.",
+      "Masyarakat yang berminat dapat mengakses informasi dan melakukan pendaftaran melalui dicoding.id/AICampRegist. Batas pendaftaran Beasiswa Intensif bagi siswa SMK ditetapkan pada 31 Desember 2026, sementara periode pendaftaran berikutnya berlangsung hingga 31 Januari 2027 sesuai jalur dan ketentuan program. Artinya, siswa SMK yang mengincar jalur intensif hanya punya waktu kurang dari dua pekan.",
+      "Deputi Bidang Koordinasi Penguatan Karakter dan Jati Diri Bangsa Kemenko PMK Warsito menegaskan tantangan Indonesia bukan sekadar mencetak lebih banyak talenta digital, melainkan melahirkan generasi yang kritis, berintegritas, dan bertanggung jawab. Ia mengibaratkan AI sebagai asisten yang cekatan, sedangkan manusia tetap harus menjadi koki utama yang berpikir, mengambil keputusan, dan bertanggung jawab atas hasil pekerjaannya.",
+      "Warsito juga menekankan tiga prinsip: cerdas dalam pemanfaatan AI sebagai alat bantu nalar dan produktivitas, bijak dalam penggunaan dengan etika dan kejujuran akademik, serta waspada terhadap ancaman ruang digital termasuk kebocoran data pribadi, disinformasi, penipuan digital, dan manipulasi deepfake.",
+      "Bagi siswa dan mahasiswa, nilai program ini bukan hanya sertifikat. Jalur progresif dan intensif mengarah ke peran AI Engineer dan Data Scientist yang sedang dicari pasar kerja, lengkap dengan proyek nyata dan pendampingan praktisi. Yang perlu disiapkan sekarang adalah memilih jalur yang sesuai tingkat kemampuan, lalu mendaftar sebelum tenggat jalurnya masing-masing.",
+    ],
+  },
   {
     slug: "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah",
     judul: "IHSG Turun Lima Hari Beruntun ke 5.061, Rupiah Ditutup di Rp18.430",

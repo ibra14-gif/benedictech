@@ -8,6 +8,50 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "ihsg-rebound-257-persen-5191-rupiah-rp18408": {
+    "judul": "IHSG Rebounds 2.57 Percent to 5,191, Best in Asia, Rupiah Strengthens to Rp18,408",
+    "dek": "The IHSG closed up 2.57 percent at 5,191.49 on Friday, the best gain among Asian bourses that day, ending five straight days of declines. The spot rupiah also strengthened 0.12 percent to Rp18,408 per US dollar.",
+    "isi": [
+        "The Jakarta Composite Index (IHSG) closed up 2.57 percent at 5,191.49 on Friday, Dec. 18, 2026. The gain was the best among the Asian bourses tracked by Bloomberg that day, and it ended five consecutive days of declines that had taken the index to 5,061.28 on Thursday.",
+        "During the session the IHSG moved between 5,094.38 and 5,191.49 and closed at its high. Trading volume involved 21.45 billion shares worth Rp10.87 trillion across 1.06 million transactions. Some 406 stocks rose, 261 fell, and 167 were flat.",
+        "By regional comparison, Japan's Nikkei 225 rose 1.21 percent, the Topix 0.74 percent, and the Philippines' PSEi 0.67 percent. Hong Kong's Hang Seng gained 0.61 percent, while others such as Malaysia's KLCI and the Shanghai Composite rose only about 0.11 percent. Jakarta's rebound did not merely follow the region, it far outpaced it.",
+        "Energy, financial, and health stocks were the main supports, rising 2.31 percent, 1.93 percent, and 1.54 percent respectively. Several stocks posted extraordinary jumps, including PT Raharja Energi Cepu Tbk (RATU) up 25 percent, PT Rukun Raharja Tbk (RAJA) 15.6 percent, PT Rockfields Properti Indonesia Tbk (ROCK) 13.6 percent, and PT Bayan Resources Tbk (BYAN) 12.8 percent.",
+        "Supporting sentiment came from the rupiah. In the spot market, the rupiah strengthened through the day and closed at its intraday strongest level of Rp18,408 per US dollar, up 0.12 percent point to point. The strengthening came two days after Bank Indonesia raised the BI Rate to 6.25 percent, and after the rupiah had touched Rp18,450 on Thursday.",
+        "Investors also hunted high-yield government bonds. Based on Bloomberg realtime data, yields across almost all tenors moved down, with the 10-year benchmark trimmed by 2.2 basis points to 8.16 percent. Room for Asian currencies to strengthen opened after the US dollar index slipped slightly to touch the 106 level.",
+        "For listed companies, a stronger rupiah can cut foreign debt burdens, especially for firms whose revenue is collected in rupiah. If corporate earnings grow, dividend prospects open up too. But one day of rebound does not change the fact that the rupiah is still around Rp18,400 and the benchmark bond yield remains above 8 percent.",
+        "What to watch next week is whether this strengthening continues or is only a technical bounce after five down days. As long as the rupiah holds its gains and foreign investors return to stocks and bonds, pressure for another BI Rate hike eases. If the rupiah weakens past Rp18,450 again, the market will once more price in further tightening entering 2027.",
+    ]
+  },
+  "biznet-gio-hari-kelima-ransomware-data-pelanggan-berpotensi-hilang": {
+    "judul": "Day Five of Ransomware, Biznet Gio Admits Customer Data May Be Lost",
+    "dek": "Five days after the ransomware attack that began on Monday, Biznet Gio admits customer data on affected services may be lost and the scope cannot yet be determined. Most services have recovered, but restoration of several services is still under way and compensation will only be discussed after handling is complete.",
+    "isi": [
+        "Cloud provider Biznet Gio Cloud has admitted that customer data may have been lost in the ransomware attack that crippled its services since Monday, Dec. 14, 2026. As of Friday, Dec. 18, 2026, the company cannot yet determine how much data was lost or whether it can still be recovered.",
+        "The admission came from PT Biznet Gio Nusantara CEO Dondy Bappedyanto in the latest official statement on Friday at 3:09 p.m. Western Indonesian Time. Based on preliminary findings, there is a possibility of customer data loss on affected services, and the scope of the loss and the possibility of recovery cannot yet be determined.",
+        "The situation is more complicated because the attack did not only hit customer services. The ransomware also struck Biznet Gio's server management infrastructure and internal backup systems, including the supporting infrastructure for its website and customer portal. This has hampered recovery, because the backups that should have been the way out were also affected.",
+        "Biznet Gio said the attack was first detected on Monday at 6:45 a.m., as suspicious activity on one of its Object Storage infrastructures. An hour later, disruption spread to the GIO Enterprise Cloud service amid an attack described as parallel and massive against a number of servers. At 9:30 a.m. the company blocked international traffic, but by 10:00 a.m. the attack had reached two NEO Lite service clusters.",
+        "Five days on, most services are back. NEO DNS, NEO Object Storage for West Java and Jakarta, NEO Web Hosting, NEO WordPress versions 1 and 2, NEO Apps, and Biznet Gio's official portal and website are available again. GIO Enterprise Cloud for Banten and Bali has also recovered, as has NEO Virtual Compute for Banten and West Java.",
+        "But several services are not finished. NEO Virtual Compute for Jakarta is still being restored. NEO Lite and NEO Elastic Storage West Java remain in recovery and monitoring, while NEO Dedicated Hosting has only partially recovered. Services previously affected only by international traffic restrictions have been normal since Dec. 15 to 16.",
+        "Since Tuesday, Dec. 15, 2026 at noon, Biznet Gio has involved an independent cybersecurity consultant to run a forensic investigation, so its internal team can focus on restoring customer services. The company also promises compensation and restitution after handling is complete, in accordance with applicable terms and conditions, without detailing the form or amount.",
+        "As a precaution, Biznet Gio urges customers whose services were not directly affected and remain accessible to back up their data independently right away. Service status can be monitored at status.biznetgio.com, and the next update is scheduled before noon on Saturday, Dec. 19, 2026.",
+        "This attack is the second major cyber incident to hit an Indonesian technology company in less than a month, after business software provider Mekari disabled most of its services in late November. The lesson is the same for every company: data backups must be separate from the main provider, immutable to attackers, and their restoration genuinely tested, not merely promised in a document.",
+    ]
+  },
+  "beasiswa-ai-camp-2027-80000-peserta-tenggat-smk-31-desember": {
+    "judul": "AI Camp 2027 Scholarship Opens for 80,000 Participants, Vocational Intensive Track Closes Dec. 31",
+    "dek": "The Coordinating Ministry for Human Development and Culture together with Dicoding is opening the fully free AI Camp 2027 scholarship powered by DBS Foundation for 80,000 participants. There are three learning tracks, with an intensive quota of 3,000 selected vocational school students and university students, and the intensive registration deadline for vocational students on Dec. 31, 2026.",
+    "isi": [
+        "The Coordinating Ministry for Human Development and Culture (Kemenko PMK) together with Dicoding Indonesia is expanding access to free artificial intelligence (AI) training for 80,000 participants from Sabang to Merauke through the AI Camp 2027 scholarship program powered by DBS Foundation. The program was socialized online on Thursday, Dec. 17, 2026.",
+        "Some 1,000 participants joined the socialization via Zoom and a YouTube livestream, from related ministries and agencies, education offices, regional offices of the Ministry of Religious Affairs, Higher Education Service Institutions (LLDIKTI), as well as high school, madrasa, and vocational school students and university students.",
+        "Dicoding Indonesia Director of Government Affairs Mutiara Arumsari explained that AI Camp 2027 is designed to expand access to AI learning, improve digital competence, and prepare the public for changes in the world of work. The program is entirely free and provides three learning tracks.",
+        "The first track is the Microlearning Scholarship, short and flexible basic learning for the general public. The second is the Progressive Scholarship, advanced learning to deepen competence as an AI Engineer or Data Scientist. The third is the Intensive Scholarship with a quota of 3,000 selected participants from vocational school and university students.",
+        "The intensive track covers technical training, mentoring by industry practitioners, soft skills development, and real project work. The program also emphasizes inclusivity by opening opportunities for women, people with disabilities, people with economic limitations, and those who have had limited access to technology training.",
+        "Interested members of the public can access information and register through dicoding.id/AICampRegist. The Intensive Scholarship registration deadline for vocational school students is set for Dec. 31, 2026, while the next registration period runs until Jan. 31, 2027 according to track and program terms. That means vocational students aiming for the intensive track have less than two weeks.",
+        "Kemenko PMK Deputy for Coordination of National Character and Identity Strengthening Warsito stressed that Indonesia's challenge is not merely producing more digital talent, but raising a generation that is critical, has integrity, and is responsible. He likened AI to a deft assistant, while humans must remain the head chef who thinks, decides, and is responsible for the results of their work.",
+        "Warsito also emphasized three principles: being smart in using AI as a tool for reasoning and productivity, wise in its use with ethics and academic honesty, and vigilant against digital threats including personal data leaks, disinformation, digital fraud, and deepfake manipulation.",
+        "For students, the value of this program is not only a certificate. The progressive and intensive tracks lead toward AI Engineer and Data Scientist roles that the job market is seeking, complete with real projects and practitioner mentoring. What to prepare now is choosing the track that matches your ability level, then registering before each track's deadline.",
+    ]
+  },
   "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah": {
     "judul": "IHSG Falls for Fifth Day to 5,061 as Rupiah Closes at Rp18,430",
     "dek": "The BI Rate hike has not stopped market pressure. The IHSG closed down 0.29 percent at 5,061.28 on Thursday, while the spot rupiah weakened to Rp18,430 per US dollar after touching Rp18,450.",
@@ -869,6 +913,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "ihsg-rebound-257-persen-5191-rupiah-rp18408": {
+    "judul": "IHSG Rebounds 2.57 Percent, Best in Asia",
+    "ringkasan": "The IHSG closed up 2.57 percent at 5,191.49 on Friday, the best gain among Asian bourses that day, ending five straight days of declines. The spot rupiah strengthened 0.12 percent to Rp18,408 per US dollar, two days after the BI Rate rose to 6.25 percent.",
+    "kenapaPenting": "One day of rebound does not change a rupiah around Rp18,400 and a benchmark bond yield above 8 percent. If the strengthening continues, pressure for another BI Rate hike eases; if the rupiah breaks past Rp18,450 again, the market will price in tightening once more."
+  },
+  "biznet-gio-hari-kelima-ransomware-data-pelanggan-berpotensi-hilang": {
+    "judul": "Biznet Gio Day Five: Data May Be Lost",
+    "ringkasan": "Five days after the ransomware attack that began on Monday, Biznet Gio admits customer data on affected services may be lost and the scope cannot yet be determined. Most services have recovered, but NEO Virtual Compute Jakarta and several other services are still being restored.",
+    "kenapaPenting": "Internal backups were also attacked, so the backups that should have been the way out were affected too. Compensation will only be discussed after handling is complete, so customer companies need separate backups whose restoration has genuinely been tested."
+  },
+  "beasiswa-ai-camp-2027-80000-peserta-tenggat-smk-31-desember": {
+    "judul": "AI Camp 2027: 80,000 Free Seats",
+    "ringkasan": "Kemenko PMK together with Dicoding is opening the fully free AI Camp 2027 scholarship powered by DBS Foundation for 80,000 participants, with three tracks from microlearning to intensive. The intensive quota is 3,000 selected vocational school and university students.",
+    "kenapaPenting": "The intensive registration deadline for vocational students is Dec. 31, 2026, less than two weeks away, while other tracks are open until Jan. 31, 2027. The progressive and intensive tracks lead toward AI Engineer and Data Scientist roles complete with real projects."
+  },
   "ihsg-turun-lima-hari-5061-rupiah-rp18430-terlemah": {
     "judul": "IHSG Down Five Days, Rupiah at Rp18,430",
     "ringkasan": "The IHSG closed down 0.29 percent at 5,061.28 on Thursday, a fifth consecutive daily decline and the lowest close since Nov. 6. The spot rupiah weakened to Rp18,430 per US dollar and touched Rp18,450, a day after the BI Rate rose to 6.25 percent.",
