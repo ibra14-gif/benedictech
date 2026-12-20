@@ -11,9 +11,81 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Sabtu, 19 Desember 2026";
+export const SEED_DATE = "Minggu, 20 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "as-masukkan-megaspeed-novagate-indonesia-daftar-hitam-ekspor-chip-ai",
+    judul: "AS Masukkan Megaspeed dan Novagate Indonesia ke Daftar Hitam Ekspor Chip AI",
+    dek: "Departemen Perdagangan AS memasukkan PT Megaspeed International Indonesia dan PT Novagate Cloud Indonesia ke Entity List yang berlaku sejak 18 Desember 2026. Keduanya dinilai berisiko mengalihkan komputasi canggih, di tengah dugaan pengalihan chip Nvidia ke Tiongkok yang masih diselidiki.",
+    kategori: "Regulasi",
+    sumber: "Journalarta",
+    tanggal: "20 Des 2026",
+    urlSumber:
+      "https://journalarta.com/news/2026/12/19/megaspeed-indonesia-masuk-daftar-hitam-as/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/960px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20151105222107",
+    kreditGambar: "Tony Webster via Wikimedia Commons (CC BY)",
+    isi: [
+      "Amerika Serikat memperluas pengawasan chip kecerdasan artifisial (AI) sampai ke Indonesia. Departemen Perdagangan AS menambahkan 47 entitas dari 12 negara ke Entity List, daftar pengendalian ekspor yang dikelola Bureau of Industry and Security (BIS). Dua di antaranya beroperasi di Indonesia: PT Megaspeed International Indonesia dan PT Novagate Cloud Indonesia. Kebijakan itu berlaku sejak 18 Desember 2026 dan dijadwalkan terbit di Federal Register pada 22 Desember 2026 dengan nomor dokumen 2026-26009.",
+      "Alasan pencantumannya sama untuk semua entitas dalam daftar: dinilai memiliki risiko signifikan terlibat atau berpotensi terlibat dalam pengalihan komoditas komputasi canggih kepada pengguna akhir atau untuk penggunaan yang menjadi perhatian pemerintah AS. Megaspeed Indonesia tercatat dengan nomor registrasi 1843889.",
+      "Entity List bukan sekadar label. Daftar itu membatasi ekspor, ekspor ulang, dan transfer barang, perangkat lunak, atau teknologi yang dikendalikan AS kepada entitas yang tercantum. Perusahaan AS perlu memperoleh lisensi pemerintah sebelum melakukan transaksi semacam itu, sehingga akses Megaspeed dan Novagate terhadap chip AI kelas atas Nvidia dan perangkat terkait dari pemasok AS berisiko terganggu.",
+      "Aturan itu juga menyasar akses komputasi jarak jauh. Chip dapat tetap berada di pusat data Indonesia atau Singapura, tetapi penggunaan kapasitasnya oleh pelanggan di Tiongkok dari jarak jauh dapat dipandang sebagai pengalihan. Persoalannya, dengan kata lain, bukan semata perpindahan fisik chip melintasi perbatasan, melainkan siapa yang akhirnya memakai daya komputasinya.",
+      "Megaspeed Indonesia merupakan unit Megaspeed International Pte. Ltd. yang berbasis di Singapura. Induk perusahaan itu lebih dulu masuk Entity List pada 23 November 2026 bersama divisi Megaspeed di Malaysia dan Thailand, terkait kekhawatiran pemerintah AS tentang kemungkinan pengalihan chip Nvidia kepada pengguna tanpa izin. Novagate Cloud Indonesia disebut memiliki jaringan usaha di Singapura, Brasil, Prancis, Malaysia, dan Thailand, serta bergerak di infrastruktur cloud AI dan komputasi GPU Nvidia.",
+      "Skala yang dipertaruhkan tidak kecil. Dokumen internal Megaspeed mencatat proyek komputasi AI di Indonesia senilai US$340 juta atau sekitar Rp6,12 triliun, mencakup 625 sistem komputasi. Namun realisasi proyek itu belum dipastikan: belum jelas apakah seluruh sistem sudah terpasang di Indonesia, masih berupa rencana, atau hanya tercatat dalam dokumen penjualan. Pencantuman dalam daftar tidak dengan sendirinya membuktikan proyek senilai itu sudah berjalan atau terhenti.",
+      "Penting dicatat, pencantuman ini bukan vonis. Megaspeed menyatakan menjalankan bisnis yang sah. Perusahaan itu sedang diselidiki otoritas AS dan Singapura, tetapi belum ada putusan pengadilan yang menyatakan perusahaan menyelundupkan chip ke Tiongkok. Penilaian pemerintah AS dalam Entity List merupakan dasar pembatasan ekspor, bukan vonis pidana.",
+      "Pencantuman ini muncul di tengah tekanan politik di Washington. Pada 17 Desember 2026, Menteri Perdagangan AS Howard Lutnick menghadapi kritik senator saat memberikan kesaksian mengenai kasus chip Nvidia, sehari sebelum daftar terbaru diumumkan. AS membatasi penjualan chip canggih ke Tiongkok karena kekhawatiran teknologi itu dapat digunakan untuk kepentingan militer dan pengawasan.",
+      "Bagi industri pusat data Indonesia, kasus ini menyoroti pentingnya kepastian mengenai asal perangkat dan pengguna akhir layanan komputasi. Jika pasokan chip, server, atau dukungan teknis dibatasi, operator dapat menghadapi perubahan pengadaan dan jadwal proyek. Mitra usaha yang bergantung pada infrastruktur komputasi kedua perusahaan kini perlu memeriksa status layanan dan rencana cadangan mereka, sambil menunggu hasil penyelidikan yang masih berlangsung.",
+    ],
+  },
+  {
+    slug: "danantara-palo-alto-networks-us100-juta-keamanan-siber-707-bug-hunter",
+    judul: "Danantara dan Palo Alto Networks Sepakati US$100 Juta untuk Keamanan Siber, Komdigi Kerahkan 707 Bug Hunter",
+    dek: "Menteri Komunikasi dan Digital Meutya Hafid menyebut kerja sama Danantara dan Palo Alto Networks senilai US$100 juta mencakup teknologi keamanan siber, keamanan komputasi awan, dan AI. Komdigi juga melibatkan 707 peretas etis yang hingga awal Desember mencatat 723 laporan kerentanan, 217 di antaranya terverifikasi valid.",
+    kategori: "Keamanan",
+    sumber: "Kemkomdigi",
+    tanggal: "20 Des 2026",
+    urlSumber:
+      "https://berita.batangkab.go.id/detail/16547/menkomdigi-diplomasi-presiden-prabowo-di-miami-buka-penguatan-industri-keamanan-siber",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Https_Browser_%2866747481%29.jpeg/960px-Https_Browser_%2866747481%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180820081353",
+    kreditGambar: "Yuri Samoilov via Wikimedia Commons (CC BY 3.0)",
+    isi: [
+      "Ketahanan siber Indonesia mendapat suntikan kerja sama baru dari diplomasi Presiden Prabowo Subianto di KTT G20 Miami. Menteri Komunikasi dan Digital Meutya Hafid menegaskan pada Sabtu, 19 Desember 2026, bahwa kesepakatan strategis dari kunjungan kerja itu membuka peluang memperkuat ketahanan siber Indonesia, seiring ancaman siber dunia yang makin kompleks, terlebih dengan perkembangan kecerdasan artifisial (AI).",
+      "Kunjungan Presiden ke Miami menghasilkan tujuh kesepakatan strategis Indonesia dan Amerika Serikat senilai US$3,4 miliar. Sejumlah kesepakatan berkaitan erat dengan pengembangan ekosistem digital nasional, mulai dari pembangunan kota pintar dan pusat data, hingga kerja sama Danantara dan Palo Alto Networks senilai US$100 juta yang mencakup teknologi keamanan siber, keamanan komputasi awan, dan pemanfaatan AI.",
+      "Menurut Meutya, arah kerja sama tersebut sejalan dengan Deklarasi Doral G20 yang mendorong pemanfaatan AI untuk memperkuat ketahanan infrastruktur digital dalam menghadapi ancaman siber. Sebelumnya, diplomasi Presiden pada KTT APEC Shenzhen juga menghasilkan kesepakatan investasi lebih dari US$86 miliar atau sekitar Rp1.600 triliun, dengan deklarasi pemimpin APEC yang menempatkan keamanan infrastruktur digital, pelindungan data, dan kepercayaan masyarakat sebagai bagian penting pertumbuhan ekonomi digital.",
+      "Di dalam negeri, Komdigi mendorong penerapan prinsip keamanan sejak tahap perencanaan dan pengembangan teknologi, atau security by design, melalui kolaborasi dengan Badan Siber dan Sandi Negara (BSSN), kementerian dan lembaga terkait, industri, akademisi, serta komunitas keamanan siber.",
+      "Salah satu penerapannya adalah pengamanan sistem Perlindungan Sosial (Perlinsos) Digital yang diluncurkan Presiden Prabowo pada 10 Desember 2026. Untuk mendukung kesiapan sistem itu, Komdigi bersama BSSN melakukan asesmen keamanan teknologi informasi dan pemantauan jaringan.",
+      "Komdigi juga melibatkan 707 peretas etis atau bug hunter untuk membantu mengidentifikasi kerentanan sistem digital. Hingga awal Desember 2026, tercatat 723 laporan dengan 217 temuan yang telah diverifikasi valid. Artinya, sekitar tiga dari sepuluh laporan yang masuk terbukti sebagai kerentanan nyata yang perlu ditindaklanjuti.",
+      "Di sisi sumber daya manusia, penguatan kompetensi keamanan siber dilakukan melalui program Digital Talent Scholarship dan kemitraan dengan industri teknologi. Kombinasi ini penting karena teknologi keamanan secanggih apa pun tetap membutuhkan operator lokal yang mampu mengelolanya, bukan sekadar membeli perangkat dan lisensi dari luar negeri.",
+      "Meutya menegaskan keamanan siber merupakan bagian penting dari pilar Terjaga dalam transformasi digital Indonesia. Masyarakat harus dapat menggunakan layanan digital dengan aman, data pribadi mereka terlindungi, dan layanan publik tetap berjalan ketika menghadapi gangguan.",
+      "Pengumuman ini datang pada pekan yang sama ketika penyedia cloud Biznet Gio masih memulihkan layanan dari serangan ransomware sejak 14 Desember, dengan kemungkinan data pelanggan hilang. Kontrasnya jelas: investasi keamanan siber berskala US$100 juta di tingkat negara harus diimbangi disiplin keamanan dasar di tingkat perusahaan, termasuk cadangan data terpisah dan pengujian pemulihan, agar insiden serupa tidak terulang.",
+    ],
+  },
+  {
+    slug: "beasiswa-garuda-2027-s1-luar-negeri-tutup-4-januari-tanpa-loa",
+    judul: "Beasiswa Garuda 2027 untuk S1 Luar Negeri Tutup 4 Januari, Siswa Kelas 12 Bisa Daftar Tanpa LoA",
+    dek: "Pendaftaran Beasiswa Garuda 2027 skema sarjana luar negeri ditutup pada 4 Januari 2027, tepat sesudah libur akhir tahun. Program Kemdiktisaintek bersama LPDP ini khusus siswa kelas 12 SMA, SMK, dan MA, dan pendaftar tidak wajib memiliki surat penerimaan kampus tujuan saat mendaftar.",
+    kategori: "Pendidikan",
+    sumber: "Kemdiktisaintek",
+    tanggal: "20 Des 2026",
+    urlSumber:
+      "https://beasiswagaruda.kemdiktisaintek.go.id/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Graduation_Day%2C_Pembroke_College%2C_Cambridge.jpg/960px-Graduation_Day%2C_Pembroke_College%2C_Cambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20211121211025",
+    kreditGambar: "R Boed via Wikimedia Commons (CC BY)",
+    isi: [
+      "Siswa kelas 12 yang mengincar kuliah sarjana di luar negeri dengan beasiswa pemerintah hanya punya waktu sekitar dua pekan lagi. Pendaftaran Beasiswa Garuda 2027 skema sarjana luar negeri, yang dibuka sejak 12 November 2026, ditutup pada 4 Januari 2027 menurut lini masa resmi di situs Beasiswa Garuda Kemdiktisaintek. Tenggat itu jatuh tepat sesudah libur akhir tahun, sehingga berkas yang belum siap sebelum Natal dan Tahun Baru akan sulit dikejar.",
+      "Beasiswa Garuda merupakan program beasiswa bergelar dari Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) yang menjadi bagian dari ekosistem Sekolah Garuda. Pendanaannya bersumber dari Dana Abadi Pendidikan yang dikelola Lembaga Pengelola Dana Pendidikan (LPDP), sedangkan pendaftaran dilakukan secara daring melalui portal pendaftaran LPDP terintegrasi.",
+      "Syarat utamanya spesifik: warga negara Indonesia yang sedang duduk di kelas 12 SMA, SMK, atau Madrasah Aliyah pada tahun ajaran 2026/2027, memenuhi ketentuan nilai akademik sesuai kurikulum sekolah, dan siap kuliah pada tahun akademik 2027/2028. Berdasarkan tanya jawab resmi LPDP, lulusan tahun sebelumnya tidak dapat mengikuti program sarjana ini, berbeda dengan beasiswa LPDP reguler yang lebih dikenal untuk jenjang magister dan doktor.",
+      "Kabar baiknya, pendaftar tidak wajib memiliki surat penerimaan atau Letter of Acceptance (LoA) dari kampus tujuan saat mendaftar, sebagaimana dilaporkan Antara. LoA tanpa syarat tetap dapat menjadi nilai tambah dalam seleksi, tetapi ketiadaannya bukan penghalang untuk mengajukan aplikasi sekarang.",
+      "Untuk kemampuan akademik, pelamar melampirkan skor SAT minimal 1.200 atau mengikuti Tes Bakat Skolastik (TBS) yang diselenggarakan Kemdiktisaintek dengan ambang skor 1.000. TBS dijadwalkan berlangsung pada 18 sampai 22 Januari 2027, sesudah pendaftaran ditutup, dan pengumuman hasil seleksi administrasi dijadwalkan pada 5 Februari 2027 menurut lini masa resmi.",
+      "Sertifikat kemampuan bahasa Inggris wajib dilampirkan, dengan pemberitaan menyebut ambang IELTS 6,5, TOEFL iBT 86, atau TOEFL ITP 550. Biaya tes bahasa dan tes lain ditanggung pendaftar sendiri menurut tanya jawab resmi LPDP. Inilah bagian yang paling sering membuat pendaftar terlambat, karena jadwal tes dan penerbitan sertifikat membutuhkan waktu, sementara tenggat pendaftaran tinggal menghitung hari.",
+      "Pilihan studinya terarah pada sepuluh bidang minat prioritas di situs resmi, antara lain kesehatan, ketahanan pangan, maritim, material dan manufaktur maju, energi, pertahanan, digitalisasi termasuk kecerdasan artifisial dan desain chip, hilirisasi industri, bisnis dan ekonomi, serta hukum dan kebijakan publik. Pendaftar perlu memilih bidang dan kampus tujuan yang masuk akal dengan nilai dan minatnya, karena pilihan itu ikut dinilai.",
+      "Program ini dirancang membuka akses bagi putra-putri bangsa, terutama dari latar belakang yang belum terepresentasikan, dengan tiga pilar: penyeimbang akses, inkubator pemimpin, serta prestasi akademik dan pengabdian kepada masyarakat. Artinya, beasiswa ini bukan hanya soal nilai tertinggi, melainkan juga pemerataan kesempatan untuk berprestasi.",
+      "Yang perlu dilakukan siswa kelas 12 sekarang: periksa apakah sertifikat bahasa Inggris yang masih berlaku sudah di tangan, putuskan memakai skor SAT atau mengikuti TBS, siapkan rapor dan dokumen identitas sesuai buku panduan resmi, lalu minta pendampingan sekolah untuk pendaftaran. Hindari calo dan pihak yang menjanjikan kelulusan, karena pendaftaran resmi dilakukan lewat portal LPDP terintegrasi dan informasi program di beasiswagaruda.kemdiktisaintek.go.id. Cocokkan semua syarat dengan buku panduan resmi sebelum mengirim aplikasi.",
+    ],
+  },
   {
     slug: "ihsg-rebound-257-persen-5191-rupiah-rp18408",
     judul: "IHSG Rebound 2,57 Persen ke 5.191, Terbaik di Asia, Rupiah Menguat ke Rp18.408",
