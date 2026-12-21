@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal": {
+    "judul": "IHSG Flat at 5,191.83 Ahead of Christmas, BBB+ Rating Affirmed and Rupiah at Rp18,402",
+    "dek": "The IHSG rose just 0.01 percent to 5,191.83 on Monday, Dec. 21, 2026, even as rating agency R&I affirmed Indonesia's BBB+ sovereign rating with a stable outlook. The rupiah spot closed 0.06 percent stronger at Rp18,402 per US dollar.",
+    "isi": [
+        "The Christmas trading week, only three days long, opened with barely any movement. The Jakarta Composite Index (IHSG) edged up 0.01 percent, or 0.33 points, to 5,191.83 on Monday, Dec. 21, 2026, after trading sideways in a range of 5,161.71 to 5,205.34. Transaction value reached Rp7.46 trillion, split between Rp5.53 trillion on the regular market and Rp1.93 trillion on the negotiated market, with volume of 15.61 billion shares.",
+        "Good news on the sovereign rating was not enough to move the market. International rating agency Rating and Investment Information Inc. (R&I) affirmed Indonesia's debt rating at BBB+ with a stable outlook. Phintraco Sekuritas analysts said the news had yet to lift the IHSG for lack of fresh positive catalysts, amid a trading week that lasts only three days ahead of the 2026 Christmas holiday.",
+        "By sector, six sectors ended in the green, led by industrials surging 2.81 percent and infrastructure 1.67 percent. On the other side, technology corrected the most at 2.29 percent, followed by basic materials at 0.99 percent and healthcare at 0.75 percent. The index's main support was PT Bank Mandiri (Persero) Tbk (BMRI), up 1.54 percent to Rp3,950 per share and contributing 6.38 points, followed by PT United Tractors Tbk (UNTR) at 4.76 points and PT Astra International Tbk (ASII) at 2.68 points.",
+        "In the foreign exchange market, the rupiah closed 0.06 percent stronger, gaining 11 points to Rp18,402 per US dollar on a spot basis. That slight gain does not change the year's picture: since the start of 2026, the rupiah has depreciated by more than 10 percent. Bank Indonesia's JISDOR reference rate sits at a different level, so spot and JISDOR figures should not be mixed in a single comparison.",
+        "For trading on Tuesday, Dec. 22, 2026, Phintraco Sekuritas expects the IHSG to move in a range of 5,150 to 5,250. Technically, the index closed around its 10-day moving average (MA10) with a narrowing MACD histogram, while the Stochastic RSI moved toward the pivot area. With liquidity thinning ahead of the holiday, moves in individual stocks can feel larger than usual, so retail investors would do well not to chase prices in this short week.",
+    ]
+  },
+  "amsi-luncurkan-syfthub-amsinews-25-media-kendali-data-jurnalistik-ai": {
+    "judul": "AMSI Launches Syfthub AMSInews, 25 Outlets Start Controlling Journalistic Data Access for AI",
+    "dek": "The Indonesian Cyber Media Association launched Syfthub AMSInews on Monday, Dec. 21, 2026, a collective infrastructure for publishers to provide legal access to journalistic data for developers, researchers, and AI platforms. Around 25 member outlets have been technically integrated.",
+    "isi": [
+        "Indonesian media are starting to build their own path in the artificial intelligence (AI) era. The Indonesian Cyber Media Association (AMSI) launched Syfthub AMSInews on Monday, Dec. 21, 2026, through an online discussion themed Building a Fair and Sustainable Information Supply Chain for AI. The platform was developed by AMSI together with OpenMined with support from the International Fund for Public Interest Media (IFPIM), and by launch around 25 member outlets had been technically integrated.",
+        "The problem this platform answers is real. AMSI chairman Wahyu Dhyatmika said journalistic work is produced through reporting, verification, and direct interviews, yet its ownership rights and monetization currently do not rest with media publishers. Meanwhile, the Ministry of Communication and Digital's Director General of Digital Ecosystem Edwin Hidayat Abdullah highlighted the zero-click phenomenon, when users get direct answers from search engines or browsers without visiting media sites.",
+        "Technically, Syfthub AMSInews uses a federated system. Its software is open-source and nonprofit, each publisher has its own datasite, and data stays on each publisher's own servers rather than flowing to or being stored on OpenMined servers. Responses through the Application Programming Interface (API) use encrypted data or vector representations, designed so raw news content cannot be copied without a license. In the initial phase, the system was tested through installations at three pilot outlets: Tempo Digital, Republika, and Hukumonline.",
+        "The figure media managers will feel most is crawling cost. AMSI's head of technology and Tempo Digital CTO Heru Tjatur revealed that, based on AMSI's internal research, unauthorized data crawling by AI bots burdens around 20 to 30 percent of media publications' total server infrastructure costs. Through Syfthub AMSInews, crawler traffic is redirected to official channels, and users can select specific data sources or form dedicated data collectives for research or commercial needs.",
+        "Researchers also welcomed the move. Bandung Institute of Technology Natural Language Processing researcher Ayu Purwarianti said the infrastructure can help researchers obtain legal and verified media datasets, something that has been hard to get. She stressed the importance of independent testing of the system's quality, technical architecture, and security, including penetration testing, as well as ethics in using news text for research. AMSI is opening the collective infrastructure to its member outlets, with the main requirement being a digital publishing platform and integration assistance from AMSI's technology team.",
+    ]
+  },
+  "beasiswa-masuk-kampus-telkom-university-tutup-23-desember-100-persen": {
+    "judul": "Masuk Kampus x Telkom University Scholarship Closes Tomorrow, Dec. 23, With Up to 100 Percent Coverage",
+    "dek": "Registration for the Masuk Kampus x Telkom University Scholarship closes on Wednesday, Dec. 23, 2026. This new student admission pathway is open to high school, vocational, and madrasah students and graduates of 2025, 2026, and 2027, with a chance of up to 100 percent scholarship until graduation.",
+    "isi": [
+        "Final-year students aiming for Telkom University have very little time left. Registration for the Masuk Kampus x Telkom University Scholarship, open since Nov. 10, 2026, closes on Wednesday, Dec. 23, 2026. The organizer's official page stresses that prospective applicants must create an account before registration closes, then fill in the form and upload documents online.",
+        "This pathway is a Telkom University new student admission route for SMA, SMK, and MA students. Applicants must be students or graduates of 2025, 2026, or 2027, prepare scans of report cards from semesters 1 to 4, and upload registration documents online. Award certificates are optional, so not having one does not close the door to applying.",
+        "Selection is staged: document and report card screening for semesters 1 to 4, then an online test and interview. The selection series runs from Jan. 6 to 25, 2027, with the stage 1 announcement on Jan. 6, a stage 2 selection simulation on Jan. 8, the online test and SIKAP mapping on Jan. 9 to 10, the stage 2 announcement on Jan. 14, and interviews on Jan. 18 to 25, 2027.",
+        "Participants who pass the selection have a chance to receive a full scholarship until graduation, of up to 100 percent. The final results and the scholarship scheme each participant receives are announced on Jan. 29, 2027, so the word up to should be read as written: the amount received is determined by selection results, not automatically full for everyone who passes. While waiting for the announcement, preparing a backup financing plan remains a sensible step.",
+        "Official registration is through masukkampus.smbbtelkom.ac.id. Because the deadline is tomorrow, report cards for semesters 1 to 4 should be prepared today, not on the last night when servers are usually busy. Apply only through the organizer's official page, and beware of anyone asking for payment in the name of the scholarship.",
+    ]
+  },
   "ftse-russell-coret-14-saham-indonesia-efektif-senin-bunga-jepang-15-persen": {
     "judul": "14 Indonesian Stocks Leave FTSE Index Starting This Monday, Japan Rate Rises to 1.5 Percent",
     "dek": "FTSE Russell has removed 14 Indonesian stocks with high shareholding concentration from its global index, effective from the opening of trading on Monday, Dec. 21, 2026, with no replacement constituents. On the same day, the Bank of Japan's 1.5 percent interest rate takes effect.",
@@ -1002,6 +1035,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal": {
+    "judul": "IHSG Flat, BBB+ Rating Affirmed",
+    "ringkasan": "The IHSG rose just 0.01 percent to 5,191.83 on Monday, even as R&I affirmed Indonesia's BBB+ sovereign rating with a stable outlook. Transaction value was Rp7.46 trillion, six sectors ended green led by industrials at 2.81 percent, and BMRI was the index's main support.",
+    "kenapaPenting": "Few catalysts and a three-day trading week kept the market sideways. The rupiah spot strengthened slightly to Rp18,402, but has depreciated more than 10 percent since the start of the year. Phintraco expects the IHSG on Tuesday in a range of 5,150 to 5,250."
+  },
+  "amsi-luncurkan-syfthub-amsinews-25-media-kendali-data-jurnalistik-ai": {
+    "judul": "25 Outlets Control Data for AI",
+    "ringkasan": "AMSI launched Syfthub AMSInews on Monday, a collective infrastructure for publishers to provide legal access to journalistic data for developers, researchers, and AI platforms. Around 25 member outlets are integrated, tested at Tempo Digital, Republika, and Hukumonline.",
+    "kenapaPenting": "The federated system keeps data on publishers' servers with encrypted or vector API responses. AMSI's internal research says unauthorized AI bot crawling burdens 20 to 30 percent of media server infrastructure costs, so this official channel is also about cost."
+  },
+  "beasiswa-masuk-kampus-telkom-university-tutup-23-desember-100-persen": {
+    "judul": "Telkom University Scholarship Closes Tomorrow",
+    "ringkasan": "Registration for the Masuk Kampus x Telkom University Scholarship closes on Wednesday, Dec. 23, 2026. The pathway is open to SMA, SMK, and MA students and graduates of 2025, 2026, and 2027, with report cards for semesters 1 to 4 as the main requirement and certificates optional.",
+    "kenapaPenting": "Selection runs Jan. 6 to 25, 2027 through documents, an online test, and interviews, with final results on Jan. 29. Coverage can reach 100 percent until graduation, but each participant's amount is set by selection results, so prepare a backup financing plan."
+  },
   "ftse-russell-coret-14-saham-indonesia-efektif-senin-bunga-jepang-15-persen": {
     "judul": "14 Stocks Leave FTSE Starting Monday",
     "ringkasan": "FTSE Russell has removed 14 Indonesian stocks with high shareholding concentration from its global index, effective from this Monday's opening, with no replacement constituents. BRIS in large cap, MTEL and TBIG in mid cap, MAPI and TKIM in small cap, and nine more in micro cap.",

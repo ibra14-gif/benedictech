@@ -6,11 +6,38 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Senin, 21 Desember 2026";
+export const EDITOR_PICKS_DATE = "Selasa, 22 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
+    judul: "IHSG Datar, Rating BBB+ Bertahan",
+    ringkasan:
+      "IHSG hanya naik 0,01 persen ke 5.191,83 pada Senin, meski R&I mempertahankan peringkat utang Indonesia di BBB+ dengan prospek stabil. Nilai transaksi Rp7,46 triliun, enam sektor menghijau dipimpin perindustrian 2,81 persen, dan BMRI menjadi penopang utama indeks.",
+    kenapaPenting:
+      "Minim katalis dan pekan perdagangan tiga hari membuat pasar bergerak sideways. Rupiah spot menguat tipis ke Rp18.402, tetapi sudah terdepresiasi lebih dari 10 persen sejak awal tahun. Phintraco memperkirakan IHSG Selasa di kisaran 5.150 sampai 5.250.",
+    slug: "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal",
+  },
+  {
+    no: 2,
+    judul: "25 Media Kendalikan Data untuk AI",
+    ringkasan:
+      "AMSI meluncurkan Syfthub AMSInews pada Senin, infrastruktur kolektif agar penerbit menyediakan akses legal data jurnalistik bagi pengembang, peneliti, dan platform AI. Sekitar 25 media anggota terintegrasi, diuji di Tempo Digital, Republika, dan Hukumonline.",
+    kenapaPenting:
+      "Sistem terfederasi membuat data tetap di server penerbit dan respons API terenkripsi atau berupa vektor. Riset internal AMSI menyebut perayapan bot AI tanpa izin membebani 20 sampai 30 persen biaya infrastruktur server media, jadi saluran resmi ini juga soal biaya.",
+    slug: "amsi-luncurkan-syfthub-amsinews-25-media-kendali-data-jurnalistik-ai",
+  },
+  {
+    no: 3,
+    judul: "Beasiswa Telkom University Tutup Besok",
+    ringkasan:
+      "Pendaftaran Beasiswa Masuk Kampus x Telkom University ditutup Rabu, 23 Desember 2026. Jalur ini terbuka bagi siswa dan lulusan SMA, SMK, dan MA tahun 2025, 2026, dan 2027, dengan syarat utama scan rapor semester 1 sampai 4 dan sertifikat bersifat opsional.",
+    kenapaPenting:
+      "Seleksi berjalan 6 sampai 25 Januari 2027 lewat berkas, tes online, dan wawancara, dengan pengumuman akhir 29 Januari. Peluangnya hingga 100 persen sampai lulus, tetapi besaran tiap peserta ditentukan hasil seleksi, jadi siapkan rencana cadangan pembiayaan.",
+    slug: "beasiswa-masuk-kampus-telkom-university-tutup-23-desember-100-persen",
+  },
+  {
+    no: 4,
     judul: "14 Saham Keluar FTSE Mulai Senin",
     ringkasan:
       "FTSE Russell mengeluarkan 14 saham Indonesia berkonsentrasi kepemilikan tinggi dari indeks globalnya, berlaku efektif sejak pembukaan perdagangan Senin ini, tanpa konstituen pengganti. BRIS di kapitalisasi besar, MTEL dan TBIG di menengah, MAPI dan TKIM di kecil, sembilan sisanya kapitalisasi mikro.",
@@ -19,39 +46,12 @@ export const editorPicks: EditorPick[] = [
     slug: "ftse-russell-coret-14-saham-indonesia-efektif-senin-bunga-jepang-15-persen",
   },
   {
-    no: 2,
+    no: 5,
     judul: "Anthropic Batasi Claude untuk Riset LLM",
     ringkasan:
       "Mulai model Opus berikutnya, Anthropic memblokir Claude untuk riset pretraining LLM, mencakup data, tokenizer, arsitektur, optimizer, dan scaling. Alasannya, teknik compute multiplier dapat memangkas separuh chip yang dibutuhkan untuk melatih model setara.",
     kenapaPenting:
       "Model riset internal Anthropic dikecualikan, dan itu yang memicu protes peneliti, Jensen Huang, dan Elon Musk. Bagi startup dan peneliti AI, ketergantungan pada satu model frontier kini membawa risiko kebijakan yang nyata.",
     slug: "anthropic-batasi-claude-riset-pretraining-llm-diprotes-nvidia-dan-musk",
-  },
-  {
-    no: 3,
-    judul: "Stipendium Hungaricum Tutup 15 Januari",
-    ringkasan:
-      "Pendaftaran beasiswa pemerintah Hungaria Stipendium Hungaricum 2027/2028 ditutup 15 Januari 2027 pukul 14.00 CET. Indonesia termasuk mitra pengirim untuk S1, S2, dan master satu jenjang, dengan kuliah gratis, tunjangan bulanan, dan kontribusi akomodasi.",
-    kenapaPenting:
-      "Dokumen resmi menegaskan fasilitas itu hanya kontribusi biaya hidup, bukan menanggung seluruhnya, dan aplikasi 2026 mencapai 113.390 dari seluruh dunia. Prosedur mitra pengirim di Indonesia dapat memiliki tenggat lebih awal, jadi jangan menunggu pekan terakhir.",
-    slug: "stipendium-hungaricum-2027-2028-tutup-15-januari-indonesia-bisa-daftar",
-  },
-  {
-    no: 4,
-    judul: "Daftar Hitam Chip AI Sampai ke Indonesia",
-    ringkasan:
-      "AS memasukkan PT Megaspeed International Indonesia dan PT Novagate Cloud Indonesia ke Entity List yang berlaku sejak 18 Desember 2026. Keduanya dinilai berisiko mengalihkan komputasi canggih, dan akses mereka ke chip AI Nvidia dari pemasok AS kini memerlukan lisensi pemerintah.",
-    kenapaPenting:
-      "Dokumen internal Megaspeed mencatat proyek AI di Indonesia senilai US$340 juta dengan 625 sistem komputasi, meski realisasinya belum dipastikan dan belum ada vonis pengadilan. Operator pusat data dan mitra usaha kedua perusahaan perlu memeriksa status layanan serta rencana cadangan mereka.",
-    slug: "as-masukkan-megaspeed-novagate-indonesia-daftar-hitam-ekspor-chip-ai",
-  },
-  {
-    no: 5,
-    judul: "US$100 Juta untuk Keamanan Siber",
-    ringkasan:
-      "Kerja sama Danantara dan Palo Alto Networks senilai US$100 juta mencakup teknologi keamanan siber, keamanan komputasi awan, dan AI, kata Menteri Komunikasi dan Digital Meutya Hafid pada Sabtu. Kesepakatan itu bagian dari tujuh kesepakatan RI-AS senilai US$3,4 miliar dari KTT G20 Miami.",
-    kenapaPenting:
-      "Komdigi juga mengerahkan 707 bug hunter yang mencatat 723 laporan kerentanan dengan 217 temuan terverifikasi valid. Investasi negara sebesar ini harus diimbangi disiplin keamanan dasar perusahaan, apalagi Biznet Gio masih memulihkan layanan dari ransomware pekan ini.",
-    slug: "danantara-palo-alto-networks-us100-juta-keamanan-siber-707-bug-hunter",
   },
 ];

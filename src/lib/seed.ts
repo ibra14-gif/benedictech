@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Senin, 21 Desember 2026";
+export const SEED_DATE = "Selasa, 22 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal",
+    judul: "IHSG Datar di 5.191,83 Jelang Natal, Rating BBB+ Bertahan dan Rupiah Rp18.402",
+    dek: "IHSG hanya naik 0,01 persen ke 5.191,83 pada Senin, 21 Desember 2026, meski lembaga pemeringkat R&I mempertahankan peringkat utang Indonesia di BBB+ dengan prospek stabil. Rupiah spot ditutup menguat 0,06 persen ke Rp18.402 per dolar AS.",
+    kategori: "Bisnis",
+    sumber: "IDNFinancials",
+    tanggal: "22 Des 2026",
+    urlSumber:
+      "https://www.idnfinancials.com/id/news/73554/minim-katalis-jelang-natal-ihsg-sideways-meski-rating-ri-bertahan",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/SCBD%2C_Jakarta.jpg/960px-SCBD%2C_Jakarta.jpg",
+    kreditGambar: "Muhammad Rasyid Prabowo via Wikimedia Commons (CC BY-SA 2.0)",
+    isi: [
+      "Pekan perdagangan Natal yang hanya tiga hari dibuka dengan gerak yang hampir tidak terasa. Indeks Harga Saham Gabungan (IHSG) naik tipis 0,01 persen atau 0,33 poin ke 5.191,83 pada perdagangan Senin, 21 Desember 2026, setelah bergerak mendatar pada rentang 5.161,71 sampai 5.205,34. Nilai transaksi mencapai Rp7,46 triliun, terbagi atas pasar reguler Rp5,53 triliun dan pasar negosiasi Rp1,93 triliun, dengan volume 15,61 miliar lembar saham.",
+      "Kabar baik dari sisi peringkat utang belum cukup menggerakkan pasar. Lembaga pemeringkat internasional Rating and Investment Information Inc. (R&I) mempertahankan peringkat utang Indonesia di level BBB+ dengan prospek stabil. Analis Phintraco Sekuritas menilai kabar itu belum mampu mendorong IHSG karena minimnya katalis positif baru, di tengah perdagangan yang hanya berlangsung tiga hari pekan ini menjelang libur Natal 2026.",
+      "Secara sektoral, enam sektor berakhir menghijau, dipimpin perindustrian yang melesat 2,81 persen dan infrastruktur 1,67 persen. Sebaliknya, sektor teknologi terkoreksi paling dalam sebesar 2,29 persen, diikuti barang baku 0,99 persen dan kesehatan 0,75 persen. Penopang utama indeks adalah PT Bank Mandiri (Persero) Tbk (BMRI) yang naik 1,54 persen ke Rp3.950 per lembar dan menyumbang 6,38 poin, disusul PT United Tractors Tbk (UNTR) 4,76 poin dan PT Astra International Tbk (ASII) 2,68 poin.",
+      "Di pasar valuta asing, rupiah ditutup menguat 0,06 persen atau 11 poin ke Rp18.402 per dolar AS pada basis spot. Penguatan tipis itu belum mengubah gambaran tahun ini: sejak awal 2026, rupiah telah terdepresiasi lebih dari 10 persen. Kurs referensi JISDOR Bank Indonesia berada di level yang berbeda, sehingga angka spot dan JISDOR tidak bisa dicampur dalam satu perbandingan.",
+      "Untuk perdagangan Selasa, 22 Desember 2026, Phintraco Sekuritas memperkirakan IHSG bergerak pada kisaran 5.150 sampai 5.250. Secara teknikal, indeks ditutup di sekitar rata-rata pergerakan 10 hari (MA10) dengan penyempitan histogram MACD, sementara Stochastic RSI bergerak menuju area pivot. Dengan likuiditas yang menipis menjelang libur, pergerakan saham tertentu bisa terasa lebih besar daripada biasanya, sehingga investor ritel sebaiknya tidak mengejar harga di pekan pendek ini.",
+    ],
+  },
+  {
+    slug: "amsi-luncurkan-syfthub-amsinews-25-media-kendali-data-jurnalistik-ai",
+    judul: "AMSI Luncurkan Syfthub AMSInews, 25 Media Mulai Kendalikan Akses Data Jurnalistik untuk AI",
+    dek: "Asosiasi Media Siber Indonesia meluncurkan Syfthub AMSInews pada Senin, 21 Desember 2026, infrastruktur kolektif agar penerbit menyediakan akses legal data jurnalistik bagi pengembang, peneliti, dan platform AI. Sekitar 25 media anggota telah terintegrasi secara teknis.",
+    kategori: "Teknologi",
+    sumber: "ORINEWS.id",
+    tanggal: "22 Des 2026",
+    urlSumber:
+      "https://www.orinews.id/2026/12/21/amsi-luncurkan-syfthub-amsinews-lindungi-kedaulatan-data-media-di-era-ai/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/New_York_Times_newsroom.jpg/960px-New_York_Times_newsroom.jpg",
+    kreditGambar: "Bpaulh via Wikimedia Commons (domain publik)",
+    isi: [
+      "Media Indonesia mulai membangun jalurnya sendiri di era kecerdasan artifisial (AI). Asosiasi Media Siber Indonesia (AMSI) meluncurkan Syfthub AMSInews pada Senin, 21 Desember 2026, melalui diskusi daring bertema Building a Fair and Sustainable Information Supply Chain for AI. Platform ini dikembangkan AMSI bersama OpenMined dengan dukungan International Fund for Public Interest Media (IFPIM), dan hingga peluncuran sekitar 25 media anggota telah terintegrasi secara teknis.",
+      "Masalah yang dijawab platform ini nyata. Ketua Umum AMSI Wahyu Dhyatmika mengatakan karya jurnalistik dihasilkan melalui peliputan, verifikasi, dan wawancara langsung, tetapi hak kepemilikan dan monetisasinya saat ini justru tidak berada di tangan penerbit media. Di sisi lain, Direktur Jenderal Ekosistem Digital Kementerian Komunikasi dan Digital Edwin Hidayat Abdullah menyoroti fenomena zero-click, ketika pengguna memperoleh jawaban langsung dari mesin pencari atau peramban tanpa mengunjungi situs media.",
+      "Secara teknis, Syfthub AMSInews memakai sistem terfederasi. Perangkat lunaknya bersifat open-source dan nirlaba, setiap penerbit memiliki datasite sendiri, dan data tetap berada di server masing-masing penerbit, tidak dialirkan atau disimpan di server OpenMined. Respons melalui Application Programming Interface (API) menggunakan data terenkripsi atau representasi vektor, dirancang agar konten berita mentah tidak dapat disalin ulang tanpa izin lisensi. Pada tahap awal, sistem diuji melalui instalasi di tiga media percontohan: Tempo Digital, Republika, dan Hukumonline.",
+      "Angka yang paling terasa bagi pengelola media adalah biaya perayapan. Ketua Bidang Teknologi AMSI sekaligus CTO Tempo Digital Heru Tjatur mengungkapkan, berdasarkan riset internal AMSI, aktivitas perayapan data oleh bot AI tanpa izin membebani sekitar 20 hingga 30 persen dari total biaya infrastruktur server publikasi media. Melalui Syfthub AMSInews, trafik perayap dialihkan ke saluran resmi, dan pengguna dapat memilih sumber data tertentu atau membentuk kolektif data khusus sesuai kebutuhan penelitian maupun komersial.",
+      "Sambutan datang juga dari kalangan peneliti. Peneliti Natural Language Processing Institut Teknologi Bandung Ayu Purwarianti mengatakan infrastruktur ini dapat membantu peneliti memperoleh dataset media yang legal dan terverifikasi, sesuatu yang selama ini sulit didapat. Ia menekankan pentingnya pengujian independen terhadap kualitas, arsitektur teknis, dan keamanan sistem, termasuk penetration testing, serta etika penggunaan teks berita untuk penelitian. AMSI membuka kesempatan bagi media anggotanya untuk bergabung, dengan syarat utama memiliki platform publikasi digital dan pendampingan integrasi dari tim teknologi AMSI.",
+    ],
+  },
+  {
+    slug: "beasiswa-masuk-kampus-telkom-university-tutup-23-desember-100-persen",
+    judul: "Beasiswa Masuk Kampus x Telkom University Tutup Besok, 23 Desember, Peluang hingga 100 Persen",
+    dek: "Pendaftaran Beasiswa Masuk Kampus x Telkom University ditutup Rabu, 23 Desember 2026. Jalur penerimaan mahasiswa baru ini terbuka bagi siswa dan lulusan SMA, SMK, dan MA tahun 2025, 2026, dan 2027, dengan peluang beasiswa hingga 100 persen sampai lulus.",
+    kategori: "Pendidikan",
+    sumber: "Telkom University",
+    tanggal: "22 Des 2026",
+    urlSumber:
+      "https://masukkampus.smbbtelkom.ac.id/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Open_Library_Telkom_University.jpg/960px-Open_Library_Telkom_University.jpg",
+    kreditGambar: "Wikimedia Commons",
+    isi: [
+      "Siswa kelas akhir yang mengincar Telkom University tinggal punya waktu sangat singkat. Pendaftaran Beasiswa Masuk Kampus x Telkom University, yang dibuka sejak 10 November 2026, ditutup Rabu, 23 Desember 2026. Laman resmi penyelenggara menegaskan calon pendaftar harus membuat akun terlebih dahulu sebelum pendaftaran ditutup, lalu mengisi formulir dan mengunggah berkas secara online.",
+      "Jalur ini adalah penerimaan mahasiswa baru Telkom University bagi siswa SMA, SMK, dan MA. Syaratnya, pendaftar merupakan siswa atau lulusan tahun 2025, 2026, dan 2027, menyiapkan scan rapor semester 1 sampai 4, dan mengunggah berkas pendaftaran secara online. Sertifikat penghargaan bersifat opsional, jadi ketiadaan sertifikat tidak menutup peluang mendaftar.",
+      "Seleksi dilakukan bertahap: seleksi berkas dan rapor semester 1 sampai 4, lalu online test dan wawancara. Rangkaian seleksi berjalan 6 sampai 25 Januari 2027, dengan pengumuman tahap 1 pada 6 Januari, simulasi seleksi tahap 2 pada 8 Januari, tes online dan pemetaan SIKAP pada 9 sampai 10 Januari, pengumuman tahap 2 pada 14 Januari, dan wawancara pada 18 sampai 25 Januari 2027.",
+      "Peserta yang lolos seleksi berkesempatan mendapatkan beasiswa penuh sampai lulus, dengan besaran hingga 100 persen. Hasil akhir dan skema beasiswa yang diterima tiap peserta diumumkan pada 29 Januari 2027, sehingga kata hingga perlu dibaca apa adanya: besaran yang diterima ditentukan hasil seleksi, bukan otomatis penuh untuk semua yang lolos. Sambil menunggu pengumuman, menyiapkan rencana cadangan pembiayaan tetap langkah yang masuk akal.",
+      "Pendaftaran resmi dilakukan lewat laman masukkampus.smbbtelkom.ac.id. Karena tenggatnya besok, rapor semester 1 sampai 4 sebaiknya disiapkan hari ini juga, bukan menunggu malam terakhir ketika server biasanya ramai. Daftar hanya lewat laman resmi penyelenggara, dan waspadai pihak yang meminta bayaran mengatasnamakan beasiswa.",
+    ],
+  },
   {
     slug: "ftse-russell-coret-14-saham-indonesia-efektif-senin-bunga-jepang-15-persen",
     judul: "14 Saham Indonesia Keluar dari Indeks FTSE Mulai Senin Ini, Bunga Jepang Naik ke 1,5 Persen",
