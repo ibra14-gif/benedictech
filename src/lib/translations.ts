@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan": {
+    "judul": "IHSG Falls 0.10 Percent to 5,186.45, Rupiah at Rp18,446 After Touching a 52-Week Low",
+    "dek": "The IHSG closed slightly weaker, down 0.10 percent to 5,186.45 on Tuesday, Dec. 22, 2026, dragged by bank and mining stocks. The rupiah spot weakened 0.24 percent to Rp18,446 per US dollar and briefly touched a 52-week low of Rp18,453.",
+    "isi": [
+        "The second trading day of Christmas week closed in the red, though the decline was slight. The Jakarta Composite Index (IHSG) fell 0.10 percent, or 5.38 points, to 5,186.45 on Tuesday, Dec. 22, 2026, after trading in a range of 5,148.06 to 5,198.16. Transaction value across the market reached Rp8.6 trillion with volume of 19.33 billion shares, according to Indonesia Stock Exchange (IDX) data.",
+        "The biggest pressure came from banking and mining stocks. PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) fell 1 percent to Rp2,970 and cut 5.35 points from the index. PT Amman Mineral Internasional Tbk (AMMN) weakened 2.72 percent and weighed 5.09 points, while PT Astra International Tbk (ASII) fell 0.88 percent and pressed 2.68 points.",
+        "By sector, five of 11 sector indexes ended in the red. Technology recorded the deepest decline at 1.06 percent, followed by consumer cyclical at 0.91 percent, industrials at 0.72 percent, property at 0.27 percent, and financials at 0.15 percent. Six other sectors strengthened, led by transportation and logistics at 0.9 percent, which limited the index decline.",
+        "In the foreign exchange market, the rupiah came under pressure again. Citing Bloomberg spot market data, the rupiah weakened 0.24 percent, or 44 points, to Rp18,446 per US dollar, from Rp18,402 at the previous close, and briefly touched Rp18,453, its lowest level in 52 weeks. Since the start of 2026, the rupiah has depreciated 10.59 percent against the US dollar. This spot figure uses a different basis from Bank Indonesia's JISDOR reference rate, so the two should not be mixed in a single comparison.",
+        "Regionally, five of eight Asia-Pacific emerging market stock indexes ended in the green, led by the Philippines' PCOMP up 1.22 percent and Malaysia's FBMKLCI up 1.1 percent. On the other side, South Korea's KOSPI fell 2.21 percent and Taiwan's TWSE dropped 2.16 percent. Wednesday, Dec. 23, 2026, is the last trading day of the week before the IDX closes for Christmas on Dec. 24 and 25, so thinning liquidity makes price moves feel larger than usual.",
+    ]
+  },
+  "anggota-dpr-desak-uu-ai-data-366-miliar-kunjungan-platform-asing": {
+    "judul": "Lawmaker Pushes for an AI Law as Indonesian Data Flows to Foreign Platforms Without a Legal Umbrella",
+    "dek": "House Commission I member Abraham Sridjaja is urging a dedicated artificial intelligence law. Throughout 2025, around 3.66 billion visits from Indonesia to AI sites were recorded, the most in Southeast Asia, while two draft presidential regulations on AI remain drafts.",
+    "isi": [
+        "Indonesia is seen as lagging on artificial intelligence (AI) rules. House of Representatives Commission I member Abraham Sridjaja is urging that a dedicated law governing AI be made soon, following the massive flow of national data to foreign platforms without a law-level legal umbrella. He delivered the statement in writing on Tuesday, Dec. 22, 2026.",
+        "According to Abraham, other countries already have a legal basis. The European Union enacted its AI Act in 2024, followed by South Korea on Jan. 22, 2026, and Vietnam on March 1, 2026, while Japan chose a law that encourages innovation without sanctions. Indonesia, by contrast, still relies on two draft Presidential Regulations on an AI roadmap and AI ethics that were promised for early 2026 but remained drafts through mid-December.",
+        "He also argued that regulation at the presidential regulation level is not enough, because criminal sanctions can only be set out in a law or a regional regulation. Yet Indonesia is recorded as one of the largest data suppliers to foreign AI platforms: throughout 2025 there were around 3.66 billion visits from Indonesia to AI sites, the most in Southeast Asia and sixth in the world, and the country ranks among the top ten weekly ChatGPT users according to OpenAI.",
+        "AI use inside state institutions was also highlighted. Referring to a survey reviewed by a National Institute of Public Administration (LAN) analyst, 85.3 percent of 2,380 respondents had used AI, and 61.1 percent of them used it weekly or daily. In October 2026, the National Civil Service Agency (BKN) had to remind civil servants not to carelessly upload confidential documents, passwords, and personal data to public AI. That appeal, Abraham said, is good but is not law.",
+        "Abraham pushed five strategic steps: accelerating the issuance of the two AI presidential regulations and forming a personal data protection agency, discussing a risk-based AI Bill, banning ministries and agencies from uploading confidential data to public AI, auditing AI use in government agencies, and providing safe AI along with training for state officials. He stressed that regulation is not meant to kill innovation, but to ensure innovation works for the Indonesian people without unknowingly surrendering data sovereignty.",
+    ]
+  },
+  "ion-mulai-pilot-perdagangan-digital-terbuka-target-100-ribu-transaksi-umkm": {
+    "judul": "ION Starts Open Digital Commerce Pilot, Targeting 100,000 Transactions and 30 Million MSMEs",
+    "dek": "PT Indonesia Open Network began the pilot phase of its open digital commerce ecosystem on Tuesday, Dec. 22, 2026, after six months of development. It targets more than 100,000 transactions in its first year, with a potential pool of around 30 million MSME sellers.",
+    "isi": [
+        "Indonesia's open digital commerce ecosystem is starting its field test. PT Indonesia Open Network (ION) entered its pilot phase on Tuesday, Dec. 22, 2026, after six months of institutional, technological, and partnership development. The company targets more than 100,000 transactions in its first year of implementation.",
+        "PT Indonesia Open Network President Director Bayu Prawira Hie said prospective buyers are being gathered from the Indonesian Employers Association (Apindo), the Ministry of MSMEs, and various other parties. In total, the potential MSME sellers who could join ION are estimated at around 30 million. That figure is potential, not the number already registered, so the biggest work lies in seller onboarding and mentoring.",
+        "The model ION is building differs from a single marketplace. ION develops open digital commerce infrastructure connecting various platforms, from banks and telecommunications operators to retail networks, so that micro, small, and medium enterprises (MSMEs) can reach consumers through multiple digital ecosystems without opening a shop in every app one by one.",
+        "In the initial stage, ApindoMart is one of the first platforms operating on ION's infrastructure, and transactions through the network can already be made. Integration with banking apps is targeted to start running in January 2027, with telecommunications and retail partners following in stages. The pilot launch took place at Apindo's office in Gedung Permata Kuningan, Jakarta.",
+        "For MSMEs, the main promise is wider market access with a lighter commission burden than selling on a single closed platform. But the target of 100,000 first-year transactions still has to be proven, because the value of an open network depends on how many buyer and seller apps are truly connected and actively transacting, not merely signing partnerships.",
+    ]
+  },
   "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal": {
     "judul": "IHSG Flat at 5,191.83 Ahead of Christmas, BBB+ Rating Affirmed and Rupiah at Rp18,402",
     "dek": "The IHSG rose just 0.01 percent to 5,191.83 on Monday, Dec. 21, 2026, even as rating agency R&I affirmed Indonesia's BBB+ sovereign rating with a stable outlook. The rupiah spot closed 0.06 percent stronger at Rp18,402 per US dollar.",
@@ -1035,6 +1068,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan": {
+    "judul": "Rupiah at a 52-Week Low",
+    "ringkasan": "The IHSG fell 0.10 percent to 5,186.45 on Tuesday, dragged by BBRI cutting 5.35 points and AMMN 5.09 points. The rupiah spot weakened 0.24 percent to Rp18,446 per US dollar and briefly touched Rp18,453, a 52-week low.",
+    "kenapaPenting": "Since the start of 2026 the rupiah has depreciated 10.59 percent. Wednesday is the last trading day before the IDX closes for Christmas on Dec. 24 and 25, so liquidity thins and price moves feel larger."
+  },
+  "anggota-dpr-desak-uu-ai-data-366-miliar-kunjungan-platform-asing": {
+    "judul": "Push for an AI Law Grows",
+    "ringkasan": "House Commission I member Abraham Sridjaja is urging a dedicated AI law soon. Throughout 2025 there were around 3.66 billion visits from Indonesia to AI sites, the most in Southeast Asia, while two draft AI presidential regulations remain drafts.",
+    "kenapaPenting": "A presidential regulation is seen as insufficient because criminal sanctions can only be set in a law. Inside state institutions, 85.3 percent of 2,380 LAN survey respondents have used AI, so the risk is not theoretical."
+  },
+  "ion-mulai-pilot-perdagangan-digital-terbuka-target-100-ribu-transaksi-umkm": {
+    "judul": "ION Tests Open MSME Network",
+    "ringkasan": "PT Indonesia Open Network began its open digital commerce pilot on Tuesday, after six months of development. It targets more than 100,000 transactions in the first year, with a potential pool of around 30 million MSME sellers.",
+    "kenapaPenting": "The model connects banking, telecommunications, and retail apps so MSMEs do not open a shop in every app. ApindoMart is already transacting, and banking app integration is targeted to start in January 2027."
+  },
   "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal": {
     "judul": "IHSG Flat, BBB+ Rating Affirmed",
     "ringkasan": "The IHSG rose just 0.01 percent to 5,191.83 on Monday, even as R&I affirmed Indonesia's BBB+ sovereign rating with a stable outlook. Transaction value was Rp7.46 trillion, six sectors ended green led by industrials at 2.81 percent, and BMRI was the index's main support.",

@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Selasa, 22 Desember 2026";
+export const SEED_DATE = "Rabu, 23 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan",
+    judul: "IHSG Turun 0,10 Persen ke 5.186,45, Rupiah Rp18.446 dan Sempat Terendah 52 Pekan",
+    dek: "IHSG ditutup melemah tipis 0,10 persen ke 5.186,45 pada Selasa, 22 Desember 2026, terseret saham bank dan tambang. Rupiah spot melemah 0,24 persen ke Rp18.446 per dolar AS dan sempat menyentuh level terendah 52 pekan di Rp18.453.",
+    kategori: "Bisnis",
+    sumber: "IDNFinancials",
+    tanggal: "23 Des 2026",
+    urlSumber:
+      "https://www.idnfinancials.com/id/news/73619/rupiah-melemah-ke-rp18-446-ihsg-terseret-saham-bank-hingga-tambang",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jakarta_skyline_at_dusk_from_Central_Jakarta%2C_Indonesia.jpg/960px-Jakarta_skyline_at_dusk_from_Central_Jakarta%2C_Indonesia.jpg",
+    kreditGambar: "Secretdriver via Wikimedia Commons",
+    isi: [
+      "Hari perdagangan kedua pekan Natal ditutup di zona merah, meski pelemahannya tipis. Indeks Harga Saham Gabungan (IHSG) turun 0,10 persen atau 5,38 poin ke level 5.186,45 pada perdagangan Selasa, 22 Desember 2026, setelah bergerak pada rentang 5.148,06 sampai 5.198,16. Nilai transaksi di seluruh pasar mencapai Rp8,6 triliun dengan volume 19,33 miliar lembar saham, menurut data Bursa Efek Indonesia (BEI).",
+      "Tekanan terbesar datang dari saham perbankan dan tambang. PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) turun 1 persen ke Rp2.970 dan memangkas 5,35 poin indeks. PT Amman Mineral Internasional Tbk (AMMN) melemah 2,72 persen dan membebani 5,09 poin, sementara PT Astra International Tbk (ASII) turun 0,88 persen dan menekan 2,68 poin.",
+      "Secara sektoral, lima dari 11 indeks sektor berakhir di zona merah. Teknologi mencatat pelemahan terdalam sebesar 1,06 persen, disusul consumer cyclical 0,91 persen, perindustrian 0,72 persen, properti 0,27 persen, dan keuangan 0,15 persen. Enam sektor lain menguat, dipimpin transportasi dan logistik sebesar 0,9 persen, sehingga penurunan indeks tertahan.",
+      "Di pasar valuta asing, rupiah kembali tertekan. Mengutip data Bloomberg di pasar spot, rupiah melemah 0,24 persen atau 44 poin ke Rp18.446 per dolar AS, dari Rp18.402 pada penutupan sebelumnya, dan sempat menyentuh Rp18.453 yang merupakan level terendah dalam 52 pekan. Sejak awal 2026, rupiah telah terdepresiasi 10,59 persen terhadap dolar AS. Angka spot ini berbeda basis dengan kurs referensi JISDOR Bank Indonesia, jadi keduanya tidak bisa dicampur dalam satu perbandingan.",
+      "Dari kawasan, lima dari delapan indeks saham emerging market Asia Pasifik berakhir menghijau, dipimpin PCOMP Filipina yang naik 1,22 persen dan FBMKLCI Malaysia 1,1 persen. Sebaliknya KOSPI Korea Selatan turun 2,21 persen dan TWSE Taiwan merosot 2,16 persen. Rabu, 23 Desember 2026, menjadi hari perdagangan terakhir pekan ini sebelum BEI libur Natal pada 24 dan 25 Desember, sehingga likuiditas yang menipis membuat pergerakan harga terasa lebih besar daripada biasanya.",
+    ],
+  },
+  {
+    slug: "anggota-dpr-desak-uu-ai-data-366-miliar-kunjungan-platform-asing",
+    judul: "Anggota DPR Desak UU AI, Data Indonesia Mengalir ke Platform Asing Tanpa Payung Undang-Undang",
+    dek: "Anggota Komisi I DPR Abraham Sridjaja mendesak undang-undang khusus kecerdasan artifisial segera dibuat. Sepanjang 2025 tercatat sekitar 3,66 miliar kunjungan dari Indonesia ke situs AI, terbanyak di Asia Tenggara, sementara dua rancangan Perpres AI masih berstatus rancangan.",
+    kategori: "AI",
+    sumber: "Jakarta365",
+    tanggal: "23 Des 2026",
+    urlSumber:
+      "https://jakarta365.net/nasional/4775591/anggota-dpr-dorong-pembentukan-uu-ai-soroti-data-yang-bocor-ke-platform-asing",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/DPR-MPR_building_complex.jpg/960px-DPR-MPR_building_complex.jpg",
+    kreditGambar: "Puspita Nasution via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Indonesia dinilai tertinggal dalam aturan kecerdasan artifisial (AI). Anggota Komisi I DPR RI Abraham Sridjaja mendesak agar undang-undang khusus yang mengatur AI segera dibuat, menyusul masifnya aliran data nasional ke platform asing tanpa payung hukum setingkat undang-undang. Keterangan itu ia sampaikan secara tertulis pada Selasa, 22 Desember 2026.",
+      "Menurut Abraham, negara lain sudah lebih dulu memiliki dasar hukum. Uni Eropa memberlakukan AI Act sejak 2024, disusul Korea Selatan pada 22 Januari 2026 dan Vietnam pada 1 Maret 2026, sementara Jepang memilih undang-undang yang mendorong inovasi tanpa sanksi. Indonesia, sebaliknya, masih mengandalkan dua rancangan Peraturan Presiden mengenai peta jalan dan etika AI yang dijanjikan terbit pada awal 2026, tetapi hingga pertengahan Desember masih berstatus rancangan.",
+      "Ia juga menilai regulasi setingkat Perpres belum cukup memadai, karena sanksi pidana hanya dapat dimuat dalam undang-undang atau peraturan daerah. Padahal Indonesia tercatat sebagai salah satu pemasok data terbesar bagi platform AI asing: sepanjang 2025 ada sekitar 3,66 miliar kunjungan dari Indonesia ke situs AI, terbanyak di Asia Tenggara dan peringkat keenam di dunia, serta masuk sepuluh besar pengguna mingguan ChatGPT versi OpenAI.",
+      "Penggunaan AI di lembaga negara ikut disorot. Merujuk survei yang diulas analis Lembaga Administrasi Negara (LAN), sebanyak 85,3 persen dari 2.380 responden pernah menggunakan AI, dan 61,1 persen di antaranya memakainya setiap minggu atau setiap hari. Pada Oktober 2026, Badan Kepegawaian Negara (BKN) sampai mengingatkan aparatur sipil negara agar tidak sembarangan mengunggah dokumen rahasia, kata sandi, dan data pribadi ke AI publik. Imbauan itu, kata Abraham, baik tetapi bukan hukum.",
+      "Abraham mendorong lima langkah strategis: percepatan penerbitan dua Perpres AI dan pembentukan lembaga pelindungan data pribadi, pembahasan Rancangan Undang-Undang AI berbasis risiko, pelarangan pengunggahan data rahasia ke AI publik oleh kementerian dan lembaga, audit penggunaan AI di instansi pemerintah, serta penyediaan AI yang aman disertai pelatihan bagi aparatur negara. Ia menegaskan regulasi bukan untuk mematikan inovasi, melainkan memastikan inovasi bekerja bagi rakyat Indonesia tanpa menyerahkan kedaulatan data tanpa sadar.",
+    ],
+  },
+  {
+    slug: "ion-mulai-pilot-perdagangan-digital-terbuka-target-100-ribu-transaksi-umkm",
+    judul: "ION Mulai Pilot Perdagangan Digital Terbuka, Bidik 100 Ribu Transaksi dan 30 Juta UMKM",
+    dek: "PT Indonesia Open Network memulai fase pilot ekosistem perdagangan digital terbuka pada Selasa, 22 Desember 2026, setelah enam bulan pengembangan. Targetnya lebih dari 100.000 transaksi pada tahun pertama, dengan potensi sekitar 30 juta UMKM penjual yang bisa bergabung.",
+    kategori: "Ekonomi Digital",
+    sumber: "Bloomberg Technoz",
+    tanggal: "23 Des 2026",
+    urlSumber:
+      "https://www.bloombergtechnoz.com/detail-news/131430/ion-bidik-100-ribu-transaksi-tahun-perdana-target-30-juta-umkm",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pasar_Tradisional.jpg/960px-Pasar_Tradisional.jpg",
+    kreditGambar: "Agustinusraharjo via Wikimedia Commons",
+    isi: [
+      "Ekosistem perdagangan digital terbuka Indonesia mulai diuji di lapangan. PT Indonesia Open Network (ION) memasuki fase pilot pada Selasa, 22 Desember 2026, setelah enam bulan pengembangan dari sisi kelembagaan, teknologi, hingga kemitraan. Perusahaan menargetkan lebih dari 100.000 transaksi pada tahun pertama implementasi.",
+      "Presiden Direktur PT Indonesia Open Network Bayu Prawira Hie mengatakan calon pembeli dikumpulkan dari Asosiasi Pengusaha Indonesia (Apindo), Kementerian UMKM, dan berbagai pihak lain. Secara total, calon penjual UMKM yang potensial bergabung ke ION diperkirakan sekitar 30 juta. Angka itu adalah potensi, bukan jumlah yang sudah terdaftar, sehingga pekerjaan terbesarnya ada pada proses pendaftaran dan pendampingan penjual.",
+      "Model yang dibangun ION berbeda dari marketplace tunggal. ION mengembangkan infrastruktur perdagangan digital terbuka yang menghubungkan berbagai platform, mulai dari perbankan dan operator telekomunikasi hingga jaringan ritel, agar pelaku usaha mikro, kecil, dan menengah (UMKM) dapat menjangkau konsumen melalui berbagai ekosistem digital tanpa harus membuka toko di setiap aplikasi satu per satu.",
+      "Pada tahap awal, ApindoMart menjadi salah satu platform pertama yang beroperasi di atas infrastruktur ION dan transaksi melalui jaringan tersebut sudah dapat dilakukan. Integrasi dengan aplikasi perbankan ditargetkan mulai berjalan pada Januari 2027, dan mitra telekomunikasi serta ritel akan menyusul secara bertahap. Peluncuran pilot ini berlangsung di kantor Apindo, Gedung Permata Kuningan, Jakarta.",
+      "Bagi UMKM, janji utamanya adalah akses pasar yang lebih luas dengan beban komisi yang lebih ringan dibanding berjualan di satu platform tertutup. Namun target 100.000 transaksi tahun pertama tetap harus dibuktikan, karena nilai jaringan terbuka bergantung pada berapa banyak aplikasi pembeli dan penjual yang benar-benar terhubung dan aktif bertransaksi, bukan hanya menandatangani kemitraan.",
+    ],
+  },
   {
     slug: "ihsg-datar-519183-rating-bbb-bertahan-rupiah-rp18402-jelang-natal",
     judul: "IHSG Datar di 5.191,83 Jelang Natal, Rating BBB+ Bertahan dan Rupiah Rp18.402",
