@@ -9,7 +9,7 @@ export type Lang = "id" | "en";
 
 export const ui = {
   id: {
-    tagline: "Berita Bisnis & Teknologi",
+    tagline: "Kabar Pilihan, Tanpa Kebisingan",
     edition: "Edisi Harian · No. 1",
     nav: {
       home: "Beranda",
@@ -64,11 +64,11 @@ export const ui = {
       contactTitle: "Kontak Redaksi",
       contactText:
         "Kritik, saran, hak jawab, dan kiriman berita dapat disampaikan langsung kepada Redaksi Benedictech:",
-      copyright: "© 2026 Benedictech · Berita Bisnis & Teknologi",
+      copyright: "© 2026 Benedictech · Kabar Pilihan, Tanpa Kebisingan",
     },
   },
   en: {
-    tagline: "Business & Technology News",
+    tagline: "Selected News, Without Noise",
     edition: "Daily Edition · No. 1",
     nav: {
       home: "Home",
@@ -123,7 +123,7 @@ export const ui = {
       contactTitle: "Contact the Newsroom",
       contactText:
         "Feedback, right of reply, and news tips may be sent directly to the Benedictech Newsroom:",
-      copyright: "© 2026 Benedictech · Business & Technology News",
+      copyright: "© 2026 Benedictech · Selected News, Without Noise",
     },
   },
 } as const;
