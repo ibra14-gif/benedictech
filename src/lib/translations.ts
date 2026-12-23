@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "mendag-terbitkan-tiga-permendag-ekspor-sda-satu-pintu-dsi-1-januari-2027": {
+    "judul": "Trade Minister Issues Three Natural Resource Export Rules, Single Gate via DSI Starts Jan. 1, 2027",
+    "dek": "Trade Minister Budi Santoso has issued three ministerial regulations covering coal, palm oil, and ferroalloy exports. From Jan. 1, 2027, PT Danantara Sumber Daya Indonesia will validate every export declaration for the three commodities.",
+    "isi": [
+        "Exports of three strategic natural resource commodities enter a new phase at the start of 2027. Trade Minister Budi Santoso has issued three Trade Minister Regulations (Permendag) governing exports of coal, palm oil, and ferroalloys, ahead of a single-gate export mechanism through PT Danantara Sumber Daya Indonesia (DSI) taking effect on Jan. 1, 2027.",
+        "The three rules are Permendag No. 36 of 2026 for coal, Permendag No. 37 of 2026 for palm oil, and Permendag No. 38 of 2026 for ferroalloys. Their issuance addresses the end of the previous transitional provisions on Dec. 31, 2026, and follows Government Regulation No. 45 of 2026, an amendment to PP No. 24 of 2026 on the governance of strategic natural resource commodity exports. The aim is tighter oversight and curbing under-invoicing, transfer pricing, and the flight of export proceeds.",
+        "Budi said the regulatory transition adds no new types of licensing documents for the three commodities. During the transition, export activity continues as usual, and preparations for additional requirements, including the readiness of surveyors and related institutions, have so far met no obstacles, Budi said in a statement on Tuesday, Dec. 22, 2026.",
+        "The document framework for each commodity is also retained. Coal businesses still hold Registered Exporter (ET) status and a Surveyor Report (LS). Palm oil shipments still require an Export Approval (PE) and an LS, with PE issuance based on Export Rights from the Domestic Market Obligation (DMO). Ferroalloy exporters still attach an LS according to tariff heading or HS code. Budi also gave certainty on trading rights between periods: 2026 Export Rights do not expire and can be carried over for use in 2027.",
+        "From Jan. 1, 2027, PT DSI acts as the sole intermediary validating every Export Declaration (PEB) submission and monitoring export flows through the National Data Intelligence (NADI) portal. Its checks cover sales contracts, export documents, cargo documents, and commercial documents, before files are forwarded to the CEISA customs system. DSI, however, is not a party to sales contracts and does not own the commodities. Negotiations remain between exporters and buyers, and exporters remain responsible for all customs obligations.",
+    ]
+  },
+  "kip-kuliah-2027-target-220-ribu-mahasiswa-prioritas-desil-1-4": {
+    "judul": "KIP Kuliah 2027 Targets 220,000 New Students, Prioritizing Decile 1 to 4 Families",
+    "dek": "The government aims for the 2027 Kartu Indonesia Pintar Kuliah program to reach 220,000 new students, up 10,000 from the 2026 target. Priority goes to Decile 1 to Decile 4 families in the DTSEN database, while Decile 5 applicants still have a chance through special consideration.",
+    "isi": [
+        "The government aims for Kartu Indonesia Pintar Kuliah (KIP Kuliah) assistance in 2027 to reach 220,000 new students across Indonesia. The policy from the Ministry of Higher Education, Science, and Technology (Kemdiktisaintek), introduced in Jakarta on Dec. 15, 2026, prioritizes families in Decile 1 to Decile 4 of the National Single Social and Economic Data (DTSEN). The 2027 recipient target is 10,000 students higher than the 2026 target.",
+        "The priority mainly targets holders of the secondary education Program Indonesia Pintar (PIP) whose families are recorded in DTSEN. Prospective students from Decile 5, outside the main priority group, still have a chance through a special consideration mechanism. One category covers families whose combined gross parental or guardian income does not exceed the Provincial Minimum Wage (UMP), alongside prospective students from social care homes or orphanages. Special-track applications still require supporting documents, an economic condition check, and verification and validation by the university. A certificate of inability to pay alone does not automatically make someone a recipient.",
+        "General registration requirements still apply to graduates of senior high school, vocational school, or equivalent in 2027, 2026, and 2025. Applicants must show good academic potential and be accepted at a public or private university. Education assistance is adjusted to study program accreditation: up to Rp2.4 million per semester for C or Good accreditation, Rp4 million for B or Very Good, and Rp8 million for A, Excellent, or international. For medical study programs, assistance can reach Rp12 million per semester. Recipients also receive living cost assistance of Rp800,000 to Rp1,400,000 per month based on five university region clusters.",
+        "Registration is done online through the official Kemdiktisaintek KIP Kuliah page once the portal opens. Applicants need to prepare their National Identity Number (NIK), National Student Identity Number (NISN), National School Principal Number (NPSN), and an active email address. After creating an account, prospective students complete their identity and family economic condition documents, then choose the SNBP, SNBT, or independent selection track. Data must be finalized so it synchronizes with the National Selection for New Student Admissions (SNPMB) system.",
+        "Prospective students who feel their Decile 5 status does not reflect their family's economic condition can request a data update through the Statistics Indonesia (BPS) DTSEN service, and Kemdiktisaintek directs grade 12 students to check their NIK and population documents before applying for a correction. Eligibility for the SNBP and SNBT tracks uses the latest DTSEN data when selection results are announced. Universities check and validate prospective recipients' economic conditions after admission selection, then propose names through SIM KIP Kuliah for Kemdiktisaintek review. Registration and passing admission selection do not automatically guarantee assistance, and recipients must maintain active student status and meet academic requirements during the normal study period.",
+    ]
+  },
+  "banda-aceh-academy-garuda-spark-diluncurkan-target-100-startup-lima-tahun": {
+    "judul": "Banda Aceh Academy and Garuda Spark Launched, Targeting 100 Startups in Five Years",
+    "dek": "The Banda Aceh city government and the Communication and Digital Ministry launched Banda Aceh Academy and the Garuda Spark Innovation Hub on Wednesday, Dec. 23, 2026. Mayor Illiza Sa'aduddin Djamal targets 100 new startups within five years.",
+    "isi": [
+        "The Banda Aceh city government, together with the Ministry of Communication and Digital Affairs (Komdigi), officially launched a creativity center and digital talent ecosystem called Banda Aceh Academy (BAA) and the Garuda Spark Innovation Hub (GSIH) on Wednesday, Dec. 23, 2026. The inauguration at the Banda Aceh Academy building was attended by Deputy Communication and Digital Minister Nezar Patria and Banda Aceh Mayor Illiza Sa'aduddin Djamal.",
+        "Nezar said BAA and Garuda Spark are designed to complement each other in producing digital talent while strengthening Aceh's startup ecosystem. Banda Aceh was chosen among the first 10 cities in the Garuda Spark program, out of a target of 20 cities by 2029, because of its strong human resources and demographic bonus. Banda Aceh's Human Development Index ranks among Indonesia's five largest, especially in education, and Gen Z and Gen Alpha make up 48 percent of its population, above the national average of around 41 percent, Nezar said.",
+        "The division of roles is clear. Garuda Spark focuses on basic skills, knowledge, and networking access, through to connecting startup founders with investors. Banda Aceh Academy provides advanced training and intensive coaching so those skills can truly be practiced in the world of work and business. Garuda Spark and BAA will build the axis of Aceh's future talent development, Nezar said.",
+        "At the same event, Illiza targeted BAA to give birth to 100 new startups within the next five years. Because Banda Aceh does not rely on natural resources, improving human quality, creativity, and innovation is the main driver of the city's economy, she said.",
+        "The BAA building is equipped with eight modern facilities supported by Komdigi, including a Startup Garage, AI Lab, GovTech Lab, and coworking space. The facilities are open not only to residents of the provincial capital, but also to people from all regencies and cities in Aceh. BAA is preparing six training tracks tailored to real industry needs and leading local sectors, such as the coffee shop ecosystem and the essential oil based perfume industry. Through this link and match scheme between training and business, the program is expected to reduce unemployment and expand jobs in Aceh.",
+    ]
+  },
   "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan": {
     "judul": "IHSG Falls 0.10 Percent to 5,186.45, Rupiah at Rp18,446 After Touching a 52-Week Low",
     "dek": "The IHSG closed slightly weaker, down 0.10 percent to 5,186.45 on Tuesday, Dec. 22, 2026, dragged by bank and mining stocks. The rupiah spot weakened 0.24 percent to Rp18,446 per US dollar and briefly touched a 52-week low of Rp18,453.",
@@ -1068,6 +1101,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "mendag-terbitkan-tiga-permendag-ekspor-sda-satu-pintu-dsi-1-januari-2027": {
+    "judul": "Natural Resource Exports via DSI",
+    "ringkasan": "Trade Minister Budi Santoso issued Permendag 36, 37, and 38 of 2026 for coal, palm oil, and ferroalloy exports. From Jan. 1, 2027, PT Danantara Sumber Daya Indonesia validates every export declaration for the three commodities through the NADI portal.",
+    "kenapaPenting": "The rules follow PP 45 of 2026 to curb under-invoicing, transfer pricing, and export proceeds flight. Licensing documents do not increase, 2026 Export Rights do not expire, and DSI is not a party to sales contracts."
+  },
+  "kip-kuliah-2027-target-220-ribu-mahasiswa-prioritas-desil-1-4": {
+    "judul": "KIP Kuliah 2027 Adds 10,000 Seats",
+    "ringkasan": "The government targets KIP Kuliah 2027 to reach 220,000 new students, up 10,000 from the 2026 target, prioritizing Decile 1 to 4 families in DTSEN. Decile 5 applicants still have a chance through special consideration, including family income not exceeding the provincial minimum wage.",
+    "kenapaPenting": "Education assistance reaches Rp8 million per semester for A accreditation and Rp12 million for medicine, plus living costs of Rp800,000 to Rp1,400,000 per month. Graduates from 2025 to 2027 can apply, but passing admission does not automatically guarantee assistance."
+  },
+  "banda-aceh-academy-garuda-spark-diluncurkan-target-100-startup-lima-tahun": {
+    "judul": "Banda Aceh Targets 100 Startups",
+    "ringkasan": "Banda Aceh Academy and the Garuda Spark Innovation Hub launched on Wednesday, targeting 100 new startups within five years. Banda Aceh is among the first 10 Garuda Spark cities out of a target of 20 by 2029, backed by a 48 percent Gen Z and Gen Alpha share.",
+    "kenapaPenting": "Garuda Spark opens basic skills, networking, and investor access, while BAA provides advanced training and intensive coaching. Its facilities include a Startup Garage, AI Lab, and GovTech Lab, open to all of Aceh."
+  },
   "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan": {
     "judul": "Rupiah at a 52-Week Low",
     "ringkasan": "The IHSG fell 0.10 percent to 5,186.45 on Tuesday, dragged by BBRI cutting 5.35 points and AMMN 5.09 points. The rupiah spot weakened 0.24 percent to Rp18,446 per US dollar and briefly touched Rp18,453, a 52-week low.",

@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Rabu, 23 Desember 2026";
+export const SEED_DATE = "Kamis, 24 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "mendag-terbitkan-tiga-permendag-ekspor-sda-satu-pintu-dsi-1-januari-2027",
+    judul: "Mendag Terbitkan Tiga Aturan Ekspor SDA, Satu Pintu Lewat DSI Mulai 1 Januari 2027",
+    dek: "Menteri Perdagangan Budi Santoso menerbitkan tiga Peraturan Menteri Perdagangan untuk ekspor batu bara, kelapa sawit, dan paduan besi. Mulai 1 Januari 2027, PT Danantara Sumber Daya Indonesia memvalidasi setiap Pemberitahuan Ekspor Barang ketiga komoditas itu.",
+    kategori: "Regulasi",
+    sumber: "Fortune Indonesia",
+    tanggal: "24 Des 2026",
+    urlSumber:
+      "https://www.fortuneidn.com/news/mendag-terbitkan-3-aturan-baru-jelang-ekspor-sda-satu-pintu-lewat-dsi-00-my5jv-f2mqdf/amp",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kapal_Tongkang_Batubara_melintas_Sungai_Mahakam.jpg/960px-Kapal_Tongkang_Batubara_melintas_Sungai_Mahakam.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210629143018",
+    kreditGambar: "Herusutimbul via Wikimedia Commons",
+    isi: [
+      "Ekspor tiga komoditas sumber daya alam strategis memasuki babak baru pada awal 2027. Menteri Perdagangan Budi Santoso menerbitkan tiga Peraturan Menteri Perdagangan (Permendag) yang mengatur ekspor batu bara, kelapa sawit, dan paduan besi, menjelang berlakunya mekanisme ekspor satu pintu melalui PT Danantara Sumber Daya Indonesia (DSI) pada 1 Januari 2027.",
+      "Ketiga aturan itu adalah Permendag Nomor 36 Tahun 2026 untuk batu bara, Permendag Nomor 37 Tahun 2026 untuk kelapa sawit, dan Permendag Nomor 38 Tahun 2026 untuk paduan besi. Penerbitannya menyasar berakhirnya masa transisi ketentuan terdahulu pada 31 Desember 2026, dan menindaklanjuti Peraturan Pemerintah Nomor 45 Tahun 2026, perubahan atas PP Nomor 24 Tahun 2026 tentang Tata Kelola Ekspor Komoditas SDA Strategis. Tujuannya memperketat pengawasan serta menekan praktik under-invoicing, transfer pricing, dan pelarian devisa hasil ekspor.",
+      "Budi menyatakan peralihan regulasi tidak menambah jenis dokumen perizinan bagi ketiga komoditas. Pada masa transisi, kegiatan ekspor tetap berjalan seperti biasa, dan persiapan terkait tambahan persyaratan, termasuk kesiapan surveyor atau lembaga terkait, sejauh ini tidak menemui kendala, kata Budi dalam keterangannya pada Selasa, 22 Desember 2026.",
+      "Kerangka dokumen per komoditas juga dipertahankan. Pelaku usaha batu bara tetap memegang Eksportir Terdaftar (ET) dan Laporan Surveyor (LS). Pengiriman kelapa sawit tetap mensyaratkan Persetujuan Ekspor (PE) dan LS, dengan penerbitan PE berbasis Hak Ekspor dari kewajiban pasar domestik atau Domestic Market Obligation (DMO). Eksportir paduan besi tetap melampirkan LS sesuai pos tarif atau kode HS. Budi juga memberi kepastian soal peralihan hak dagang antarperiode: Hak Ekspor 2026 tidak hangus dan dapat dialihkan untuk dimanfaatkan pada 2027.",
+      "Mulai 1 Januari 2027, PT DSI bertindak sebagai perantara tunggal untuk memvalidasi setiap pengajuan Pemberitahuan Ekspor Barang (PEB) dan mengawasi arus ekspor melalui portal National Data Intelligence (NADI). Cakupan pemeriksaannya meliputi kontrak penjualan, dokumen ekspor, dokumen kargo, dan dokumen komersial, sebelum berkas diteruskan ke sistem kepabeanan CEISA. Namun DSI bukan pihak dalam kontrak penjualan dan bukan pemilik komoditas. Negosiasi tetap berlangsung antara eksportir dan pembeli, dan eksportir tetap bertanggung jawab atas seluruh kewajiban kepabeanan.",
+    ],
+  },
+  {
+    slug: "kip-kuliah-2027-target-220-ribu-mahasiswa-prioritas-desil-1-4",
+    judul: "KIP Kuliah 2027 Targetkan 220.000 Mahasiswa Baru, Prioritas Keluarga Desil 1 sampai 4",
+    dek: "Pemerintah menargetkan Kartu Indonesia Pintar Kuliah 2027 menjangkau 220.000 mahasiswa baru, naik 10.000 dari target 2026. Prioritasnya keluarga Desil 1 sampai Desil 4 dalam DTSEN, sementara Desil 5 masih berpeluang lewat pertimbangan khusus.",
+    kategori: "Pendidikan",
+    sumber: "ABC News",
+    tanggal: "24 Des 2026",
+    urlSumber:
+      "https://www.abcnews.co.id/kip-kuliah-2027-prioritas-desil",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Faculty_of_Economics_and_Business_-_University_of_Indonesia.jpg/960px-Faculty_of_Economics_and_Business_-_University_of_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170427164800",
+    kreditGambar: "Rantemario via Wikimedia Commons",
+    isi: [
+      "Pemerintah menargetkan bantuan Kartu Indonesia Pintar Kuliah (KIP Kuliah) 2027 menjangkau 220.000 mahasiswa baru di seluruh Indonesia. Kebijakan Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek) yang diperkenalkan di Jakarta pada 15 Desember 2026 itu memprioritaskan keluarga Desil 1 hingga Desil 4 dalam Data Tunggal Sosial dan Ekonomi Nasional (DTSEN). Target penerima tahun 2027 meningkat 10.000 mahasiswa dibandingkan target 2026.",
+      "Prioritas tersebut terutama menyasar pemegang Program Indonesia Pintar (PIP) Pendidikan Menengah yang keluarganya tercatat dalam DTSEN. Calon mahasiswa dari Desil 5, yang berada di luar kelompok prioritas utama, masih mempunyai peluang melalui mekanisme pertimbangan khusus. Salah satu kategorinya adalah keluarga dengan pendapatan kotor gabungan orang tua atau wali tidak melebihi Upah Minimum Provinsi (UMP), selain calon mahasiswa dari panti sosial atau panti asuhan. Pengajuan jalur khusus tetap memerlukan dokumen pendukung, pemeriksaan kondisi ekonomi, serta verifikasi dan validasi oleh perguruan tinggi. Surat keterangan tidak mampu saja tidak otomatis menjadikan seseorang penerima bantuan.",
+      "Ketentuan umum pendaftaran tetap berlaku bagi lulusan SMA, SMK, atau sederajat tahun 2027, 2026, dan 2025. Pendaftar harus memiliki potensi akademik baik serta diterima di perguruan tinggi negeri maupun swasta. Besaran bantuan pendidikan disesuaikan dengan akreditasi program studi: maksimal Rp2,4 juta per semester untuk akreditasi C atau Baik, Rp4 juta untuk B atau Baik Sekali, dan Rp8 juta untuk A, Unggul, atau internasional. Khusus program studi kedokteran, bantuan dapat mencapai Rp12 juta per semester. Penerima juga memperoleh bantuan biaya hidup antara Rp800.000 hingga Rp1.400.000 per bulan berdasarkan lima klaster wilayah perguruan tinggi.",
+      "Pendaftaran dilakukan secara daring melalui laman resmi KIP Kuliah Kemdiktisaintek setelah portal dibuka. Pendaftar perlu menyiapkan Nomor Induk Kependudukan (NIK), Nomor Induk Siswa Nasional (NISN), Nomor Pokok Sekolah Nasional (NPSN), dan alamat email aktif. Setelah membuat akun, calon mahasiswa melengkapi identitas dan dokumen kondisi ekonomi keluarga, lalu memilih jalur seleksi SNBP, SNBT, atau seleksi mandiri. Data harus difinalisasi agar tersinkronisasi dengan sistem Seleksi Nasional Penerimaan Mahasiswa Baru (SNPMB).",
+      "Calon mahasiswa yang merasa status Desil 5 tidak mencerminkan keadaan ekonomi keluarganya dapat mengajukan pembaruan data melalui layanan DTSEN Badan Pusat Statistik (BPS), dan Kemdiktisaintek mengarahkan siswa kelas 12 memeriksa kesesuaian NIK dan dokumen kependudukan sebelum mengajukan perbaikan. Penentuan kelayakan jalur SNBP dan SNBT menggunakan data DTSEN terbaru ketika hasil seleksi diumumkan. Perguruan tinggi memeriksa dan memvalidasi kondisi ekonomi calon penerima setelah seleksi masuk, lalu mengusulkan nama melalui SIM KIP Kuliah untuk diperiksa Kemdiktisaintek. Pendaftaran maupun kelulusan seleksi masuk tidak otomatis menjamin bantuan, dan penerima wajib mempertahankan status aktif kuliah serta memenuhi ketentuan akademik selama masa studi normal.",
+    ],
+  },
+  {
+    slug: "banda-aceh-academy-garuda-spark-diluncurkan-target-100-startup-lima-tahun",
+    judul: "Banda Aceh Academy dan Garuda Spark Diluncurkan, Target 100 Usaha Rintisan dalam Lima Tahun",
+    dek: "Pemerintah Kota Banda Aceh bersama Komdigi meluncurkan Banda Aceh Academy dan Garuda Spark Innovation Hub pada Rabu, 23 Desember 2026. Wali Kota Illiza Sa'aduddin Djamal menargetkan 100 usaha rintisan baru lahir dalam lima tahun.",
+    kategori: "Startup",
+    sumber: "Infoaceh.net",
+    tanggal: "24 Des 2026",
+    urlSumber:
+      "https://www.infoaceh.net/2026/12/23/wamen-komdigi-dan-wali-kota-illiza-resmikan-banda-aceh-academy-dan-garuda-spark-innovation-hub/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Meuseujid_Raya_Baiturrahman%2C_Aceh.jpg/960px-Meuseujid_Raya_Baiturrahman%2C_Aceh.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130402025640",
+    kreditGambar: "Si Gam via Wikimedia Commons",
+    isi: [
+      "Pemerintah Kota Banda Aceh bersama Kementerian Komunikasi dan Digital (Komdigi) resmi meluncurkan pusat kreativitas dan ekosistem talenta digital bernama Banda Aceh Academy (BAA) serta Garuda Spark Innovation Hub (GSIH) pada Rabu, 23 Desember 2026. Peresmian di Gedung Banda Aceh Academy dihadiri Wakil Menteri Komdigi Nezar Patria dan Wali Kota Banda Aceh Illiza Sa'aduddin Djamal.",
+      "Nezar menyampaikan kehadiran BAA dan Garuda Spark dirancang saling melengkapi untuk mencetak talenta digital sekaligus memperkuat ekosistem startup di Aceh. Banda Aceh dipilih masuk dalam 10 kota pertama program Garuda Spark dari total target 20 kota hingga 2029, karena memiliki modal sumber daya manusia dan bonus demografi yang kuat. Indeks Pembangunan Manusia di Banda Aceh masuk lima terbesar di Indonesia, terutama soal pendidikan, dan porsi Gen Z serta Gen Alpha mencapai 48 persen, di atas rata-rata nasional sekitar 41 persen, kata Nezar.",
+      "Pembagian perannya dibuat jelas. Garuda Spark berfokus membantu peningkatan keterampilan dasar, pengetahuan, dan akses jejaring, hingga mempertemukan pelaku usaha rintisan dengan investor. Banda Aceh Academy berperan melakukan pelatihan lanjutan dan pendampingan intensif agar keterampilan itu benar-benar dapat dipraktikkan di dunia kerja maupun dunia usaha. Garuda Spark dan BAA akan membangun poros pembangunan talenta Aceh masa depan, kata Nezar.",
+      "Di tempat yang sama, Illiza menargetkan BAA dapat melahirkan 100 usaha rintisan baru dalam kurun waktu lima tahun mendatang. Karena Banda Aceh tidak bertumpu pada sumber daya alam, peningkatan kualitas manusia, kreativitas, dan inovasi menjadi tumpuan utama penggerak ekonomi kota, ujarnya.",
+      "Gedung BAA dilengkapi delapan fasilitas modern dukungan Komdigi, antara lain Startup Garage, AI Lab, GovTech Lab, dan ruang kerja bersama. Fasilitas ini terbuka tidak hanya bagi warga ibu kota provinsi, melainkan juga masyarakat dari seluruh kabupaten dan kota di Aceh. BAA menyiapkan enam jalur pelatihan yang disesuaikan dengan kebutuhan riil industri dan sektor unggulan lokal, seperti ekosistem kedai kopi dan industri parfum berbasis minyak atsiri. Melalui skema keterhubungan antara pelatihan dan dunia usaha, program ini diharapkan menekan angka pengangguran serta memperluas lapangan kerja di Aceh.",
+    ],
+  },
   {
     slug: "ihsg-turun-010-persen-518645-rupiah-rp18446-terendah-52-pekan",
     judul: "IHSG Turun 0,10 Persen ke 5.186,45, Rupiah Rp18.446 dan Sempat Terendah 52 Pekan",
