@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Kamis, 24 Desember 2026";
+export const SEED_DATE = "Jumat, 25 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "ojk-pojk-24-2026-laporan-keuangan-kripto-denda-rp25-miliar",
+    judul: "OJK Perketat Laporan Keuangan Kripto, Manipulasi Penyelenggara Berizin Didenda hingga Rp25 Miliar",
+    dek: "Otoritas Jasa Keuangan menerbitkan POJK Nomor 24 Tahun 2026 tentang integritas pelaporan keuangan penyelenggara aset kripto dan aset keuangan digital. Denda administratifnya mencapai Rp25 miliar per pelanggaran bagi penyelenggara berizin, tetapi baru dikenakan mulai 2 Desember 2028.",
+    kategori: "Regulasi",
+    sumber: "OJK",
+    tanggal: "25 Des 2026",
+    urlSumber:
+      "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-24-Tahun-2026-Integritas-Pelaporan-Keuangan-Penyelenggara-IAKD.aspx",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Bitcoin_%2837329793364%29.jpg/960px-Bitcoin_%2837329793364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250111162044",
+    kreditGambar: "Tim Reckmann via Wikimedia Commons",
+    isi: [
+      "Otoritas Jasa Keuangan (OJK) memperkuat tata kelola dan transparansi industri Inovasi Teknologi Sektor Keuangan, Aset Keuangan Digital dan Aset Kripto (IAKD) melalui Peraturan OJK (POJK) Nomor 24 Tahun 2026 tentang Integritas Pelaporan Keuangan Penyelenggara IAKD. Aturan yang diumumkan di Jakarta pada 21 Desember 2026 itu mewajibkan penyelenggara menerapkan proses pelaporan keuangan yang berintegritas dan didukung pengendalian internal yang memadai, agar informasi dan laporan keuangan yang disajikan benar, akurat, dan transparan.",
+      "Kebutuhan aturan ini datang seiring membesarnya industri. Hingga November 2026, terdapat enam penyelenggara Inovasi Teknologi Sektor Keuangan (ITSK) dan 34 penyelenggara Aset Keuangan Digital yang telah memperoleh izin dari OJK. Perkembangan itu disertai model bisnis yang semakin kompleks, produk yang beragam, dan karakteristik risiko yang berbeda, sehingga OJK menilai penguatan tata kelola, pengendalian internal, dan akuntabilitas pelaporan keuangan menjadi perlu.",
+      "POJK ini berlaku bagi penyelenggara ITSK, Lembaga Jasa Keuangan (LJK) Aset Kripto, LJK Aset Keuangan Digital selain aset kripto, serta pihak lain yang ditetapkan OJK sebagai penyelenggara IAKD. Penyelenggara wajib menyusun kebijakan dan prosedur pengendalian internal yang paling sedikit memuat larangan aktivitas yang membuat laporan tidak mencerminkan kondisi sebenarnya, prosedur pencatatan dan pemeliharaan catatan transaksi, otorisasi transaksi oleh pihak berwenang, serta pencegahan dan deteksi dini transaksi tidak sah. Penyelenggara berizin wajib membentuk fungsi khusus pencegahan kecurangan atau manipulasi, yang dapat dirangkap fungsi manajemen risiko atau kepatuhan, sedangkan penyelenggara terdaftar wajib menunjuk pejabat atau pegawai yang bertanggung jawab.",
+      "Tanggung jawab organ perusahaan juga dipertegas. Direksi bertanggung jawab atas penyusunan dan penyajian laporan keuangan sesuai standar akuntansi serta penerapan pengendalian internal, termasuk menyampaikan Laporan Pengendalian Internal bersamaan dengan laporan keuangan tahunan yang diaudit akuntan publik. Dewan Komisaris wajib mengawasi penerapan pengendalian internal dan kesesuaian penyusunan laporan keuangan. Direksi, Dewan Komisaris, pemegang saham pengendali (PSP), dan pegawai dilarang memanipulasi informasi keuangan dan laporan keuangan, dan pihak terafiliasi dilarang melakukan intervensi yang berpotensi menimbulkan kesalahan saji atau kelemahan signifikan.",
+      "Sanksinya berlapis. Penyelenggara dapat dikenai peringatan tertulis, denda administratif, hingga pencabutan izin usaha, sedangkan direksi, komisaris, PSP, dan pegawai dapat dikenai peringatan tertulis, pencantuman dalam daftar orang tercela di sektor keuangan, dan atau denda administratif. Besaran denda paling banyak Rp500 juta bagi penyelenggara terdaftar dan Rp25 miliar bagi penyelenggara berizin usaha untuk setiap pelanggaran, dan OJK juga berwenang memerintahkan pengembalian keuntungan hasil pelanggaran. POJK berlaku sejak diundangkan pada 2 Desember 2026, tetapi kewajiban pengendalian internal mulai dilaksanakan 2 Desember 2027 dan pengenaan denda administratif baru mulai 2 Desember 2028, memberi industri masa penyesuaian bertahap.",
+    ],
+  },
+  {
+    slug: "kuota-rollover-137-dari-290-paket-komdigi-sisa-kuota-wajib-dilindungi",
+    judul: "Kuota Rollover Baru Ada di 137 dari 290 Paket, Komdigi: Sisa Kuota Tetap Wajib Dilindungi",
+    dek: "Evaluasi Kementerian Komunikasi dan Digital atas laporan operator Oktober dan November 2026 mencatat baru 47,24 persen paket internet yang menawarkan akumulasi sisa kuota. Operator tidak wajib memakai rollover di semua paket, tetapi sisa kuota yang sudah dibayar tidak boleh hilang begitu saja.",
+    kategori: "Teknologi",
+    sumber: "Periskop.id",
+    tanggal: "25 Des 2026",
+    urlSumber:
+      "https://periskop.id/nasional/20261222/kuota-internet-hangus-komdigi-145-aduan-operator-seluler",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hand-smartphone-technology-calling.jpg/960px-Hand-smartphone-technology-calling.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150724162250",
+    kreditGambar: "Pexels via Wikimedia Commons (CC0)",
+    isi: [
+      "Perlindungan sisa kuota internet pelanggan belum berjalan merata. Berdasarkan evaluasi Kementerian Komunikasi dan Digital (Komdigi) terhadap laporan operator pada Oktober dan November 2026, sebanyak 137 dari 290 paket internet yang dilaporkan tiga perusahaan telekomunikasi telah menawarkan fitur akumulasi sisa kuota atau rollover, setara 47,24 persen. Angka itu disampaikan Direktur Strategi dan Kebijakan Infrastruktur Digital Komdigi Denny Setiawan dalam acara Ngopi Bareng Komdigi di Jakarta, Selasa, 22 Desember 2026.",
+      "Jarak antaroperator masih lebar. XLSmart mencatat proporsi paket rollover tertinggi, yakni 95 dari 101 paket internet atau 94,06 persen. Indosat Ooredoo Hutchison menyediakan fitur itu pada 23 dari 94 paket, sedangkan Telkomsel pada 19 dari 95 paket. Dengan kata lain, pelanggan dua operator terakhir jauh lebih mungkin menemukan paket tanpa akumulasi kuota, sehingga membaca ketentuan sisa kuota sebelum membeli menjadi penting.",
+      "Komdigi menegaskan pemerintah tidak mewajibkan seluruh paket internet menggunakan skema rollover. Operator diperbolehkan menawarkan mekanisme perlindungan lain selama manfaat ekonomi dari sisa kuota pelanggan tetap terjaga. Pilihan mekanismenya menurut Surat Edaran Menkomdigi Nomor 4 Tahun 2026 meliputi rollover, perpanjangan masa aktif, pengalihan manfaat menjadi layanan lain, kompensasi, dan pengembalian dana. Ketentuan itu berlaku bagi pelanggan prabayar maupun pascabayar, dan operator dilarang membebankan biaya tambahan dengan alasan perpanjangan masa aktif untuk memakai sisa kuota yang telah dibayar.",
+      "Notifikasi saja dinilai tidak cukup. Pada evaluasi awal Oktober 2026, pemerintah menemukan 156 dari 290 paket internet yang dilaporkan tiga operator belum memberikan perlindungan substantif karena masih mengandalkan pemberitahuan menjelang berakhirnya masa aktif paket. Pemberitahuan hanya mengingatkan masa berlaku, tanpa menjamin manfaat kuota yang belum digunakan, sehingga Komdigi meminta operator menyediakan mekanisme yang membuat pelanggan tetap memperoleh manfaat dari kuota yang sudah dibayar.",
+      "Pengaduan masyarakat masih masuk. Komdigi mencatat sekitar 145 tiket pengaduan hingga November 2026 terkait layanan paket data, termasuk kuota yang hangus, belum termasuk laporan langsung ke pusat bantuan operator. Pelanggan yang sisa kuotanya hilang tanpa perlindungan dapat melapor ke pusat pengaduan Komdigi di nomor 159 atau melalui SP4N-LAPOR!, dengan menyertakan nama paket, tangkapan layar bila tersedia, dan nomor tiket pengaduan dari operator. Ketentuan perlindungan ini merupakan tindak lanjut Putusan Mahkamah Konstitusi Nomor 273/PUU-XXIII/2025 yang dibacakan pada 23 Juli 2026.",
+    ],
+  },
+  {
+    slug: "beasiswa-pijak-2027-ibm-dicoding-60000-kesempatan-tutup-31-desember",
+    judul: "Beasiswa Pijak 2027 IBM dan Dicoding Buka 60.000 Kesempatan, Pendaftaran Tutup 31 Desember",
+    dek: "Program pelatihan daring gratis Pijak 2027 dari IBM SkillsBuild bersama Dicoding membuka kesempatan bagi 60.000 talenta IT Indonesia untuk belajar dasar AI, dengan peserta terpilih lanjut ke pengembangan aplikasi web berbantuan IBM Agentic Coding. Pendaftaran dibuka 12 November sampai 31 Desember 2026.",
+    kategori: "Pendidikan",
+    sumber: "Dicoding",
+    tanggal: "25 Des 2026",
+    urlSumber:
+      "https://www.dicoding.com/pijak",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Christ_University_focus_group_6.jpg/960px-Christ_University_focus_group_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180305200718",
+    kreditGambar: "NSaad (WMF) via Wikimedia Commons",
+    isi: [
+      "Beasiswa Pijak 2027 in collaboration with IBM SkillsBuild kembali dibuka untuk talenta digital Indonesia. Melanjutkan periode 2026 yang mencetak lebih dari 20.000 talenta IT, periode 2027 membuka kesempatan bagi 60.000 talenta IT Indonesia untuk mengembangkan keterampilan praktis di bidang kecerdasan artifisial (AI), menurut halaman resmi program di Dicoding. Pelatihannya 100 persen gratis dan dilakukan secara daring, menggunakan kurikulum IBM SkillsBuild dan Dicoding yang berstandar industri global.",
+      "Fokus pesertanya berubah dari tahun sebelumnya. Periode 2027 menargetkan kelompok dewasa muda dan murid atau mahasiswa vokasi, untuk memastikan perluasan akses AI menjangkau mereka yang paling membutuhkan peningkatan keterampilan bagi masa depan kariernya. Syarat umumnya sederhana: warga negara Indonesia dan tidak sedang aktif mengikuti program beasiswa lain di Dicoding. Artinya, peserta yang sedang berjalan di beasiswa Dicoding lain, termasuk jalur intensif program lain, perlu memilih salah satu.",
+      "Struktur belajarnya bertahap. Beasiswa Pemula menjadi fondasi pemahaman dasar AI, dengan materi IBM SkillsBuild seperti Mastering the Art of Prompting, Turn Ideas Into Prototypes With Vibe Coding, AI Ethics, Introduction to Generative AI, dan AI Fundamentals, ditambah pengembangan karier. Peserta terpilih lanjut ke Beasiswa Intensif, program lanjutan eksklusif bagi lulusan terpilih Beasiswa Pemula, yang membekali pengembangan aplikasi web dengan bantuan AI dari IBM Agentic Coding, termasuk dasar pemrograman web, JavaScript, front-end, React, dan back-end pemula, serta materi nonteknis seperti personal branding dan persiapan wawancara. Sebagai tahap penyelesaian, peserta intensif wajib menyelesaikan Capstone Project atau tugas akhir berkelompok.",
+      "Manfaat yang dijanjikan meliputi pelatihan gratis secara daring, sertifikat kompetensi setelah lulus Beasiswa Intensif, akses materi IBM SkillsBuild dan Dicoding seumur hidup, serta bimbingan kelas teknis dan nonteknis bersama instruktur ahli IBM dan perusahaan teknologi lain bagi peserta intensif. Ini beasiswa pelatihan, bukan beasiswa kuliah, jadi yang diperoleh adalah keterampilan dan sertifikatnya, bukan biaya pendidikan formal.",
+      "Jadwalnya perlu dicatat karena tenggatnya dekat. Periode pendaftaran berlangsung 12 November sampai 31 Desember 2026, dilanjutkan seleksi administrasi dan tes penilaian untuk Beasiswa Intensif serta periode belajar kelas IBM SkillsBuild. Pengumuman peserta terpilih Beasiswa Intensif dan Progresif jalur umum atau profesional dijadwalkan pertengahan Januari 2027, periode belajar intensif Februari sampai Juni 2027, dan pemberian transkrip nilai akhir pada Juli 2027. Pendaftar perlu membuat atau masuk akun Dicoding, melengkapi formulir, lalu menyelesaikan kelas IBM SkillsBuild yang ditentukan. Penyelenggara mengingatkan jadwal dapat berubah sewaktu-waktu, sehingga email yang didaftarkan perlu dicek berkala.",
+    ],
+  },
   {
     slug: "mendag-terbitkan-tiga-permendag-ekspor-sda-satu-pintu-dsi-1-januari-2027",
     judul: "Mendag Terbitkan Tiga Aturan Ekspor SDA, Satu Pintu Lewat DSI Mulai 1 Januari 2027",
