@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Jumat, 25 Desember 2026";
+export const SEED_DATE = "Sabtu, 26 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "pp-tunas-tenggat-penilaian-mandiri-31-desember-baru-254-layanan-melapor",
+    judul: "Tenggat PP TUNAS 31 Desember, Baru 254 Layanan Digital Melapor Risiko bagi Anak",
+    dek: "Kementerian Komunikasi dan Digital memberi kesempatan kepada seluruh penyelenggara sistem elektronik menyelesaikan penilaian mandiri risiko bagi anak hingga 31 Desember 2026. Layanan yang tidak memenuhi kewajiban itu dapat langsung ditetapkan berprofil risiko tinggi.",
+    kategori: "Regulasi",
+    sumber: "Komdigi via InfoPublik",
+    tanggal: "26 Des 2026",
+    urlSumber:
+      "https://infopublik.id/kategori/siaran-pers/989065/siaran-pers-evaluasi-6-bulan-pp-tunas-28-juta-anak-terlindungi-kepatuhan-platform-meningkat",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Young_girl_using_smartphone.jpg/960px-Young_girl_using_smartphone.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260622073352",
+    kreditGambar: "Shixart1985 via Wikimedia Commons (CC BY 2.0)",
+    isi: [
+      "Lima hari menjelang akhir tahun, satu tenggat regulasi digital Indonesia masih terbuka. Kementerian Komunikasi dan Digital (Komdigi) memberikan kesempatan kepada seluruh Penyelenggara Sistem Elektronik (PSE) untuk menyelesaikan kewajiban penilaian mandiri atau self-assessment risiko bagi anak hingga 31 Desember 2026. Kewajiban itu bersumber dari Peraturan Pemerintah Nomor 17 Tahun 2025 tentang Tata Kelola Penyelenggaraan Sistem Elektronik dalam Pelindungan Anak, atau PP TUNAS, beserta Peraturan Menteri Komdigi Nomor 9 Tahun 2026 yang mengatur mekanisme penilaian mandiri, verifikasi, dan pelaksanaan kewajiban PSE.",
+      "Angka terakhir yang diumumkan pemerintah menunjukkan laporan yang masuk masih terbatas. Hingga 6 September 2026, sebanyak 252 Produk, Layanan, dan Fitur (PLF) dari 94 PSE telah menyelesaikan self-assessment, dan Komdigi telah menyelesaikan verifikasi terhadap 60 PLF, terdiri atas 38 PLF berprofil risiko rendah dan 22 PLF berprofil risiko tinggi. Laporan berikutnya menyebut hingga 10 November 2026 laporan masuk mencapai 254 PLF dari 95 penyelenggara. Menurut Komdigi, penyelenggara ataupun produk yang terdaftar lebih dari 15 ribu, tetapi satuannya berbeda dengan 254 PLF sehingga keduanya tidak dapat dijadikan persentase kepatuhan.",
+      "Konsekuensi melewatkan tenggatnya tegas. Menteri Komunikasi dan Digital Meutya Hafid menyatakan apabila kewajiban self-assessment tidak dipenuhi, pemerintah dapat menetapkan secara langsung PLF terkait sebagai layanan berprofil risiko tinggi. Penetapan itu bukan sekadar label administratif, karena anak di bawah 16 tahun tidak dapat memiliki akun di platform berisiko tinggi, dan pembatasannya sudah berjalan bertahap sejak 28 Maret 2026 dimulai dari YouTube, TikTok, Facebook, Instagram, Threads, X, Bigo Live, dan Roblox.",
+      "Dari 42 PLF yang telah ditetapkan melalui Keputusan Direktur Jenderal Pengawasan Ruang Digital per September 2026, 28 berprofil risiko rendah, antara lain YouTube Kids, Gmail, Google Classroom, dan Canva Pendidikan, sedangkan 14 berprofil risiko tinggi, antara lain aplikasi Lazada, Blibli, Vidio, Pinterest, SnackVideo, X, dan Valorant. Delapan PLF lain yang mendapat hasil verifikasi risiko tinggi saat itu menunggu penetapan, antara lain Discord, Telegram, dan YouTube. Komdigi menyebut sekitar 28 juta anak di Indonesia telah mendapatkan pelindungan dari berbagai risiko di ruang digital melalui penerapan kewajiban tersebut, termasuk Roblox yang mengalihkan sekitar 23 juta akun pengguna di bawah 16 tahun ke pengaturan pelindungan yang lebih ketat.",
+      "Bagi penyelenggara, pekerjaan rumahnya bukan hanya mengirim laporan. Penilaian mencakup antara lain kontak dengan orang tak dikenal, konten berbahaya, eksploitasi anak sebagai konsumen, keamanan data pribadi, dan adiksi, lalu hasilnya diverifikasi Komdigi sebelum profil risiko ditetapkan. Pemerintah menargetkan evaluasi pada Maret 2027, setahun sesudah kebijakan teknis PP TUNAS dijalankan. Artinya, tenggat 31 Desember 2026 menjadi batas terakhir bagi platform untuk menilai risikonya sendiri sebelum pemerintah yang menentukannya.",
+    ],
+  },
+  {
+    slug: "fmipa-ugm-volantis-riset-ai-berdaulat-mesin-inferensi-model-bahasa-indonesia",
+    judul: "FMIPA UGM dan Volantis Riset AI Berdaulat, Bidik Mesin Inferensi dan Model Bahasa Indonesia",
+    dek: "Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Gadjah Mada bersama Volantis Technology menandatangani kerja sama riset kecerdasan artifisial berdaulat pada 21 Desember 2026. Fokusnya mesin inferensi yang lebih efisien dan model bahasa besar yang sesuai karakteristik bahasa Indonesia.",
+    kategori: "AI",
+    sumber: "FMIPA UGM",
+    tanggal: "26 Des 2026",
+    urlSumber:
+      "https://mipa.ugm.ac.id/id/2026/12/21/fmipa-ugm-dan-volantis-bersinergi-wujudkan-kedaulatan-ai-indonesia/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Artificial_Neural_Network_with_Chip.png/960px-Artificial_Neural_Network_with_Chip.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20191211090740",
+    kreditGambar: "LiamHuang via Wikimedia Commons (CC BY)",
+    isi: [
+      "Indonesia menambah satu jalur riset kecerdasan artifisial (AI) dalam negeri. Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Gadjah Mada (FMIPA UGM) dan Volantis Technology menandatangani perjanjian kerja sama riset AI berdaulat pada Senin, 21 Desember 2026, di Yogyakarta. Riset ini berfokus pada pengembangan inference engine atau mesin inferensi yang lebih efisien, serta pengembangan dan optimalisasi model bahasa besar (large language model) yang sesuai dengan karakteristik bahasa Indonesia, menurut keterangan resmi FMIPA UGM.",
+      "Alasan yang dikemukakan adalah kendali atas data. Dekan FMIPA UGM Prof. Mhd. Reza M. I. Pulungan mengatakan kemampuan menjalankan AI secara lokal penting untuk menjaga kendali atas data sensitif, mencontohkan risiko mengunggah rincian nilai mahasiswa ke layanan AI pihak ketiga tanpa mengetahui bagaimana penyedia layanan menyimpan data itu. Dengan AI berdaulat, kata dia, privasi diharapkan bisa dipastikan lebih ketat karena kedaulatannya ada di pihak pengguna sendiri.",
+      "Sasaran teknis pertamanya bukan chatbot baru. Mesin inferensi adalah perangkat lunak yang menjalankan model AI untuk menghasilkan jawaban atas pertanyaan pengguna, dan kedua pihak ingin mengembangkan mesin yang dapat berjalan di berbagai jenis perangkat keras agar pengguna tidak bergantung pada satu pemasok. Co-Founder dan Chief Product Officer Volantis Dadan Ramdan menyampaikan target itu dalam konferensi pers usai penandatanganan, dengan harapan jangka panjang pengguna bisa menjalankan AI langsung di laptop masing-masing tanpa perlu membayar token atau langganan AI.",
+      "Pembagian perannya jelas. Volantis akan menyediakan pendanaan, infrastruktur komputasi, tim teknis, serta contoh persoalan yang dihadapi industri saat menerapkan AI. FMIPA UGM akan menyiapkan tim peneliti, menyusun metodologi, mengerjakan pengujian, dan menyusun publikasi ilmiah. Tim peneliti juga akan mengembangkan model bahasa yang dirancang untuk menangani persoalan tertentu dalam bahasa Indonesia, yang dengan cakupan lebih spesifik berpotensi berukuran lebih kecil dan lebih hemat sumber daya.",
+      "Catatan pentingnya, ini masih tahap riset, bukan produk yang sudah bisa dipakai. Reza menjelaskan tim fakultas akan menyerahkan hasil pengembangan metode kepada tim teknis Volantis untuk diterapkan, dan proses mengubah hasil riset menjadi produk masih memerlukan waktu. Nama model, kemampuan akhir, dan jadwal peluncurannya belum diumumkan dalam keterangan kedua pihak, sehingga klaim soal kualitas dan biaya belum bisa diuji sekarang. Kerja sama ini disebut sejalan dengan Tujuan Pembangunan Berkelanjutan ke-9 tentang industri, inovasi, dan infrastruktur, serta ke-17 tentang kemitraan.",
+    ],
+  },
+  {
+    slug: "beasiswa-mext-2027-guru-mahasiswa-studi-jepang-tutup-13-januari",
+    judul: "Beasiswa MEXT 2027 untuk Guru dan Mahasiswa Studi Jepang Tutup 13 Januari",
+    dek: "Kedutaan Besar Jepang di Indonesia membuka pendaftaran beasiswa MEXT program Teacher Training bagi guru aktif dan Japanese Studies bagi mahasiswa S1 atau D4 studi Jepang, untuk keberangkatan 2027. Berkas harus tiba paling lambat 13 Januari 2027 pukul 23.59 WIB.",
+    kategori: "Pendidikan",
+    sumber: "Kedutaan Besar Jepang",
+    tanggal: "26 Des 2026",
+    urlSumber:
+      "https://www.id.emb-japan.go.jp/itpr_id/sch_tt.html",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/170128_Ryukoku_University_Omiya_Campus_Kyoto_Japan02s3.jpg/960px-170128_Ryukoku_University_Omiya_Campus_Kyoto_Japan02s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170227130114",
+    kreditGambar: "663highland via Wikimedia Commons (CC BY-SA)",
+    isi: [
+      "Pemerintah Jepang melalui Kementerian Pendidikan, Budaya, Olahraga, Ilmu Pengetahuan dan Teknologi (Monbukagakusho atau MEXT) membuka dua beasiswa nongelar untuk keberangkatan 2027 bagi pelamar Indonesia. Program Teacher Training dirancang khusus bagi guru untuk meningkatkan kualitas pengajaran sesuai bidangnya, sedangkan program Japanese Studies ditujukan bagi mahasiswa S1 atau D4 jurusan sastra, pendidikan, budaya, atau bahasa Jepang untuk memperdalam pemahaman bahasa dan kebudayaan Jepang selama satu tahun di universitas di Jepang. Masa pendaftaran kedua program berlangsung 11 Desember 2026 sampai 13 Januari 2027, menurut laman resmi Kedutaan Besar Jepang di Indonesia.",
+      "Untuk guru, masa studinya 1 tahun 6 bulan termasuk enam bulan pertama belajar bahasa Jepang, dengan periode September atau Oktober 2027 hingga Maret 2029. Syarat utamanya antara lain usia maksimal 34 tahun pada 1 April 2027, lulusan minimal D4 atau S1, guru yang sedang aktif mengajar di sekolah atau lembaga pendidikan formal, dan pengalaman mengajar minimal lima tahun pada 1 Oktober 2027. Pelamar juga harus menguasai bahasa Inggris atau bahasa Jepang, dan wajib segera kembali ke Indonesia serta melanjutkan karier sebagai guru setelah program berakhir, atau mengembalikan seluruh tunjangan yang telah diterima.",
+      "Untuk mahasiswa, Japanese Studies mensyaratkan mahasiswa aktif minimal semester tiga jenjang S1 atau D4 jurusan sastra, pendidikan, budaya, atau bahasa Jepang, yang direkomendasikan oleh institusi tempat berkuliah berdasarkan seleksi internal masing-masing. Berkasnya pun dikirim secara kolektif oleh institusi yang merekomendasikan, bukan perorangan. Masa studinya satu tahun, dari September atau Oktober 2027 hingga Agustus atau September 2028.",
+      "Fasilitas kedua program meliputi biaya kuliah yang ditanggung sepenuhnya hingga program selesai, tiket pesawat pergi pulang Indonesia dan Jepang, bebas biaya pembuatan visa pelajar, dan tidak ada ikatan dinas. Tunjangan hidupnya sekitar 143.000 yen per bulan untuk Teacher Training dan sekitar 117.000 yen per bulan untuk Japanese Studies. Angka tunjangan itu perkiraan resmi kedutaan, sehingga jumlah pastinya mengikuti ketetapan MEXT saat program berjalan.",
+      "Cara mendaftarnya dua tahap. Pelamar melakukan registrasi daring melalui daftar.beasiswamext.com, lalu melengkapi dokumen dan mengirimkannya ke Bagian Informasi dan Kebudayaan (Pendidikan) Kedutaan Besar Jepang, Jalan M.H. Thamrin Nomor 24, Jakarta 10350, dengan kode program pada kanan atas amplop. Berkas sudah harus tiba paling lambat 13 Januari 2027 pukul 23.59 WIB, dan tetap dapat diterima di luar jam kerja termasuk Sabtu dan Minggu. Kedutaan tidak melakukan konfirmasi penerimaan berkas, jadi pelamar disarankan memakai resi pengiriman untuk pelacakan. Pengumuman hasil seleksi dokumen dijadwalkan 29 Januari 2027, dan jadwal dapat berubah sewaktu-waktu.",
+    ],
+  },
   {
     slug: "ojk-pojk-24-2026-laporan-keuangan-kripto-denda-rp25-miliar",
     judul: "OJK Perketat Laporan Keuangan Kripto, Manipulasi Penyelenggara Berizin Didenda hingga Rp25 Miliar",
