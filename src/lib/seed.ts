@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Sabtu, 26 Desember 2026";
+export const SEED_DATE = "Minggu, 27 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "biznet-gio-jakarta-pulih-monitoring-neo-backup-masih-dipulihkan",
+    judul: "NEO Virtual Compute Jakarta Pulih dan Masuk Monitoring, NEO Backup Biznet Gio Masih Dipulihkan",
+    dek: "Biznet Gio menyatakan NEO Virtual Compute wilayah Jakarta pulih pada Sabtu pagi, 26 Desember 2026, dan kini dalam pemantauan. GIO Backup Jawa Barat dan Banten pulih sehari sebelumnya, tetapi NEO Backup masih dalam pemulihan dan sebagian pelanggan masih sulit mengakses server.",
+    kategori: "Keamanan",
+    sumber: "Biznet Gio via OnTheRice",
+    tanggal: "27 Des 2026",
+    urlSumber:
+      "https://ontherice.org/signals/SIG-WORKBENCH-2c5e559f-a21f-4cdd-b061-202612230820/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/NOIRLab_HQ_Server_Racks_%286V6A0404-CC%29.jpg/960px-NOIRLab_HQ_Server_Racks_%286V6A0404-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230709233312",
+    kreditGambar: "NOIRLab/NSF/AURA/T. Slovinský via Wikimedia Commons (CC BY 4.0)",
+    isi: [
+      "Dua belas hari sesudah serangan ransomware yang mulai melumpuhkan layanannya pada 14 Desember 2026, Biznet Gio melaporkan kemajuan pemulihan di wilayah yang paling lama tertinggal. Dalam pernyataan resmi Sabtu, 26 Desember 2026 pukul 10.24 WIB, perusahaan menyatakan NEO Virtual Compute wilayah Jakarta telah pulih dan masuk tahap pemantauan sejak pukul 06.34 WIB pagi itu.",
+      "Kemajuan lain datang dari layanan pencadangan. GIO Backup wilayah Jawa Barat dan Banten dinyatakan pulih dan masuk pemantauan pada 25 Desember 2026 pukul 10.23 WIB. Sebelumnya, NEO Lite dan NEO Dedicated Hosting versi 2 sudah dilaporkan pulih dan beroperasi normal pada 22 Desember, sedangkan NEO Virtual Compute Banten dan Jawa Barat pulih lebih dulu.",
+      "Namun pemulihan ini belum menyeluruh. NEO Backup, layanan pencadangan yang terpisah dari GIO Backup, masih dalam proses pemulihan. Biznet Gio juga menyebut sebagian pelanggan masih mengalami kesulitan mengakses server mereka, sehingga status pulih di tingkat layanan belum berarti setiap situs dan aplikasi pelanggan sudah kembali normal.",
+      "Bagi pelanggan, langkah yang aman adalah memeriksa layanan dan wilayah persis yang dipakai, menguji fungsi utama aplikasi, dan memeriksa keutuhan data sebelum mengembalikan trafik normal sepenuhnya. Cadangan mandiri di luar Biznet Gio sebaiknya tetap dipertahankan sampai pemeriksaan itu tuntas, mengingat perusahaan sebelumnya mengakui data pelanggan pada layanan terdampak berpotensi hilang dan cakupannya belum dapat dipastikan.",
+      "Yang masih belum terjawab adalah hasil akhir investigasi forensik, jumlah pelanggan yang datanya hilang, dan bentuk kompensasi yang dijanjikan sesudah penanganan selesai. Pembaruan berikutnya dari perusahaan dijanjikan sebelum Minggu siang, 27 Desember 2026. Sampai ada pengumuman itu, klaim pemulihan penuh belum bisa disimpulkan dari status pemantauan dua layanan ini.",
+    ],
+  },
+  {
+    slug: "sam-altman-usul-badan-federal-ai-batas-kemampuan-model",
+    judul: "Sam Altman Usul Badan Federal Khusus AI, Model Tercanggih Diusulkan Dibatasi Kemampuannya",
+    dek: "CEO OpenAI Sam Altman meminta pemerintah Amerika Serikat membentuk badan federal baru untuk melindungi publik dari bahaya AI. Badan itu diusulkan hanya mengawasi segelintir laboratorium tercanggih, dengan batas kemampuan bersama dan syarat kasus keselamatan.",
+    kategori: "AI",
+    sumber: "TechCrunch",
+    tanggal: "27 Des 2026",
+    urlSumber:
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_US_Capitol_Building_10-23-2026.jpg/960px-The_US_Capitol_Building_10-23-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261217200912",
+    kreditGambar: "Antny08 via Wikimedia Commons (CC0)",
+    isi: [
+      "Pendiri bersama dan CEO OpenAI Sam Altman menyerukan pemerintah Amerika Serikat membentuk badan federal baru yang bertugas melindungi publik dari bahaya kecerdasan buatan, sekaligus memastikan masyarakat tetap mendapat manfaat teknologinya. Seruan itu ia sampaikan lewat X pada Rabu, 23 Desember 2026.",
+      "Altman menulis momen ini mendesak bagi AI karena model kini lebih pintar dari manusia dalam beberapa hal penting, dan perubahan kualitatif itu memerlukan perhatian pemerintah federal. Ia menegaskan komitmen keselamatan OpenAI tidak bergantung pada ada atau tidaknya regulasi pemerintah.",
+      "Ruang lingkup badan yang diusulkan sengaja sempit. Altman mengatakan badan itu hanya perlu berfokus pada laboratorium AI yang paling canggih, dan hanya pada sistem yang secara wajar mampu menimbulkan bahaya katastrofik. Sistem semacam itu harus mematuhi batas kemampuan bersama dan memenuhi syarat kasus keselamatan, atau safety case, untuk melampaui batas tersebut.",
+      "Altman juga membayangkan batas yang lebih jauh. Pada akhirnya, menurutnya, badan itu harus membatasi seberapa pintar AI dibandingkan manusia agar manusia tetap memegang kendali atas masa depan, dengan batas yang dapat naik seiring meningkatnya kemampuan manusia. Gagasan memperlambat laju AI juga disuarakan CEO Anthropic Dario Amodei dan CEO SpaceXAI Elon Musk, walau Amodei menekankan perlunya koordinasi antar laboratorium garis depan dan pemerintah di seluruh dunia.",
+      "Pemimpin AI lain belum menanggapi usulan Altman, dan pandangan soal seberapa jauh pemerintah perlu terlibat dalam regulasi AI diperkirakan beragam, termasuk dampaknya bagi laboratorium internasional. Bagi Indonesia, perdebatan ini relevan sebagai bahan pembanding: desakan uji keselamatan sebelum model tercanggih dirilis datang kini bukan hanya dari regulator, tetapi dari perusahaan yang membangunnya sendiri.",
+    ],
+  },
+  {
+    slug: "komdigi-11-posko-35-balai-monitor-jaringan-nataru-trafik-naik-14-1-persen",
+    judul: "Komdigi Siagakan 11 Posko dan 35 Balai Monitor, Trafik Telekomunikasi Nataru Diproyeksi Naik 14,1 Persen",
+    dek: "Kementerian Komunikasi dan Digital memantau jaringan telekomunikasi 24 jam selama libur Natal dan Tahun Baru, mengantisipasi 127,78 juta perjalanan masyarakat. Operator mengoptimalkan 1.746 titik prioritas dan menyiapkan 156 Mobile BTS.",
+    kategori: "Teknologi",
+    sumber: "Komdigi via InfoPublik",
+    tanggal: "27 Des 2026",
+    urlSumber:
+      "https://metroposid.com/komdigi-siagakan-11-posko-dan-35-balai-monitor-jaringan-telekomunikasi-nataru-dipantau-24-jam/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cell_tower_aerial.jpg/500px-Cell_tower_aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230429062831",
+    kreditGambar: "Wikideas1 via Wikimedia Commons (CC0)",
+    isi: [
+      "Kementerian Komunikasi dan Digital (Komdigi) menyiagakan 11 posko utama dan 35 Balai Monitor di seluruh Indonesia untuk menjaga kualitas jaringan telekomunikasi selama libur Natal 2026 dan Tahun Baru 2027. Langkah ini mengantisipasi lonjakan mobilitas akhir tahun, dengan Kementerian Perhubungan memproyeksikan 127,78 juta orang atau 44,49 persen penduduk Indonesia melakukan perjalanan pada periode tersebut.",
+      "Menteri Komunikasi dan Digital Meutya Hafid, dalam keterangan di Jakarta pada Jumat, 25 Desember 2026, mengatakan pemerintah ingin memastikan masyarakat tetap menikmati layanan telekomunikasi tanpa gangguan selama perjalanan maupun liburan. Konektivitas dibutuhkan untuk mengakses informasi perjalanan, menggunakan layanan transportasi, dan berkomunikasi dengan keluarga.",
+      "Sebelas posko utama ditempatkan di titik pergerakan masyarakat, antara lain Stasiun Pasar Senen, Stasiun Kereta Cepat Halim, Bandara Soekarno-Hatta, dua rest area di Tol Jakarta-Merak dan Jakarta-Cikampek, Pelabuhan Merak, Pelabuhan Ciwandan, Bali, Solo, Yogyakarta, serta Jawa Timur termasuk Malang. Petugas memantau kualitas jaringan 24 jam, pengukuran layanan dimulai sejak 18 Desember 2026, dan Posko Bersama beroperasi penuh pada 21 Desember 2026 hingga 6 Januari 2027.",
+      "Operator seluler mengoptimalkan layanan di 1.746 titik prioritas dan menyiapkan 156 unit Mobile Base Transceiver Station. Komdigi memproyeksikan trafik telekomunikasi meningkat 14,1 persen selama libur Natal dan Tahun Baru, dan meminta operator menangani setiap gangguan paling lambat tiga jam setelah ditemukan petugas. Pengawasan spektrum frekuensi radio juga berjalan 24 jam untuk menjaga komunikasi dan navigasi penerbangan, komunikasi maritim, serta sistem radar cuaca.",
+      "Masyarakat yang mengalami gangguan sinyal dapat melapor melalui Call Center 159 atau media sosial Pusat Monitoring Telekomunikasi. Komdigi juga mengingatkan kewaspadaan terhadap penipuan digital, termasuk pesan mencurigakan, tautan palsu, dan penyalahgunaan perangkat pemancar Fake BTS, yang biasanya marak memanfaatkan momen libur panjang.",
+    ],
+  },
   {
     slug: "pp-tunas-tenggat-penilaian-mandiri-31-desember-baru-254-layanan-melapor",
     judul: "Tenggat PP TUNAS 31 Desember, Baru 254 Layanan Digital Melapor Risiko bagi Anak",

@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "biznet-gio-jakarta-pulih-monitoring-neo-backup-masih-dipulihkan": {
+    "judul": "Jakarta NEO Virtual Compute Restored and Under Monitoring, Biznet Gio NEO Backup Still Recovering",
+    "dek": "Biznet Gio says NEO Virtual Compute in Jakarta was restored on Saturday morning, Dec. 26, 2026, and is now under monitoring. GIO Backup in West Java and Banten recovered a day earlier, but NEO Backup remains in recovery and some customers still have trouble accessing servers.",
+    "isi": [
+        "Twelve days after the ransomware attack that began crippling its services on Dec. 14, 2026, Biznet Gio reported recovery progress in the region that had lagged longest. In an official statement on Saturday, Dec. 26, 2026 at 10:24 a.m. Western Indonesia Time, the company said NEO Virtual Compute in Jakarta had been restored and entered monitoring at 6:34 a.m. that morning.",
+        "Further progress came from backup services. GIO Backup in West Java and Banten was declared restored and entered monitoring on Dec. 25, 2026 at 10:23 a.m. Earlier, NEO Lite and NEO Dedicated Hosting version 2 were reported restored and operating normally on Dec. 22, while NEO Virtual Compute in Banten and West Java recovered sooner.",
+        "The recovery is not yet complete, however. NEO Backup, a backup service separate from GIO Backup, remains in recovery. Biznet Gio also said some customers still had trouble accessing their servers, so a restored status at service level does not mean every customer website and application is back to normal.",
+        "For customers, the safe step is to check the exact service and region in use, test core application functions, and verify data integrity before returning full normal traffic. Independent backups outside Biznet Gio should be kept until those checks are complete, given the company previously acknowledged customer data on affected services could be lost and the extent could not yet be determined.",
+        "Still unanswered are the final forensic investigation results, how many customers lost data, and the form of compensation promised after handling is complete. The company's next update was promised before Sunday noon, Dec. 27, 2026. Until that announcement, a claim of full recovery cannot be drawn from the monitoring status of these two services.",
+    ]
+  },
+  "sam-altman-usul-badan-federal-ai-batas-kemampuan-model": {
+    "judul": "Sam Altman Proposes a Federal AI Agency, With Capability Limits for the Most Advanced Models",
+    "dek": "OpenAI CEO Sam Altman is asking the United States government to create a new federal agency to protect the public from AI harms. The agency would oversee only a handful of the most capable labs, with common capability limits and safety case requirements.",
+    "isi": [
+        "OpenAI co-founder and CEO Sam Altman is calling on the United States government to start a new federal agency tasked with protecting the public from artificial intelligence harms, while also ensuring people benefit from the technology. He made the call on X on Wednesday, Dec. 23, 2026.",
+        "Altman wrote that this is an urgent moment for AI because models are now smarter than people in some important ways, and that qualitative shift requires the attention of the federal government. He stressed that OpenAI's commitment to safety does not depend on whether or how governments regulate.",
+        "The proposed agency's scope is deliberately narrow. Altman said it should only focus on the most capable AI labs, and only on systems reasonably capable of causing catastrophic harm. Those systems would have to abide by common capability limits and meet safety case requirements to advance beyond them.",
+        "Altman also envisioned a further limit. Eventually, he argued, the agency will have to place limits on how smart AI can be relative to people to ensure people stay in control of the future, with those limits able to rise as human capability increases. Slowing the pace of AI has also been voiced by Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, although Amodei stressed the need for coordination among frontier labs and governments worldwide.",
+        "Other AI leaders have yet to respond to Altman's proposal, and views are expected to vary on how involved government should be in AI regulation, including effects on international labs. For Indonesia, the debate is a useful comparison: demands for safety testing before the most advanced models are released now come not only from regulators, but from the companies building them.",
+    ]
+  },
+  "komdigi-11-posko-35-balai-monitor-jaringan-nataru-trafik-naik-14-1-persen": {
+    "judul": "Komdigi Deploys 11 Posts and 35 Monitoring Centers, Holiday Telecom Traffic Projected to Rise 14.1 Percent",
+    "dek": "The Communication and Digital Ministry is monitoring telecommunications networks around the clock during the Christmas and New Year holidays, anticipating 127.78 million trips. Operators have optimized 1,746 priority points and prepared 156 mobile base stations.",
+    "isi": [
+        "The Communication and Digital Ministry (Komdigi) has deployed 11 main posts and 35 monitoring centers across Indonesia to safeguard telecommunications network quality during the 2026 Christmas and 2027 New Year holidays. The step anticipates the year-end mobility surge, with the Transportation Ministry projecting 127.78 million people, or 44.49 percent of Indonesia's population, traveling during the period.",
+        "Communication and Digital Minister Meutya Hafid, in a statement in Jakarta on Friday, Dec. 25, 2026, said the government wants to ensure people keep enjoying telecommunications services without disruption during travel and holidays. Connectivity is needed to access travel information, use transport services, and communicate with family.",
+        "The 11 main posts are placed at public movement points, including Pasar Senen Station, Halim High-Speed Rail Station, Soekarno-Hatta Airport, two rest areas on the Jakarta-Merak and Jakarta-Cikampek toll roads, Merak Port, Ciwandan Port, Bali, Solo, Yogyakarta, and East Java including Malang. Officers monitor network quality around the clock, service measurement began on Dec. 18, 2026, and the Joint Post operates fully from Dec. 21, 2026 to Jan. 6, 2027.",
+        "Mobile operators have optimized services at 1,746 priority points and prepared 156 Mobile Base Transceiver Station units. Komdigi projects telecommunications traffic will rise 14.1 percent during the Christmas and New Year holidays, and asked operators to handle every disruption within three hours of officers finding it. Radio frequency spectrum monitoring also runs around the clock to safeguard aviation communication and navigation, maritime communication, and weather radar systems.",
+        "People experiencing signal disruption can report through Call Center 159 or the Telecommunications Monitoring Center's social media. Komdigi also warned of digital fraud, including suspicious messages, fake links, and misuse of Fake BTS transmitter devices, which typically exploit long holiday periods.",
+    ]
+  },
   "pp-tunas-tenggat-penilaian-mandiri-31-desember-baru-254-layanan-melapor": {
     "judul": "PP TUNAS Deadline Dec. 31, Only 254 Digital Services Have Reported Child Risk",
     "dek": "The Communication and Digital Ministry is giving all electronic system operators until Dec. 31, 2026 to complete self-assessments of risk to children. Services that fail to meet the obligation can be directly designated as high risk.",
@@ -1167,6 +1200,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "biznet-gio-jakarta-pulih-monitoring-neo-backup-masih-dipulihkan": {
+    "judul": "Biznet Gio Jakarta Restored, Backup Not Yet",
+    "ringkasan": "Jakarta NEO Virtual Compute was restored on Saturday morning, Dec. 26, 2026 and entered monitoring, after 12 days of ransomware disruption. GIO Backup in West Java and Banten recovered a day earlier.",
+    "kenapaPenting": "NEO Backup is still recovering and some customers still have trouble accessing servers, so a restored service status does not mean customer sites are normal. Check services, data, and independent backups before returning full traffic."
+  },
+  "sam-altman-usul-badan-federal-ai-batas-kemampuan-model": {
+    "judul": "Altman Proposes a Federal AI Agency",
+    "ringkasan": "OpenAI CEO Sam Altman asked the United States government to create a dedicated federal AI agency on Dec. 23, 2026. It would oversee only the most capable labs and systems capable of catastrophic harm.",
+    "kenapaPenting": "Those systems would abide by common capability limits and safety case requirements to advance beyond them. Demands for safety testing now come from the company building the models, not only from regulators."
+  },
+  "komdigi-11-posko-35-balai-monitor-jaringan-nataru-trafik-naik-14-1-persen": {
+    "judul": "Holiday Networks Monitored Around the Clock",
+    "ringkasan": "Komdigi has deployed 11 main posts and 35 monitoring centers during the Christmas and New Year holidays, anticipating 127.78 million trips. Telecommunications traffic is projected to rise 14.1 percent.",
+    "kenapaPenting": "Operators optimized 1,746 priority points, prepared 156 mobile base stations, and must handle disruptions within three hours. Signal problems can be reported through Call Center 159."
+  },
   "pp-tunas-tenggat-penilaian-mandiri-31-desember-baru-254-layanan-melapor": {
     "judul": "PP TUNAS Closes Dec. 31",
     "ringkasan": "Komdigi is giving all electronic system operators until Dec. 31, 2026 to complete child-risk self-assessments. As of Nov. 10, 2026, reports received were only 254 products, services, and features from 95 operators.",
