@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Minggu, 27 Desember 2026";
+export const SEED_DATE = "Senin, 28 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali",
+    judul: "Bank Siaga Siber 24 Jam Selama Nataru, BSSN Catat 3,3 Miliar Lalu Lintas Anomali",
+    dek: "OJK meminta perbankan memantau keamanan sistem 24 jam setiap hari selama libur akhir tahun, dengan mekanisme menunda transaksi atau menutup sementara kanal pembayaran bila terdeteksi fraud berisiko tinggi. Komdigi dan Bank Indonesia mengeluarkan arahan serupa untuk penyelenggara sistem elektronik dan industri pembayaran.",
+    kategori: "Keamanan",
+    sumber: "OJK dan AFU.id",
+    tanggal: "28 Des 2026",
+    urlSumber:
+      "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Minta-Bank-Perkuat-Keamanan-Siber-Jelang-Libur-Akhir-Tahun.aspx",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Card_Payment_%28176811287%29.jpeg/960px-Card_Payment_%28176811287%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180815205920",
+    kreditGambar: "Mañico via Wikimedia Commons (CC0)",
+    isi: [
+      "Libur Natal dan Tahun Baru tahun ini berjalan dengan pengawasan siber yang diperketat di tiga lini sekaligus. Otoritas Jasa Keuangan (OJK) meminta perbankan mengoptimalkan pemantauan keamanan sistem selama 24 jam setiap hari, memperkuat deteksi dini ancaman siber, dan memastikan kesiapan penanganan insiden serta pemulihan layanan, dalam siaran pers di Jakarta pada 21 Desember 2026 yang kembali disorot pemberitaan Minggu, 27 Desember 2026.",
+      "Kepala Eksekutif Pengawas Perbankan OJK Dian Ediana Rae mengatakan OJK mencermati ancaman dan serangan siber yang semakin dinamis seiring pemanfaatan teknologi digital di sektor jasa keuangan, termasuk ancaman yang memanfaatkan kecerdasan artifisial. Perbankan harus memberikan perhatian serius terhadap berbagai kelemahan keamanan yang dapat dieksploitasi pelaku kejahatan siber, tegas Dian.",
+      "Arahan teknisnya rinci. Bank diminta meningkatkan pengelolaan kerentanan dan pengamanan infrastruktur teknologi informasi, memperkuat pengendalian akses kanal digital, mengoptimalkan Security Operations Center dan Fraud Detection System, serta menguji kesiapan penanganan insiden secara berkala. Bank juga harus memiliki mekanisme penundaan transaksi atau penutupan sementara kanal pembayaran apabila terdeteksi indikasi fraud atau kejahatan siber berisiko tinggi, dan mekanisme menindak penyalahgunaan rekening penampungan dana hasil kejahatan atau mule account.",
+      "Dua otoritas lain bergerak searah. Direktur Jenderal Infrastruktur Digital Kementerian Komunikasi dan Digital Wayan Toni mengimbau penyelenggara sistem elektronik dan operator seluler memastikan sistem keamanan, pemantauan jaringan, dan kesiapan personel teknis tetap berjalan selama libur, karena berkurangnya aktivitas perkantoran tidak boleh mengendurkan pengawasan. Bank Indonesia meminta industri sistem pembayaran menerapkan tata kelola dan manajemen risiko sesuai PBI Nomor 10 Tahun 2025, memperkuat standar keamanan sistem informasi dan Fraud Detection System, serta segera mengambil langkah pencegahan bila ditemukan indikasi risiko yang tidak sesuai profil pengguna.",
+      "Skala ancamannya menjadi alasan kesiagaan ini. Badan Siber dan Sandi Negara (BSSN) mencatat sekitar 3,3 miliar lalu lintas anomali siber di Indonesia hingga pertengahan November 2026, dengan ancaman terbesar berupa malware, dan telah membentuk 15 Tim Tanggap Insiden Siber di sektor keuangan. OJK menegaskan penggunaan jasa pihak ketiga tidak mengalihkan tanggung jawab bank atas keamanan sistem dan pelindungan data nasabah. Bagi nasabah, imbauannya tetap sama: jangan memberikan data pribadi, kode OTP, maupun PIN kepada pihak mana pun, jangan menyerahkan atau menyewakan rekening kepada orang lain, dan gunakan kanal resmi bank.",
+    ],
+  },
+  {
+    slug: "meta-lisensi-berita-lebih-us100-juta-setahun-dokumen-pengadilan",
+    judul: "Meta Disebut Bayar Lisensi Berita Lebih dari US$100 Juta Setahun, Hak Latih Model Dihargai Terpisah",
+    dek: "Dokumen pengadilan yang diajukan Entrepreneur Media pada 23 Desember 2026 mengutip kesaksian pimpinan lisensi Meta bahwa perusahaan menghabiskan lebih dari US$100 juta per tahun untuk kesepakatan berita bagi produk AI-nya. Satu kontrak penerbit dihargai US$11,2 juta setahun untuk penggunaan real-time, ditambah US$4,39 juta untuk hak melatih model dari arsipnya.",
+    kategori: "AI",
+    sumber: "Dokumen pengadilan via TSN",
+    tanggal: "28 Des 2026",
+    urlSumber:
+      "https://tsnmedia.org/entrepreneur-media-meta-summary-judgment/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220402003255",
+    kreditGambar: "LPS.1 via Wikimedia Commons (CC0)",
+    isi: [
+      "Berapa harga konten berita bagi perusahaan AI akhirnya punya angka yang bisa diperiksa. Dalam dokumen yang diajukan ke pengadilan federal di San Francisco pada 23 Desember 2026, Entrepreneur Media mengutip kesaksian pimpinan lisensi Meta bahwa perusahaan itu menghabiskan, dalam kata-kata saksi tersebut, somewhere north of $100 million, atau lebih dari US$100 juta, dalam laju tahunan untuk kesepakatan berita. Angka itu muncul dalam gugatan hak cipta Entrepreneur Media melawan Meta Platforms, dan menjadi sorotan pemberitaan akhir pekan ini.",
+      "Rincian satu kontraknya lebih membuka peta harga. Kesepakatan Oktober 2024 dengan satu penerbit berita yang namanya disamarkan menetapkan US$11,2 juta per tahun untuk penggunaan real-time dalam jawaban AI, dengan ketentuan tegas mengecualikan tujuan pelatihan. Kontrak yang sama memuat opsi melisensikan arsip penerbit untuk membangun, melatih, dan menyetel model Meta seharga tambahan US$4,39 juta per tahun, dan menurut dokumen itu Meta menggunakan opsi tersebut. Pola serupa disebut pada majalah: kesepakatan dengan People mencakup akses informasi real-time sekaligus pelatihan model, dan negosiasi dengan dua penerbit majalah lain yang namanya disamarkan bernilai sekitar US$10 juta per tahun.",
+      "Dokumen yang sama memuat angka yang lebih tidak nyaman bagi penerbit. Dalam satu pengujian internal Meta, hanya 0,24 persen respons Meta AI yang menyertakan sitasi eksternal apa pun, menurut kutipan Entrepreneur Media. Dokumen itu juga mengutip catatan internal karyawan Meta yang mengakui risiko menggeser kunjungan dari situs penerbit. Bagi Entrepreneur, gabungan angka lisensi dan rendahnya sitasi menunjukkan jawaban AI menggantikan kunjungan pembaca, bukan mengarahkannya.",
+      "Penting dicatat, seluruh angka ini adalah versi penggugat. Dokumen tersebut adalah permohonan putusan sebagian dari Entrepreneur Media, yang memilih kesaksian, dokumen internal, dan analisis ahli untuk berargumen bahwa Meta menyalin 597 karyanya, terdiri dari 424 buku dan 173 edisi majalah, tanpa izin. Meta dalam jawabannya menyangkal pelanggaran hak cipta dan menyatakan penggunaan untuk pelatihan model merupakan fair use. Hakim Vince Chhabria belum memutuskan apa pun, dan sidang permohonan dijadwalkan pada 25 Februari 2027.",
+      "Bagi media Indonesia, pelajaran praktisnya ada pada struktur harganya, bukan pada hasil gugatannya. Dokumen ini menunjukkan perusahaan AI besar memperlakukan akses berita real-time dan hak melatih model dari arsip sebagai dua produk berbeda dengan harga berbeda, dan hak pelatihan dihargai tambahan sekitar 39 persen dari nilai akses real-time pada kontrak yang terungkap. Penerbit yang menegosiasikan lisensi konten untuk AI kini punya pembanding publik, walau angka pastinya tetap harus dibaca sebagai kutipan satu pihak dalam perkara yang belum diputus.",
+    ],
+  },
+  {
+    slug: "beasiswa-kuliah-astra-ypa-mdr-2027-tutup-31-desember-uang-saku-rp2-1-juta",
+    judul: "Beasiswa Kuliah Astra YPA-MDR 2027 Gelombang Berjalan Tutup 31 Desember, Uang Saku Rp2,1 Juta per Bulan",
+    dek: "Yayasan Pendidikan Astra Michael D. Ruslim membuka beasiswa kuliah penuh di Politeknik Astra untuk siswa kelas XII SMA dan SMK binaannya yang lulus pada 2027, dengan nilai dukungan mencapai Rp230 juta per siswa. Pendaftaran gelombang yang sedang berjalan ditutup pada 31 Desember 2026 melalui portal PMB Politeknik Astra.",
+    kategori: "Pendidikan",
+    sumber: "Yayasan Astra YPA-MDR",
+    tanggal: "28 Des 2026",
+    urlSumber:
+      "https://s.astra.id/BeasiswaKuliahYPAMDR",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/SMK_Batik_1_Surakarta.JPG/960px-SMK_Batik_1_Surakarta.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20111020134146",
+    kreditGambar: "Midori via Wikimedia Commons (CC BY)",
+    isi: [
+      "Siswa kelas XII di sekolah binaan Yayasan Astra yang mengincar kuliah vokasi tanpa biaya punya tenggat dekat. Pendaftaran Beasiswa Kuliah 2027 dari Yayasan Pendidikan Astra Michael D. Ruslim (YPA-MDR), yang dibuka sejak 7 Desember 2026, gelombang berjalannya ditutup pada 31 Desember 2026. Penerima beasiswa menempuh pendidikan Diploma III atau Diploma IV di Politeknik Astra, yang dikenal sebagai ASTRAtech, dengan pendaftaran daring melalui portal penerimaan mahasiswa baru Politeknik Astra.",
+      "Nilai dukungannya termasuk yang terbesar untuk jalur vokasi. Total dukungan mencapai Rp230 juta per siswa, mencakup pembebasan biaya pendidikan 100 persen termasuk uang gedung dan uang semester selama masa kuliah, uang saku Rp2,1 juta per bulan untuk biaya hidup dan tempat tinggal, serta fasilitas asrama selama enam bulan pertama. Program ini juga disebut mencakup pelatihan sertifikasi kompetensi dan bahasa asing, dengan peluang karier di Grup Astra sesudah lulus.",
+      "Sasarannya spesifik dan perlu diperiksa sejak awal. Pendaftar adalah siswa kelas XII yang lulus pada 2027 dari SMA atau SMK binaan Yayasan Astra YPA-MDR dari semua jurusan, dengan nilai rapor kelas X dan XI minimal 75, sehat jasmani dan rohani, serta tidak buta warna sesuai ketentuan program studi. Artinya, beasiswa ini bukan jalur umum untuk semua lulusan SMA dan SMK, melainkan untuk sekolah yang berada dalam pembinaan yayasan.",
+      "Pilihan studinya ada sembilan program studi, terdiri dari enam program Diploma III dan tiga program Diploma IV di ASTRAtech. Seleksinya bertahap: pendaftaran dan seleksi berkas, Competency-Based Test yang untuk gelombang ini dijadwalkan pada 9 Januari 2027, pengumpulan motivation letter dan CV serta wawancara tingkat ASTRAtech, lalu wawancara pengurus YPA-MDR dan pemeriksaan kesehatan. Jadwal program membuka gelombang lanjutan pada Januari sampai Maret 2027 bagi yang belum siap pada gelombang ini.",
+      "Yang perlu dilakukan siswa yang memenuhi syarat minggu ini sederhana: pastikan sekolahnya termasuk binaan YPA-MDR, siapkan rapor kelas X dan XI, lalu daftar melalui portal resmi PMB Politeknik Astra sebelum 31 Desember 2026 dan baca panduan resmi program di tautan informasi Yayasan Astra. Hindari pihak yang menjanjikan kelulusan dengan imbalan, karena pendaftaran resmi hanya melalui portal kampus dan kanal resmi yayasan.",
+    ],
+  },
   {
     slug: "biznet-gio-jakarta-pulih-monitoring-neo-backup-masih-dipulihkan",
     judul: "NEO Virtual Compute Jakarta Pulih dan Masuk Monitoring, NEO Backup Biznet Gio Masih Dipulihkan",
