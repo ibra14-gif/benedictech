@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Senin, 28 Desember 2026";
+export const SEED_DATE = "Selasa, 29 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen",
+    judul: "Pasar ICT Perusahaan Indonesia Diproyeksi US$88,3 Miliar pada 2030, AI Tumbuh 46,9 Persen Setahun",
+    dek: "GlobalData memperkirakan pasar teknologi informasi dan komunikasi perusahaan Indonesia naik dari US$46,2 miliar pada 2025 menjadi US$88,3 miliar pada 2030. AI menjadi segmen tercepat, sementara laporan Cloudera mencatat 88 persen organisasi Indonesia menaikkan investasi AI dalam setahun terakhir.",
+    kategori: "Teknologi",
+    sumber: "GlobalData via Tech in Asia dan Cloudera via IndoTelko",
+    tanggal: "29 Des 2026",
+    urlSumber:
+      "https://www.techinasia.com/news/indonesias-enterprise-ict-hit-88b-2030-globaldata",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/960px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230709233425",
+    kreditGambar: "NOIRLab/NSF/AURA/T. Slovinský via Wikimedia Commons (CC BY 4.0)",
+    isi: [
+      "Pasar teknologi perusahaan Indonesia diperkirakan hampir dua kali lipat dalam lima tahun. GlobalData, firma data dan analitik asal Inggris, memproyeksikan pasar teknologi informasi dan komunikasi perusahaan Indonesia tumbuh dari US$46,2 miliar pada 2025 menjadi US$88,3 miliar pada 2030. Proyeksi yang diterbitkan Tech in Asia pada 22 Desember 2026 itu menjadi salah satu sorotan edisi penutup tahun DailySocial pada Senin, 28 Desember 2026.",
+      "Mesin pertumbuhannya disebut jelas: fintech, e-commerce, investasi pusat data, dan perluasan jaringan 5G. AI diperkirakan menjadi segmen dengan pertumbuhan tercepat, dengan laju pertumbuhan tahunan majemuk 46,9 persen. Komputasi awan akan menyumbang 18,4 persen pendapatan kumulatif pasar ICT perusahaan selama 2025 sampai 2030, sedangkan perbankan, jasa keuangan, dan asuransi menjadi kelompok pelanggan terbesar dengan porsi 12,4 persen.",
+      "Belanja perusahaan di lapangan sejalan dengan arah proyeksi itu, walau imbal hasilnya belum merata. Laporan State of Enterprise AI 2026 dari Cloudera, yang dipaparkan Country Manager Cloudera Indonesia Sherlie Karnidta dan diberitakan IndoTelko, menemukan 88 persen organisasi di Indonesia menaikkan investasi AI dibanding tahun sebelumnya, dan 70 persen perusahaan mengalokasikan sedikitnya US$500.000 per tahun. Secara global, 58 persen perusahaan menilai nilai inisiatif AI kurang lebih setara biayanya dan hanya 23 persen menyebut hasilnya melampaui pengeluaran.",
+      "Hambatan terbesarnya bukan lagi sekadar membeli teknologi. Di Indonesia, tata kelola dan kepatuhan menjadi kendala utama bagi 65 persen organisasi, keterbatasan keahlian disebut 55 persen, dan kenaikan biaya token serta inference, yaitu biaya menjalankan model AI, disebut 35 persen. Persyaratan lokasi dan kedaulatan data memengaruhi penempatan beban kerja AI bagi 88 persen responden Indonesia. GlobalData juga mencatat adopsi cloud dan AI akan bergantung sebagian pada kepatuhan terhadap aturan privasi Indonesia, yang menguntungkan vendor yang membangun kepatuhan itu sejak awal.",
+      "Satu catatan kehati-hatian perlu menyertai angka besar ini. Dalam survei ICT 2026 GlobalData, 95,7 persen pengambil keputusan ICT perusahaan menyatakan anggaran mereka naik dari tahun sebelumnya, tetapi perusahaan itu tidak mengungkapkan sampel khusus Indonesia untuk angka tersebut. Proyeksi US$88,3 miliar juga adalah perkiraan, bukan capaian. Bagi vendor, startup, dan talenta teknologi Indonesia, pesannya tetap konkret: permintaan terbesar datang dari keuangan, cloud, pusat data, dan AI, dan yang menang adalah yang menyelesaikan tata kelola, data, dan keahlian, bukan hanya yang menjual model terbaru.",
+    ],
+  },
+  {
+    slug: "ipo-indonesia-sembilan-malaysia-58-exit-startup-asia-tenggara-turun",
+    judul: "IPO Indonesia Hanya Sembilan, Malaysia 58: Exit Startup Asia Tenggara Turun ke Terendah Tujuh Tahun",
+    dek: "Laporan Southeast Asia Private Equity Readout 2026 dari DealStreetAsia DATA VANTAGE mencatat exit lewat akuisisi di Asia Tenggara turun hampir separuh ke level terendah tujuh tahun. Indonesia hanya mencatat sembilan IPO hingga 18 Desember 2026, jauh di belakang Malaysia yang mencatat 58.",
+    kategori: "Bisnis",
+    sumber: "DealStreetAsia DATA VANTAGE via DailySocial",
+    tanggal: "29 Des 2026",
+    urlSumber:
+      "https://dailysocial.id/p/indonesias-enterprise-ict-market",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/58_Kuala_Lumpur_sunrise_city_skyline_with_Petronas_Towers_and_KL_Tower.jpg/960px-58_Kuala_Lumpur_sunrise_city_skyline_with_Petronas_Towers_and_KL_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230517145004",
+    kreditGambar: "Marek Ślusarczyk via Wikimedia Commons (CC BY)",
+    isi: [
+      "Kesepakatan di Asia Tenggara pulih pada 2026, tetapi uangnya belum kembali ke investor. Laporan Southeast Asia Private Equity Readout 2026 dari DATA VANTAGE, unit data DealStreetAsia, yang dirangkum DailySocial dalam edisi penutup tahun pada Senin, 28 Desember 2026, menemukan exit lewat akuisisi turun hampir separuh ke level terendah dalam tujuh tahun, padahal merger dan akuisisi regional tumbuh sekitar 30 persen.",
+      "Penurunan itu terutama datang dari pembeli asing. Akuisisi mereka atas perusahaan yang didukung private equity menyusut sekitar dua pertiga, dengan perusahaan teknologi terkena dampak paling keras. Exit sektor kesehatan naik tipis, sedangkan penjualan sekunder, yaitu penjualan dari satu investor ke investor lain, mengambil porsi lebih besar dari total tetapi jumlahnya lebih sedikit. Polanya menunjukkan betapa exit perusahaan rintisan kawasan ini masih bergantung pada selera pembeli luar negeri.",
+      "Pasar publik memberi jalan keluar sebagian, tetapi sempit. Tiga belas perusahaan yang didukung private equity atau modal ventura melantai sepanjang tahun dan menghimpun sekitar US$2 miliar, dengan jumlah dan nilai sama-sama naik lebih dari 40 persen ketika pasar IPO yang lebih luas justru menyusut. Namun Mynt, pengelola dompet elektronik GCash di Filipina, menyumbang hampir separuh nilai itu, dan sisanya rata-rata di bawah US$100 juta. Malaysia dan Singapura menjadi tuan rumah lebih dari dua pertiga pencatatan tersebut.",
+      "Indonesia tertinggal paling jauh dalam perbandingan itu. Data Deloitte dan bursa yang dikutip laporan tersebut menghitung hanya sembilan IPO di Indonesia hingga 18 Desember 2026, turun dari 79 pada 2023 dan jauh di belakang Malaysia yang mencatat 58 IPO. Di sisi lain, perusahaan private equity justru sibuk menjadi pembeli: mereka menyelesaikan 23 akuisisi langsung, terbanyak sejak setidaknya 2020, walau hampir dua pertiganya berada di Singapura. Energi dan infrastruktur menyumbang hampir seperempat akuisisi langsung private equity dalam dua tahun terakhir, sedangkan porsi kesehatan turun dari lebih dari seperempat menjadi sekitar sepersepuluh.",
+      "Bagi pendiri dan investor Indonesia, pesan laporan ini lugas: likuiditas ada, tetapi terkonsentrasi di sedikit pasar dan sektor, tepat ketika investasi era boom mulai jatuh tempo dan dana berada di bawah tekanan mengembalikan modal. Laporan itu memperkirakan pemulihan selektif pada 2027, dibantu jalur pencatatan Malaysia, dorongan partisipasi institusi di Singapura, dan reklasifikasi Vietnam sebagai pasar berkembang. Untuk saat ini, pencatatan skala menengah dan konsolidator regional terlihat sebagai jalur exit yang lebih realistis daripada pembeli strategis asing, sehingga persiapan menuju jalur itu perlu dimulai lebih awal.",
+    ],
+  },
+  {
+    slug: "uu-ekspor-chip-ai-as-berlaku-1-januari-tanpa-tanda-tangan-trump-blackwell",
+    judul: "Undang-Undang Ekspor Chip AI AS Berlaku 1 Januari Tanpa Tanda Tangan Trump, Blackwell Dilarang ke Tiongkok",
+    dek: "Presiden Donald Trump menyatakan pada Minggu, 27 Desember 2026, ia tidak akan menandatangani Export Controls Modernization Act of 2026 tetapi juga tidak memvetonya, sehingga aturan itu menjadi undang-undang pada 1 Januari 2027. Aturan itu melarang penjualan chip Blackwell Nvidia yang lebih canggih ke Tiongkok dan mewajibkan teknologi verifikasi lokasi pada chip yang diekspor.",
+    kategori: "AI",
+    sumber: "Associated Press",
+    tanggal: "29 Des 2026",
+    urlSumber:
+      "https://www.wvlt.tv/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png/960px-NVIDIA_H100_%28%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan%29_002.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240405134121",
+    kreditGambar: "极客湾Geekerwan via Wikimedia Commons (CC BY 3.0)",
+    isi: [
+      "Kontrol ekspor baru yang lebih ketat untuk chip komputer sangat canggih yang meninggalkan Amerika Serikat akan menjadi undang-undang pada 1 Januari 2027, sesudah Presiden Donald Trump mengatakan pada Minggu, 27 Desember 2026, ia menolak menandatangani undang-undang yang ia sebut menggelikan itu tetapi membiarkannya berjalan. Associated Press melaporkan langkah itu berarti Trump memilih tidak menandatangani dan tidak memveto Export Controls Modernization Act of 2026.",
+      "Aturan itu lolos di Kongres dengan suara bulat, didorong kemarahan bipartisan atas skandal Nvidia dan penanganan pemerintah Trump terhadap teknologi perusahaan chip itu yang sampai ke Tiongkok. Dalam unggahan di platform media sosialnya, Trump menulis ia tidak akan menandatangani aturan itu karena tidak diperlukan dan merusak serius hubungan dengan Tiongkok, tetapi ia akan membiarkan undang-undang yang keliru arah itu berjalan. AP mencatat undang-undang tanpa tanda tangan Trump tergolong langka: aturan chip ini akan menjadi undang-undang ketiga yang berlaku tanpa tanda tangannya dalam dua masa jabatannya.",
+      "Isi aturannya konkret. Chip yang diekspor wajib dilengkapi teknologi verifikasi lokasi atau cara lain untuk memastikan chip tidak dialihkan secara tidak semestinya. Hukuman atas pelanggaran kontrol ekspor dinaikkan, lembaga federal wajib bekerja lebih erat dengan sekutu Amerika Serikat agar peralatan manufaktur semikonduktor dan perangkat keras lain tidak diekspor ke negara tertentu, pemerintah wajib memberi tahu Kongres setiap kali chip tertentu disetujui dijual ke Tiongkok, dan penjualan chip Blackwell Nvidia yang lebih canggih ke Tiongkok dilarang.",
+      "Reaksi awalnya sudah terlihat di perdagangan dan politik. Beijing sebelumnya memperingatkan akan ada pembalasan, dan Trump menyalahkan aturan yang akan berlaku itu atas apa yang ia sebut berakhirnya janji Tiongkok membeli ekspor pertanian Amerika, termasuk gandum dan kedelai. Di Kongres, Senator Elizabeth Warren menyebut undang-undang itu langkah maju untuk memastikan teknologi AI tidak dipakai melawan Amerika Serikat, sedangkan Senator Tim Scott mengatakan aturan itu memperkuat kemampuan menjaga teknologi paling canggih Amerika dari tangan lawan dan mempertahankan kepemimpinan global dalam AI.",
+      "Bagi Indonesia dan Asia Tenggara, arti praktisnya ada pada kepatuhan rantai pasok pusat data. Chip canggih yang dibeli untuk pusat data di kawasan ini akan semakin dituntut bisa membuktikan lokasi dan pengguna akhirnya, dan penyelundupan atau pengalihan lewat perantara menjadi risiko hukum yang lebih mahal. Perusahaan yang membangun kapasitas AI di Indonesia perlu menanyakan sejak awal kepada vendor dan penyedia cloud bagaimana verifikasi lokasi, lisensi ekspor, dan audit pengguna akhir ditangani, karena mulai 1 Januari 2027 pertanyaan itu bukan lagi sekadar urusan administratif.",
+    ],
+  },
   {
     slug: "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali",
     judul: "Bank Siaga Siber 24 Jam Selama Nataru, BSSN Catat 3,3 Miliar Lalu Lintas Anomali",

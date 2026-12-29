@@ -6,11 +6,38 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Senin, 28 Desember 2026";
+export const EDITOR_PICKS_DATE = "Selasa, 29 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
+    judul: "ICT Perusahaan Menuju US$88,3 Miliar",
+    ringkasan:
+      "GlobalData memproyeksikan pasar ICT perusahaan Indonesia naik dari US$46,2 miliar pada 2025 menjadi US$88,3 miliar pada 2030, dengan AI tumbuh 46,9 persen setahun. Cloudera mencatat 88 persen organisasi Indonesia menaikkan investasi AI.",
+    kenapaPenting:
+      "Hambatannya kini tata kelola, keahlian, dan biaya menjalankan model, bukan sekadar membeli teknologi. Angka survei anggaran GlobalData tidak punya sampel khusus Indonesia, jadi baca proyeksinya sebagai perkiraan.",
+    slug: "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen",
+  },
+  {
+    no: 2,
+    judul: "IPO Indonesia Sembilan, Malaysia 58",
+    ringkasan:
+      "Exit lewat akuisisi di Asia Tenggara turun hampir separuh ke terendah tujuh tahun menurut DealStreetAsia DATA VANTAGE. Indonesia hanya mencatat sembilan IPO hingga 18 Desember 2026, turun dari 79 pada 2023, jauh di belakang Malaysia yang 58.",
+    kenapaPenting:
+      "Likuiditas ada tetapi terkonsentrasi di sedikit pasar dan sektor. Pencatatan skala menengah dan konsolidator regional terlihat lebih realistis daripada pembeli strategis asing untuk exit berikutnya.",
+    slug: "ipo-indonesia-sembilan-malaysia-58-exit-startup-asia-tenggara-turun",
+  },
+  {
+    no: 3,
+    judul: "Chip AI AS: Blackwell Dilarang ke Tiongkok",
+    ringkasan:
+      "Export Controls Modernization Act of 2026 menjadi undang-undang pada 1 Januari 2027 tanpa tanda tangan Trump, yang memilih tidak menandatangani dan tidak memvetonya. Penjualan Blackwell Nvidia ke Tiongkok dilarang.",
+    kenapaPenting:
+      "Chip yang diekspor wajib punya verifikasi lokasi. Pusat data di Indonesia dan Asia Tenggara perlu memastikan lisensi, lokasi, dan audit pengguna akhir sejak awal pembelian.",
+    slug: "uu-ekspor-chip-ai-as-berlaku-1-januari-tanpa-tanda-tangan-trump-blackwell",
+  },
+  {
+    no: 4,
     judul: "Bank Siaga Siber 24 Jam Nataru",
     ringkasan:
       "OJK meminta perbankan memantau keamanan sistem 24 jam setiap hari selama libur akhir tahun. BSSN mencatat sekitar 3,3 miliar lalu lintas anomali siber hingga pertengahan November 2026, dengan ancaman terbesar berupa malware.",
@@ -19,39 +46,12 @@ export const editorPicks: EditorPick[] = [
     slug: "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali",
   },
   {
-    no: 2,
+    no: 5,
     judul: "Lisensi Berita Meta di Atas US$100 Juta",
     ringkasan:
       "Dokumen pengadilan Entrepreneur Media mengutip kesaksian pimpinan lisensi Meta: lebih dari US$100 juta per tahun untuk kesepakatan berita bagi produk AI. Satu penerbit menerima US$11,2 juta setahun untuk penggunaan real-time.",
     kenapaPenting:
       "Hak melatih model dari arsip penerbit yang sama dihargai tambahan US$4,39 juta per tahun, dan hanya 0,24 persen respons Meta AI dalam satu pengujian internal menyertakan sitasi eksternal. Angka ini versi penggugat, belum diputus hakim.",
     slug: "meta-lisensi-berita-lebih-us100-juta-setahun-dokumen-pengadilan",
-  },
-  {
-    no: 3,
-    judul: "Beasiswa Astra Tutup 31 Desember",
-    ringkasan:
-      "Beasiswa Kuliah Astra YPA-MDR 2027 untuk siswa kelas XII SMA dan SMK binaan yang lulus pada 2027 gelombang berjalannya tutup 31 Desember 2026. Dukungan mencapai Rp230 juta per siswa di Politeknik Astra.",
-    kenapaPenting:
-      "Biaya pendidikan dibebaskan 100 persen, uang saku Rp2,1 juta per bulan, dan asrama enam bulan pertama. Syarat kunci: sekolah binaan YPA-MDR dan nilai rapor kelas X dan XI minimal 75.",
-    slug: "beasiswa-kuliah-astra-ypa-mdr-2027-tutup-31-desember-uang-saku-rp2-1-juta",
-  },
-  {
-    no: 4,
-    judul: "Biznet Gio Jakarta Pulih, Backup Belum",
-    ringkasan:
-      "NEO Virtual Compute Jakarta pulih Sabtu pagi 26 Desember 2026 dan masuk pemantauan, sesudah 12 hari gangguan ransomware. GIO Backup Jawa Barat dan Banten pulih sehari sebelumnya.",
-    kenapaPenting:
-      "NEO Backup masih dipulihkan dan sebagian pelanggan masih sulit mengakses server, jadi status pulih layanan belum berarti situs pelanggan normal. Periksa layanan, data, dan cadangan mandiri sebelum mengembalikan trafik penuh.",
-    slug: "biznet-gio-jakarta-pulih-monitoring-neo-backup-masih-dipulihkan",
-  },
-  {
-    no: 5,
-    judul: "Altman Usul Badan Federal AI",
-    ringkasan:
-      "CEO OpenAI Sam Altman meminta pemerintah Amerika Serikat membentuk badan federal khusus AI pada 23 Desember 2026. Badan itu hanya mengawasi laboratorium tercanggih dan sistem yang mampu menimbulkan bahaya katastrofik.",
-    kenapaPenting:
-      "Sistem tersebut diusulkan mematuhi batas kemampuan bersama dan syarat kasus keselamatan untuk melampauinya. Desakan uji keselamatan kini datang dari perusahaan pembangun modelnya sendiri, bukan hanya regulator.",
-    slug: "sam-altman-usul-badan-federal-ai-batas-kemampuan-model",
   },
 ];

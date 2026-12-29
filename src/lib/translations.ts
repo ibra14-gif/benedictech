@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen": {
+    "judul": "Indonesia Enterprise ICT Market Forecast at $88.3 Billion by 2030, AI Growing 46.9 Percent a Year",
+    "dek": "GlobalData expects Indonesia's enterprise information and communications technology market to rise from $46.2 billion in 2025 to $88.3 billion in 2030. AI is the fastest segment, while a Cloudera report finds 88 percent of Indonesian organisations raised AI investment over the past year.",
+    "isi": [
+        "Indonesia's enterprise technology market is expected to nearly double in five years. GlobalData, a UK-based data and analytics firm, forecasts that Indonesia's enterprise information and communications technology market will grow from $46.2 billion in 2025 to $88.3 billion in 2030. The forecast, published by Tech in Asia on Dec. 22, 2026, was one of the highlights of DailySocial's final edition of the year on Monday, Dec. 28, 2026.",
+        "The growth drivers are named clearly: fintech, e-commerce, data center investment, and wider 5G rollout. AI is expected to be the fastest-growing segment, with a 46.9 percent compound annual growth rate. Cloud computing will account for 18.4 percent of cumulative enterprise ICT revenue from 2025 to 2030, while banking, financial services, and insurance will be the largest customer group at 12.4 percent.",
+        "Company spending on the ground matches that direction, even if returns are uneven. Cloudera's State of Enterprise AI 2026 report, presented by Cloudera Indonesia Country Manager Sherlie Karnidta and reported by IndoTelko, found that 88 percent of Indonesian organisations raised AI investment compared with the previous year, and 70 percent of companies allocate at least $500,000 a year. Globally, 58 percent of companies say the value of AI initiatives roughly matches their cost and only 23 percent say returns exceed spending.",
+        "The biggest barriers are no longer just buying technology. In Indonesia, governance and compliance are the top barrier for 65 percent of organisations, skills shortages are cited by 55 percent, and rising token and inference costs, the cost of running AI models, by 35 percent. Data location and sovereignty requirements shape where AI workloads run for 88 percent of Indonesian respondents. GlobalData also notes that cloud and AI adoption will depend partly on compliance with Indonesia's privacy rules, which favours vendors that build it in early.",
+        "One caution should accompany the big figure. In GlobalData's 2026 ICT survey, 95.7 percent of enterprise ICT decision-makers said their budgets rose from the previous year, but the company did not disclose an Indonesia-specific sample for that number. The $88.3 billion projection is also a forecast, not an achievement. For Indonesian vendors, startups, and technology talent, the message is still concrete: the largest demand comes from finance, cloud, data centers, and AI, and the winners will be those that solve governance, data, and skills, not only those selling the newest model.",
+    ]
+  },
+  "ipo-indonesia-sembilan-malaysia-58-exit-startup-asia-tenggara-turun": {
+    "judul": "Indonesia Counts Nine IPOs, Malaysia 58: Southeast Asia Startup Exits Fall to a Seven-Year Low",
+    "dek": "DealStreetAsia DATA VANTAGE's Southeast Asia Private Equity Readout 2026 records exits through acquisitions in Southeast Asia falling by almost half to a seven-year low. Indonesia counted just nine IPOs as of Dec. 18, 2026, far behind Malaysia's 58.",
+    "isi": [
+        "Dealmaking in Southeast Asia recovered in 2026, but the money is not finding its way back to investors. The Southeast Asia Private Equity Readout 2026 from DATA VANTAGE, DealStreetAsia's data unit, summarised by DailySocial in its final edition of the year on Monday, Dec. 28, 2026, finds that exits through acquisitions fell by almost half to a seven-year low, even as regional mergers and acquisitions grew about 30 percent.",
+        "The drop was driven mainly by foreign buyers. Their acquisitions of private equity backed companies shrank by roughly two-thirds, with technology companies hit hardest. Healthcare exits edged up, while secondary sales, from one investor to another, took a larger share of the total but were fewer in number. The pattern shows how much the region's venture exits still depend on overseas appetite.",
+        "Public markets offered a partial way out, but a narrow one. Thirteen companies backed by private equity or venture capital listed during the year, raising about $2 billion, with count and value both up more than 40 percent while the wider IPO market contracted. Yet Mynt, which runs Philippine e-wallet GCash, made up close to half of that value, and the rest averaged under $100 million. Malaysia and Singapore hosted more than two-thirds of these listings.",
+        "Indonesia lagged furthest in that comparison. Deloitte and exchange data cited in the report count just nine IPOs in Indonesia as of Dec. 18, 2026, down from 79 in 2023 and far behind Malaysia's 58. Private equity firms, meanwhile, were busy buyers themselves: they completed 23 direct acquisitions, the most since at least 2020, though nearly two-thirds were in Singapore. Energy and infrastructure made up almost a quarter of direct private equity acquisitions over the past two years, while healthcare's share dropped from more than a quarter to about a tenth.",
+        "For Indonesian founders and investors, the report's message is plain: liquidity exists but sits in a few markets and sectors, just as boom-era investments mature and funds come under pressure to return capital. The report expects a selective recovery in 2027, helped by Malaysia's listing pipeline, Singapore's push for institutional participation, and Vietnam's reclassification as an emerging market. For now, mid-market listings and regional consolidators look like more realistic exit routes than foreign strategic buyers, so preparation for those routes needs to start earlier.",
+    ]
+  },
+  "uu-ekspor-chip-ai-as-berlaku-1-januari-tanpa-tanda-tangan-trump-blackwell": {
+    "judul": "US AI Chip Export Law Takes Effect Jan. 1 Without Trump's Signature, Blackwell Barred to China",
+    "dek": "President Donald Trump said on Sunday, Dec. 27, 2026, that he will not sign the Export Controls Modernization Act of 2026 but will not veto it either, so the measure becomes law on Jan. 1, 2027. It bans sales of Nvidia's more advanced Blackwell chips to China and requires location verification technology on exported chips.",
+    "isi": [
+        "New, tougher export controls for highly advanced computer chips leaving the United States will become law on Jan. 1, 2027, after President Donald Trump said on Sunday, Dec. 27, 2026, that he is refusing to sign legislation he called ridiculous but allowing it to move forward. The Associated Press reported that Trump chose neither to sign nor veto the Export Controls Modernization Act of 2026.",
+        "The measure passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China. In a post on his social media platform, Trump wrote that he will not sign the measure because it is not necessary and does serious damage to relations with China, but that he will allow the misguided legislation to move forward. AP noted that new laws without Trump's signature are rare: the chip measure would be the third piece of legislation enacted without his signature across his two terms.",
+        "The content is concrete. Exported chips must include location verification technology or other ways to ensure they are not improperly diverted. Penalties for export control violations increase, federal agencies must work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not exported to certain countries, the administration must notify Congress whenever certain chips are approved for sale to China, and sales of Nvidia's more advanced Blackwell chips to China are banned.",
+        "Early reactions are already visible in trade and politics. Beijing had warned of retaliation, and Trump blamed the incoming measure for what he said was China ending its pledge to buy American agriculture exports, including wheat and soybeans. In Congress, Senator Elizabeth Warren said the legislation takes a step forward to ensure AI technology is not used against the United States, while Senator Tim Scott said it strengthens the ability to keep America's most advanced technology out of adversaries' hands and preserves global leadership in AI.",
+        "For Indonesia and Southeast Asia, the practical meaning lies in data center supply chain compliance. Advanced chips bought for data centers in this region will increasingly have to prove their location and end user, and smuggling or diversion through intermediaries becomes a more expensive legal risk. Companies building AI capacity in Indonesia should ask vendors and cloud providers from the start how location verification, export licenses, and end-user audits are handled, because from Jan. 1, 2027 that question is no longer merely administrative.",
+    ]
+  },
   "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali": {
     "judul": "Banks on 24-Hour Cyber Watch Through the Holidays, BSSN Records 3.3 Billion Anomalous Traffic Events",
     "dek": "OJK has asked banks to monitor system security 24 hours a day during the year-end holidays, with mechanisms to delay transactions or temporarily close payment channels when high-risk fraud is detected. Komdigi and Bank Indonesia issued similar directives for electronic system operators and the payment industry.",
@@ -1233,6 +1266,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen": {
+    "judul": "Enterprise ICT Headed for $88.3 Billion",
+    "ringkasan": "GlobalData forecasts Indonesia's enterprise ICT market rising from $46.2 billion in 2025 to $88.3 billion in 2030, with AI growing 46.9 percent a year. Cloudera records 88 percent of Indonesian organisations raising AI investment.",
+    "kenapaPenting": "The barriers are now governance, skills, and the cost of running models, not just buying technology. GlobalData's budget survey figure has no Indonesia-specific sample, so read the forecast as an estimate."
+  },
+  "ipo-indonesia-sembilan-malaysia-58-exit-startup-asia-tenggara-turun": {
+    "judul": "Indonesia Nine IPOs, Malaysia 58",
+    "ringkasan": "Exits through acquisitions in Southeast Asia fell by almost half to a seven-year low, according to DealStreetAsia DATA VANTAGE. Indonesia counted just nine IPOs as of Dec. 18, 2026, down from 79 in 2023, far behind Malaysia's 58.",
+    "kenapaPenting": "Liquidity exists but is concentrated in a few markets and sectors. Mid-market listings and regional consolidators look more realistic than foreign strategic buyers for the next exits."
+  },
+  "uu-ekspor-chip-ai-as-berlaku-1-januari-tanpa-tanda-tangan-trump-blackwell": {
+    "judul": "US AI Chips: Blackwell Barred to China",
+    "ringkasan": "The Export Controls Modernization Act of 2026 becomes law on Jan. 1, 2027 without Trump's signature, as he chose neither to sign nor veto it. Sales of Nvidia Blackwell chips to China are banned.",
+    "kenapaPenting": "Exported chips must carry location verification. Data centers in Indonesia and Southeast Asia need to settle licenses, location, and end-user audits from the start of procurement."
+  },
   "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali": {
     "judul": "Banks on 24-Hour Cyber Watch Through the Holidays",
     "ringkasan": "OJK has asked banks to monitor system security 24 hours a day during the year-end holidays. BSSN recorded around 3.3 billion anomalous cyber traffic events through mid-November 2026, with malware as the biggest threat.",
