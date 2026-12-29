@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Selasa, 29 Desember 2026";
+export const SEED_DATE = "Rabu, 30 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "beasiswa-lpdp-2027-dibuka-6-januari-target-6000-kampus-dalam-negeri-54",
+    judul: "Beasiswa LPDP 2027 Dibuka 6 Januari, Target 6.000 Penerima dan Kampus Dalam Negeri Naik Jadi 54",
+    dek: "LPDP membuka pendaftaran tahap pertama 2027 pada 6 Januari sampai 1 Februari 2027 untuk jenjang magister dan doktor. Targetnya sedikitnya 6.000 penerima sepanjang tahun, dengan minimal 80 persen kuota untuk bidang STEM dan pilihan kampus dalam negeri yang naik dari 16 menjadi 54.",
+    kategori: "Pendidikan",
+    sumber: "Bisnisia.id dari taklimat media LPDP",
+    tanggal: "30 Des 2026",
+    urlSumber:
+      "https://bisnisia.id/beasiswa-lpdp-2027-buka-pada-6-januari-targetkan-6000-penerima",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fakultas_Kedokteran_Universitas_Riau.JPG/960px-Fakultas_Kedokteran_Universitas_Riau.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130303005045",
+    kreditGambar: "D.W. Fisher-Freberg via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Calon mahasiswa magister dan doktor punya tanggal yang perlu ditandai di awal tahun. Lembaga Pengelola Dana Pendidikan (LPDP) Kementerian Keuangan membuka pendaftaran Beasiswa LPDP tahap pertama tahun 2027 pada 6 Januari sampai 1 Februari 2027. Pengumuman itu disampaikan dalam taklimat media di Kantor Kementerian Keuangan, Jakarta, pada Senin, 28 Desember 2026, dan diberitakan Bisnisia.id pada Selasa, 29 Desember 2026.",
+      "Target penerima tahun depan naik. Direktur Utama LPDP Yon Arsal mengatakan LPDP menargetkan sedikitnya 6.000 penerima sepanjang 2027, dibandingkan 5.728 orang pada 2026 dan 4.295 orang pada 2025. Kuota diperkirakan dibagi dalam dua tahap seleksi dengan proporsi masing-masing sekitar 50 persen, atau sekitar 3.000 penerima per tahap, mengikuti hasil seleksi dan kemampuan pendanaan. Yon menekankan basisnya adalah nilai ambang kelulusan, jadi target itu bukan jaminan jumlah akhir.",
+      "Perubahan yang paling terasa ada pada pilihan kampus tujuan. Perguruan tinggi dalam negeri yang dapat dipilih naik dari 16 menjadi 54 kampus yang tersebar di 24 provinsi, dan 26 di antaranya berada di luar Pulau Jawa. Daftar Perguruan Tinggi Utama Dunia juga diperluas menjadi 30 universitas untuk seluruh bidang studi, dengan syarat pendaftar jalur itu memiliki Letter of Acceptance Unconditional, yaitu surat penerimaan tanpa syarat, dari universitas tujuan. Pusat bahasa perguruan tinggi dalam negeri yang diakui untuk syarat bahasa Inggris bertambah dari 35 menjadi 63 di 24 provinsi.",
+      "Arah bidang studinya tetap condong ke sains dan teknologi. LPDP mengalokasikan minimal 80 persen kuota untuk bidang STEM, yaitu sains, teknologi, teknik, dan matematika, beserta bidang terkait. Bidang non-STEM melalui skema SHARE, yang mencakup ilmu sosial, humaniora, seni, keagamaan, dan ekonomi, mendapat alokasi maksimal 20 persen. Alokasi minimal 25 persen bagi kelompok afirmasi dipertahankan, meliputi penyandang disabilitas, masyarakat prasejahtera, masyarakat daerah tertinggal, terdepan, dan terluar termasuk Papua, serta atlet berprestasi kelas dunia. Program gelar ganda dan gelar bersama juga diperluas dari lebih 450 program studi pada 2026 menjadi lebih 700 program studi pada 2027.",
+      "Jadwal seleksinya dibuat lebih pasti bagi yang sudah diterima kampus. Seleksi administrasi berlangsung 2 sampai 24 Februari 2027 dengan pengumuman hasil pada 25 Februari 2027, lalu sanggah dibuka 26 Februari sampai 1 Maret 2027. Hasil seleksi substansi bagi pendaftar ber-LoA Unconditional diumumkan 25 Mei 2027, sedangkan pendaftar tanpa LoA menerima pengumuman 23 Juni 2027, sehingga kelompok pertama berpeluang mulai kuliah paling cepat Juni 2027 dan kelompok kedua Juli 2027. Persyaratan rinci tiap skema perlu dicek di laman resmi LPDP saat pendaftaran dibuka, karena tenggat 1 Februari 2027 hanya berjarak kurang dari sebulan sejak portal dibuka.",
+    ],
+  },
+  {
+    slug: "peta-jalan-iakd-ojk-2027-2031-121-aksi-sid-kripto",
+    judul: "Peta Jalan IAKD OJK 2027 sampai 2031 Siapkan 121 Aksi, Investor Kripto Akan Punya Identitas Tunggal",
+    dek: "Memasuki 2027, OJK mulai menjalankan Peta Jalan IAKD 2027 sampai 2031 dengan 121 rencana aksi dalam empat pilar. Program prioritasnya mencakup pusat perdagangan terpusat, Single Investor Identification untuk investor kripto, dan dana pelindungan konsumen aset kripto, di tengah 23,69 juta akun yang tercatat hingga Oktober 2026.",
+    kategori: "Ekonomi Digital",
+    sumber: "Bareksa dan siaran pers OJK",
+    tanggal: "30 Des 2026",
+    urlSumber:
+      "https://www.bareksa.com/berita/kripto/2026-12-29/peta-jalan-iakd-20272031-arah-baru-kripto-dan-tokenisasi-di-ri",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Three_5_BTC_Casascius_Nickel_Rounds_by_Gage_Skidmore.jpg/960px-Three_5_BTC_Casascius_Nickel_Rounds_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190812204745",
+    kreditGambar: "Gage Skidmore via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Pengawasan kripto dan keuangan digital Indonesia memasuki fase baru pada 2027. Otoritas Jasa Keuangan (OJK) meluncurkan Peta Jalan Pengembangan dan Penguatan Inovasi Teknologi Sektor Keuangan, Aset Keuangan Digital, dan Aset Kripto (IAKD) 2027 sampai 2031 di Jakarta pada Jumat, 11 Desember 2026, dan Bareksa mengulas isinya pada Selasa, 29 Desember 2026. Dokumen itu memuat 121 rencana aksi dalam empat pilar dan tiga fase, menggantikan peta jalan 2024 sampai 2028, menyusul perluasan mandat OJK lewat Undang-Undang Nomor 4 Tahun 2026 tentang perubahan UU Pengembangan dan Penguatan Sektor Keuangan.",
+      "Empat pilarnya adalah penguatan pengaturan dan pengembangan, peningkatan pengawasan dan penegakan hukum, penguatan sistem perizinan dan tata kelola informasi, serta pengembangan inovasi ekosistem IAKD. Fase pertama pada 2027 sampai 2028 berfokus pada penguatan ekosistem, fase kedua pada 2029 sampai 2030 pada akselerasi, dan fase ketiga pada 2031 pada pendalaman dan pertumbuhan berkelanjutan. Kepala Eksekutif Pengawas IAKD OJK Adi Budiarso menjelaskan perubahan undang-undang itu antara lain mengatur peran bursa aset kripto dengan prinsip pusat perdagangan terpusat, penguatan pedagang aset kripto, dan Single Investor Identification (SID), serta mendukung tokenisasi aset riil dan stablecoin.",
+      "Lima program prioritasnya langsung menyentuh investor. Di sisi infrastruktur perdagangan ada Centralized Trading Venue, SID yang membuat identitas investor kripto terintegrasi seperti di pasar modal, dan Dana Pelindungan Konsumen Aset Kripto untuk risiko teknologi dan siber. Di sisi pendalaman pasar ada tokenisasi aset riil, pengembangan stablecoin, dan kajian pusat data serta skor data nasional. Prioritas lain mencakup keamanan siber termasuk persiapan kriptografi pascakuantum, akselerasi inovasi lewat sandbox generasi baru, dan pengawasan yang lebih terukur dengan teknologi pengawasan. OJK belum merinci besaran, sumber, dan jadwal dana pelindungan konsumen tersebut, dan tanggal mulai berlaku SID juga belum diumumkan.",
+      "Skala pasarnya menjelaskan mengapa penataan ini dikejar. OJK mencatat 23,69 juta akun konsumen aset keuangan digital dan aset kripto hingga Oktober 2026, dengan nilai transaksi spot Rp251,27 triliun sepanjang Januari sampai Oktober 2026. Angka transaksi itu masih di bawah capaian enam bulan pertama 2024 sebesar Rp301,75 triliun dan jauh dari target lama Rp1.000 triliun pada 2028, sejalan dengan pasar kripto global yang tertekan sepanjang 2026. Di luar kripto, layanan Pemeringkat Kredit Alternatif telah melayani 268,30 juta permintaan skor kredit hingga Oktober 2026 dan pengguna Penyelenggara Agregasi Jasa Keuangan mencapai 20,41 juta.",
+      "Tujuh peserta ruang uji coba inovasi di bawah pengawasan OJK telah dinyatakan lulus, termasuk stablecoin rupiah, tokenisasi manfaat properti, dan kustodian aset keuangan digital nonperbankan. Bagi investor Indonesia, arti praktis peta jalan ini adalah pengawasan yang lebih ketat dan terpusat, identitas investor yang terintegrasi, dan produk baru yang lebih terarah, tetapi perlindungan dana konsumen baru berlaku setelah aturannya terbit. Untuk saat ini langkah yang tetap berlaku adalah memastikan transaksi kripto dan aset tokenisasi hanya dilakukan melalui pedagang yang berizin dan diawasi OJK.",
+    ],
+  },
+  {
+    slug: "megaspeed-didakwa-singapura-576-server-nvidia-us161-8-juta",
+    judul: "Megaspeed Didakwa di Singapura atas 576 Server Nvidia Senilai US$161,8 Juta, Sidang Lanjut 22 Februari",
+    dek: "Jaksa Singapura mendakwa Megaspeed International pada Senin, 28 Desember 2026, dengan dua dakwaan terkait dugaan pengalihan 576 server berisi chip Nvidia senilai sekitar US$161,8 juta. Kasus ini tidak menyangkut pelanggaran kontrol ekspor AS, dan sidangnya ditunda sampai 22 Februari 2027.",
+    kategori: "Teknologi",
+    sumber: "Reuters via The Hindu BusinessLine",
+    tanggal: "30 Des 2026",
+    urlSumber:
+      "https://www.thehindubusinessline.com/info-tech/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips/article71863906.ece",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marina_Bay_Singapore-3499.jpg/960px-Marina_Bay_Singapore-3499.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240208184636",
+    kreditGambar: "Bijay Chaurasia via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Perusahaan komputasi awan Megaspeed, yang diselidiki atas dugaan membantu menyelundupkan chip Nvidia canggih ke Tiongkok, didakwa jaksa Singapura dengan dua dakwaan pada Senin, 28 Desember 2026, berdasarkan undang-undang penyitaan hasil kejahatan serius. Reuters melaporkan dakwaan itu pada hari yang sama, dan The Hindu BusinessLine menerbitkannya pada 28 Desember 2026. Megaspeed menjadi perusahaan ketujuh yang didakwa dalam penyelidikan ini, bersama lima individu.",
+      "Surat dakwaan yang dilihat Reuters menyebut Megaspeed diduga bersekongkol dengan Aperia International antara Januari dan Mei 2024 untuk mengalihkan server yang diperoleh melalui tindak kriminal. Rinciannya adalah 512 server Dell berisi chip Nvidia H800 senilai total US$142,8 juta dan 64 server Asustek Computer berisi chip H800 senilai US$19,04 juta, yang dialihkan ke Superphi, perusahaan lain yang dituduh Singapura menerima server yang diperoleh secara ilegal dari Aperia International. Kepolisian Singapura menyebut total kasus ini melibatkan pengalihan ilegal 576 server berisi chip Nvidia senilai sekitar US$161,8 juta.",
+      "Penting dicatat, kasus Singapura ini tidak menyangkut pelanggaran kontrol ekspor Amerika Serikat. Dakwaannya memakai undang-undang tentang hasil kejahatan serius seperti korupsi, dan perusahaan yang terbukti bersalah menghadapi denda maksimum S$1 juta, sekitar US$770.000, atau dua kali nilai hasil kejahatan, mana yang lebih tinggi. Aperia International sebelumnya telah didakwa di Singapura karena memperoleh server melalui penipuan dengan representasi palsu, dan menteri dalam negeri Singapura mengatakan server itu mungkin berisi chip AI Nvidia. Chip H800 sendiri adalah chip Nvidia yang diturunkan kemampuannya sesudah chip H100 dan A100 yang lebih kuat dilarang diekspor ke Tiongkok pada akhir 2022, lalu ikut terkena kontrol ekspor AS setahun kemudian.",
+      "Pengacara Megaspeed, Sreenivasan Narayanan, menolak berkomentar, sedangkan Aperia, Superphi, dan Asustek tidak segera menanggapi permintaan komentar. Sidang kasus ini ditunda sampai 22 Februari 2027. Otoritas Singapura telah menyelidiki Megaspeed dan beberapa perusahaan lain sejak Februari 2025 atas dugaan deklarasi palsu terkait pembelian server, menurut kementerian keuangan Singapura, sedangkan otoritas AS telah menyelidiki Megaspeed sejak 2024 atas potensi pelanggaran kontrol ekspor yang membatasi akses Tiongkok ke chip AI canggih.",
+      "Bagi Indonesia, dakwaan ini adalah babak baru dari pengawasan yang sudah menyentuh unit lokalnya. PT Megaspeed International Indonesia masuk daftar hitam ekspor chip AI Amerika Serikat sejak 18 Desember 2026, bersama PT Novagate Cloud Indonesia, karena dinilai berisiko mengalihkan komputasi canggih. Dakwaan di Singapura adalah tuduhan yang belum dibuktikan di pengadilan, bukan vonis, dan perusahaan itu sebelumnya menyatakan menjalankan bisnis yang sah. Namun bagi penyedia pusat data dan pembeli komputasi AI di kawasan ini, pesannya jelas: asal-usul server, deklarasi pembelian, dan pengguna akhir chip canggih kini diperiksa sebagai satu rantai, dan celah dokumentasi bisa berubah menjadi perkara pidana.",
+    ],
+  },
   {
     slug: "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen",
     judul: "Pasar ICT Perusahaan Indonesia Diproyeksi US$88,3 Miliar pada 2030, AI Tumbuh 46,9 Persen Setahun",

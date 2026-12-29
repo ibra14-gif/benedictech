@@ -6,11 +6,38 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Selasa, 29 Desember 2026";
+export const EDITOR_PICKS_DATE = "Rabu, 30 Desember 2026";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
+    judul: "LPDP 2027: 6.000 Penerima, 54 Kampus",
+    ringkasan:
+      "Pendaftaran Beasiswa LPDP tahap pertama 2027 dibuka 6 Januari sampai 1 Februari 2027 untuk magister dan doktor, dengan target sedikitnya 6.000 penerima. Pilihan kampus dalam negeri naik dari 16 menjadi 54 di 24 provinsi.",
+    kenapaPenting:
+      "Minimal 80 persen kuota untuk STEM dan maksimal 20 persen untuk SHARE, jadi pilihan bidang menentukan peluang. Tenggatnya kurang dari sebulan sejak portal dibuka, dokumen perlu disiapkan sekarang.",
+    slug: "beasiswa-lpdp-2027-dibuka-6-januari-target-6000-kampus-dalam-negeri-54",
+  },
+  {
+    no: 2,
+    judul: "Kripto Diatur: 121 Aksi OJK",
+    ringkasan:
+      "Peta Jalan IAKD OJK 2027 sampai 2031 memuat 121 rencana aksi dalam empat pilar, dengan 23,69 juta akun kripto dan aset digital tercatat hingga Oktober 2026. Transaksi spot Januari sampai Oktober 2026 mencapai Rp251,27 triliun.",
+    kenapaPenting:
+      "Investor kripto akan punya identitas tunggal seperti di pasar modal, ditambah pusat perdagangan terpusat dan dana pelindungan konsumen. Besaran dana dan tanggal SID belum diumumkan, jadi jangan anggap sudah berlaku.",
+    slug: "peta-jalan-iakd-ojk-2027-2031-121-aksi-sid-kripto",
+  },
+  {
+    no: 3,
+    judul: "Megaspeed Didakwa 576 Server Nvidia",
+    ringkasan:
+      "Jaksa Singapura mendakwa Megaspeed atas dugaan pengalihan 576 server berisi chip Nvidia H800 senilai sekitar US$161,8 juta ke Superphi pada 2024. Sidang ditunda sampai 22 Februari 2027.",
+    kenapaPenting:
+      "Kasus Singapura ini soal hasil kejahatan, bukan pelanggaran kontrol ekspor AS, dan masih tuduhan yang belum terbukti. Unit Indonesia Megaspeed sudah masuk daftar hitam ekspor AS sejak 18 Desember 2026.",
+    slug: "megaspeed-didakwa-singapura-576-server-nvidia-us161-8-juta",
+  },
+  {
+    no: 4,
     judul: "ICT Perusahaan Menuju US$88,3 Miliar",
     ringkasan:
       "GlobalData memproyeksikan pasar ICT perusahaan Indonesia naik dari US$46,2 miliar pada 2025 menjadi US$88,3 miliar pada 2030, dengan AI tumbuh 46,9 persen setahun. Cloudera mencatat 88 persen organisasi Indonesia menaikkan investasi AI.",
@@ -19,39 +46,12 @@ export const editorPicks: EditorPick[] = [
     slug: "pasar-ict-perusahaan-indonesia-us88-3-miliar-2030-ai-tumbuh-46-9-persen",
   },
   {
-    no: 2,
+    no: 5,
     judul: "IPO Indonesia Sembilan, Malaysia 58",
     ringkasan:
       "Exit lewat akuisisi di Asia Tenggara turun hampir separuh ke terendah tujuh tahun menurut DealStreetAsia DATA VANTAGE. Indonesia hanya mencatat sembilan IPO hingga 18 Desember 2026, turun dari 79 pada 2023, jauh di belakang Malaysia yang 58.",
     kenapaPenting:
       "Likuiditas ada tetapi terkonsentrasi di sedikit pasar dan sektor. Pencatatan skala menengah dan konsolidator regional terlihat lebih realistis daripada pembeli strategis asing untuk exit berikutnya.",
     slug: "ipo-indonesia-sembilan-malaysia-58-exit-startup-asia-tenggara-turun",
-  },
-  {
-    no: 3,
-    judul: "Chip AI AS: Blackwell Dilarang ke Tiongkok",
-    ringkasan:
-      "Export Controls Modernization Act of 2026 menjadi undang-undang pada 1 Januari 2027 tanpa tanda tangan Trump, yang memilih tidak menandatangani dan tidak memvetonya. Penjualan Blackwell Nvidia ke Tiongkok dilarang.",
-    kenapaPenting:
-      "Chip yang diekspor wajib punya verifikasi lokasi. Pusat data di Indonesia dan Asia Tenggara perlu memastikan lisensi, lokasi, dan audit pengguna akhir sejak awal pembelian.",
-    slug: "uu-ekspor-chip-ai-as-berlaku-1-januari-tanpa-tanda-tangan-trump-blackwell",
-  },
-  {
-    no: 4,
-    judul: "Bank Siaga Siber 24 Jam Nataru",
-    ringkasan:
-      "OJK meminta perbankan memantau keamanan sistem 24 jam setiap hari selama libur akhir tahun. BSSN mencatat sekitar 3,3 miliar lalu lintas anomali siber hingga pertengahan November 2026, dengan ancaman terbesar berupa malware.",
-    kenapaPenting:
-      "Bank wajib punya mekanisme menunda transaksi atau menutup sementara kanal pembayaran bila terdeteksi fraud berisiko tinggi, dan tanggung jawab keamanan tidak beralih ke vendor. Nasabah tetap jangan berikan OTP atau PIN kepada siapa pun.",
-    slug: "bank-siaga-siber-24-jam-nataru-ojk-komdigi-bi-3-3-miliar-anomali",
-  },
-  {
-    no: 5,
-    judul: "Lisensi Berita Meta di Atas US$100 Juta",
-    ringkasan:
-      "Dokumen pengadilan Entrepreneur Media mengutip kesaksian pimpinan lisensi Meta: lebih dari US$100 juta per tahun untuk kesepakatan berita bagi produk AI. Satu penerbit menerima US$11,2 juta setahun untuk penggunaan real-time.",
-    kenapaPenting:
-      "Hak melatih model dari arsip penerbit yang sama dihargai tambahan US$4,39 juta per tahun, dan hanya 0,24 persen respons Meta AI dalam satu pengujian internal menyertakan sitasi eksternal. Angka ini versi penggugat, belum diputus hakim.",
-    slug: "meta-lisensi-berita-lebih-us100-juta-setahun-dokumen-pengadilan",
   },
 ];
