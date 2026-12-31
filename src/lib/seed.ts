@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Rabu, 30 Desember 2026";
+export const SEED_DATE = "Kamis, 31 Desember 2026";
 
 export const articles: Article[] = [
+  {
+    slug: "indonesia-182-pusat-data-800-mw-pipeline-1-3-gw-batam-nvidia-us4-5-miliar",
+    judul: "Indonesia Punya 182 Pusat Data Berkapasitas 800 MW, Pipeline Investasi Tambah 1,3 GW dan Proyek Batam US$4,5 Miliar Masuk Konstruksi",
+    dek: "Pemerintah memaparkan skala pusat data nasional pada Rabu, 30 Desember 2026: 182 fasilitas, 94 di Jakarta dan 16 di Batam, dengan kapasitas beroperasi sekitar 800 MW dan tambahan pipeline investasi hingga 1,3 GW. Chip NVIDIA ditegaskan dipakai untuk pusat data domestik, bukan diekspor kembali.",
+    kategori: "Teknologi",
+    sumber: "Siaran pers Kementerian Koordinator Bidang Perekonomian",
+    tanggal: "31 Des 2026",
+    urlSumber:
+      "https://ekon.go.id/publikasi/detail/7329/menko-airlangga-indonesia-siap-perkuat-ekosistem-data-center-dan-semikonduktor-dorong-kemitraan-strategis-dengan-amerika-serikat",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/960px-BalticServers_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    kreditGambar: "BalticServers.com via Wikimedia Commons (CC BY-SA 3.0)",
+    isi: [
+      "Ambisi kecerdasan buatan Indonesia kini punya angka dasar yang resmi. Kementerian Koordinator Bidang Perekonomian menyatakan pada Rabu, 30 Desember 2026, Indonesia memiliki 182 pusat data (data center), dengan konsentrasi terbesar di Jakarta sebanyak 94 fasilitas dan Batam sebanyak 16 fasilitas. Kapasitas pusat data yang beroperasi mencapai sekitar 800 megawatt (MW), dengan tambahan kapasitas dalam pipeline investasi hingga 1,3 gigawatt (GW), atau lebih dari satu setengah kali kapasitas yang sudah berjalan.",
+      "Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengaitkan infrastruktur itu dengan target pertumbuhan ekonomi di atas 8 persen. Menurut dia, ekonomi digital adalah salah satu pengungkitnya, kuncinya adalah AI, dan AI hanya ada bila infrastruktur pusat datanya baik. Pemerintah menyebut dukungan yang disiapkan meliputi kepastian regulasi, infrastruktur, konektivitas telekomunikasi, ketersediaan energi, dan pengembangan sumber daya manusia, dengan transparansi dan keselarasan terhadap model bisnis perusahaan teknologi global tanpa mengabaikan kepentingan nasional.",
+      "Bagian paling sensitif dari pernyataan itu menyangkut chip Amerika Serikat. Airlangga menegaskan Indonesia memiliki landasan kemitraan perdagangan dengan AS melalui Agreement on Reciprocal Trade (ART) yang memuat klausul digital, sehingga posisi Indonesia relatif aman di tengah kebijakan pengendalian ekspor chip AS. Perhatian utama pemerintah AS, kata dia, adalah praktik transshipment, yaitu chip masuk ke satu negara lalu dikirim ke negara lain untuk menghindari pembatasan ekspor. Indonesia menjawab bahwa pemanfaatan chip NVIDIA diarahkan untuk kebutuhan operasional pusat data domestik, bukan untuk diekspor kembali, sejalan dengan prinsip transparansi, verifikasi pengguna akhir, dan due diligence.",
+      "Investasi yang disebut paling konkret berada di Batam. Proyek pusat data yang memanfaatkan teknologi NVIDIA di kawasan Kabil, Batam, senilai US$4,5 miliar disebut telah memasuki tahap konstruksi, dan pemerintah menyiapkan Kawasan Ekonomi Khusus di wilayah tersebut untuk mendukung investasi berbasis teknologi. Pemerintah juga tengah menyiapkan regulasi tata kelola pemanfaatan perangkat komputasi berperforma tinggi di pusat data, sementara rencana Amazon Web Services memasukkan GPU refurbished ke pusat data di Indonesia masih dikaji dari sisi kelayakan teknis, keamanan, dan kepatuhan standar, jadi belum merupakan persetujuan.",
+      "Di luar pusat data, pemerintah membuka peluang keterlibatan yang lebih dalam di rantai pasok semikonduktor lewat inisiatif Pax Silica, dari produksi ingot silikon dan pemrosesan wafer sampai Assembly, Testing, and Packaging (ATP), disertai penguatan Strategic Trade Management untuk menjaga kepercayaan mitra internasional. Bagi pembaca, arti praktisnya ada dua: kapasitas komputasi AI di dalam negeri berpotensi berlipat bila pipeline 1,3 GW benar-benar terbangun, dan kelancaran pasokan chip canggih ke Indonesia kini bergantung pada seberapa meyakinkan verifikasi pengguna akhir yang dijanjikan pemerintah.",
+    ],
+  },
+  {
+    slug: "ihsg-tutup-2026-di-5151-naik-0-60-persen-hari-terakhir-turun-40-4-persen-setahun",
+    judul: "IHSG Tutup 2026 di 5.151, Naik 0,60 Persen di Hari Terakhir tetapi Turun 40,4 Persen Sepanjang Tahun",
+    dek: "Perdagangan terakhir Bursa Efek Indonesia tahun 2026 pada Rabu, 30 Desember 2026, ditutup menguat 30,89 poin ke 5.151,49 dengan nilai transaksi Rp24,3 triliun. Sepanjang tahun indeks terkoreksi 40,4 persen, berlawanan dengan S&P 500 yang naik 8,0 persen, sementara rupiah terdepresiasi 10,6 persen.",
+    kategori: "Bisnis",
+    sumber: "Investor.id dan riset Ajaib Sekuritas",
+    tanggal: "31 Des 2026",
+    urlSumber:
+      "https://investor.id/market/467702/bursa-akhiri-2026-dengan-semringah-4-saham-sentuh-ara",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jakarta_Skyline_Part_2.jpg/960px-Jakarta_Skyline_Part_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    kreditGambar: "yohanes budiyanto via Wikimedia Commons (CC BY 2.0)",
+    isi: [
+      "Bursa Indonesia mengakhiri 2026 di zona hijau, tetapi tahunnya tetap berat. Indeks Harga Saham Gabungan (IHSG) ditutup menguat 30,89 poin atau 0,60 persen ke level 5.151,49 pada perdagangan terakhir tahun ini, Rabu, 30 Desember 2026, setelah bergerak antara level terendah 5.103,97 dan tertinggi 5.168,96. Sebanyak 370 saham naik, 303 turun, dan 273 stagnan, dengan total nilai transaksi Rp24,3 triliun menurut investor.id. Bursa libur pada 31 Desember 2026 sampai 1 Januari 2027 dan kembali dibuka pada Senin, 4 Januari 2027.",
+      "Kenaikan hari terakhir tidak mengubah potret setahun. Riset Ajaib Sekuritas mencatat IHSG terkoreksi 40,4 persen secara year-to-date sepanjang 2026, berbanding terbalik dengan indeks S&P 500 Amerika Serikat yang menguat 8,0 persen per 29 Desember 2026. Perbedaan itu menunjukkan faktor spesifik Indonesia di luar sentimen global, termasuk isu transparansi dan tata kelola yang menjadi sorotan penyedia indeks global seperti MSCI dan FTSE. Aliran dana asing tercatat keluar sebesar Rp131,5 triliun di pasar reguler dan Rp103 triliun di seluruh pasar.",
+      "Tekanan globalnya sendiri nyata. Harga minyak Brent naik 46,9 persen sepanjang tahun ke US$89,37 per barel per 29 Desember 2026, setelah sempat mencapai puncak US$138,21 per barel pada April, dengan disrupsi Selat Hormuz sebagai titik awal kenaikan harga minyak, inflasi, dan suku bunga global. The Federal Reserve menaikkan suku bunga 50 basis poin menjadi 4,00 sampai 4,25 persen dan yield US Treasury 10 tahun naik 89 basis poin ke 5,07 persen. Di komoditas, emas terkoreksi 18,3 persen ke US$3.586 per ons dan nikel turun 11,3 persen, sementara crude palm oil naik 14,5 persen.",
+      "Di dalam negeri, transmisi kenaikan suku bunga global berjalan lewat nilai tukar. Rupiah terdepresiasi 10,6 persen ke sekitar Rp18.495 per dolar AS per 30 Desember 2026 menurut Ajaib, dan Bank Indonesia menaikkan BI-Rate kumulatif 150 basis poin menjadi 6,25 persen sejak Mei 2026 untuk stabilisasi rupiah. Yield obligasi pemerintah Indonesia tenor 10 tahun naik 208 basis poin ke 8,15 persen, sehingga selisihnya terhadap US Treasury 10 tahun melebar dari 189 menjadi 308 basis poin, yang mengindikasikan kenaikan premi risiko Indonesia.",
+      "Jawaban regulator adalah reformasi pasar modal. Dalam konferensi pers penutupan perdagangan 2026, Bursa Efek Indonesia memaparkan langkah menjawab perhatian MSCI, antara lain pembukaan data pemegang saham di atas 1 persen, penggunaan 39 klasifikasi investor, pengumuman High Shareholding Concentration, penghapusan ketentuan harga minimum Rp50, dan mempertahankan free float 15 persen. Otoritas Jasa Keuangan mencatat 49 dari 57 subprogram reformasi selesai sepanjang 2026 dengan denda sekitar Rp2,6 triliun, dan konsultasi dengan MSCI masih berlangsung hingga 30 April 2027. Bagi investor, 2027 akan ditentukan oleh arah harga minyak, stabilitas rupiah, kebijakan suku bunga Bank Indonesia dan The Fed, serta keputusan penyedia indeks global itu.",
+    ],
+  },
+  {
+    slug: "cloudera-88-persen-organisasi-indonesia-naikkan-investasi-ai-65-persen-terhambat-tata-kelola",
+    judul: "Cloudera: 88 Persen Organisasi Indonesia Naikkan Investasi AI, tetapi 65 Persen Terhambat Tata Kelola dan 55 Persen Kekurangan Keterampilan",
+    dek: "Laporan State of Enterprise AI 2026 dari Cloudera yang dirilis di Jakarta pada Rabu, 30 Desember 2026, menemukan 88 persen organisasi di Indonesia meningkatkan investasi AI dan 70 persen mengalokasikan sedikitnya US$500.000 per tahun. Hambatan terbesarnya bukan model, melainkan tata kelola, kedaulatan data, dan keterampilan.",
+    kategori: "AI",
+    sumber: "Investor.id dari laporan Cloudera",
+    tanggal: "31 Des 2026",
+    urlSumber:
+      "https://investor.id/business/467708/perusahaan-perlu-tinjau-ulang-strategi-investasi-teknologi",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Journalism_and_Artificial_Intelligence_%2853910988565%29.jpg/960px-Journalism_and_Artificial_Intelligence_%2853910988565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    kreditGambar: "Embaixada dos EUA - Brasil via Wikimedia Commons (domain publik)",
+    isi: [
+      "Perusahaan Indonesia sedang menggelontorkan uang ke kecerdasan buatan, tetapi laporan terbaru Cloudera menunjukkan uang bukan lagi hambatan utamanya. Laporan State of Enterprise AI 2026: The New Rules of Scale, yang disampaikan di Jakarta pada Rabu, 30 Desember 2026, menemukan 88 persen organisasi di Indonesia telah meningkatkan investasi AI mereka, dan 70 persen di antaranya mengalokasikan sedikitnya US$500.000 per tahun, atau sekitar Rp9,2 miliar, untuk teknologi tersebut.",
+      "Country Manager Cloudera Indonesia Sherlie Karnidta mengingatkan peningkatan investasi tidak selalu berjalan seiring dengan peningkatan imbal hasil. Salah satu tantangan utamanya adalah biaya operasional AI, khususnya biaya token dan inference, yaitu biaya menjalankan model untuk menghasilkan jawaban. Secara global 89 persen perusahaan yang disurvei mengaku pernah membatasi atau merancang ulang penggunaan AI karena kenaikan biaya, sementara hanya 19 persen yang secara konsisten memantau pengeluaran token dan inference. Di Indonesia, 35 persen organisasi menyebut biaya tersebut sebagai salah satu hambatan utama meningkatkan skala penerapan AI.",
+      "Keandalan juga belum beres. Cloudera menemukan 98 persen perusahaan secara global pernah menarik kembali setidaknya satu deployment AI mereka akibat kegagalan, halusinasi AI, atau perilaku sistem yang tidak terduga. Artinya keberhasilan AI tidak cukup diukur dari hasil pengembangan atau uji coba awal, karena sistem harus bekerja konsisten, akurat, dan andal di lingkungan bisnis sebenarnya, dengan fondasi data yang kuat, pengujian yang memadai, dan keterlibatan manusia dalam keputusan yang membutuhkan akurasi dan akuntabilitas.",
+      "Hambatan terbesar di Indonesia justru bersifat kelembagaan. Sebanyak 65 persen organisasi mengidentifikasi tata kelola dan kepatuhan sebagai hambatan meningkatkan skala AI, sementara integrasi data dan kedaulatan data masing-masing disebut oleh 45 persen responden. Sebanyak 88 persen organisasi menyatakan persyaratan lokasi penyimpanan data, kedaulatan data, atau yurisdiksi memengaruhi penempatan beban kerja AI mereka, sehingga perusahaan membutuhkan infrastruktur fleksibel di cloud, pusat data privat, maupun on-premises tanpa mengorbankan keamanan, kepatuhan, dan performa.",
+      "Faktor manusianya sama menentukan: 55 persen organisasi di Indonesia menyebut keterbatasan keterampilan dan keahlian sebagai salah satu kendala utama. Sherlie menilai investasi teknologi perlu diimbangi pengembangan kompetensi karyawan agar perusahaan mampu mengelola, mengawasi, dan memaksimalkan AI, karena tanpa talenta yang memadai investasi besar belum tentu menjadi manfaat bisnis. Bagi pembaca yang bekerja atau melamar di perusahaan pengguna AI, pesannya jelas: keterampilan tata kelola data, evaluasi model, dan pengawasan biaya inference kini sama dicarinya dengan kemampuan membangun model itu sendiri.",
+    ],
+  },
   {
     slug: "beasiswa-lpdp-2027-dibuka-6-januari-target-6000-kampus-dalam-negeri-54",
     judul: "Beasiswa LPDP 2027 Dibuka 6 Januari, Target 6.000 Penerima dan Kampus Dalam Negeri Naik Jadi 54",
