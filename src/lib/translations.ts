@@ -8,6 +8,39 @@ export type ArticleTranslation = {
 };
 
 export const articleTranslationsEn: Record<string, ArticleTranslation> = {
+  "bitcoin-jatuh-di-bawah-us48-000-as-israel-serang-iran-minyak-naik": {
+    "judul": "Bitcoin Falls Below $48,000 as US and Israel Strike Iran, Oil Up About 5 Percent",
+    "dek": "The United States and Israel struck multiple targets in Iran on Friday evening, Jan. 1, 2027, according to Axios as carried by Reuters. Bitcoin fell from $49,090 to a low of $47,155 on Binance, while US crude rose about 5 percent to around $84.85 a barrel.",
+    "isi": [
+        "2027 opened for crypto markets with a geopolitical shock. The United States and Israel struck multiple targets in Iran on Friday evening, Jan. 1, 2027, according to Axios citing a US official and an Israeli source, a report also carried by Reuters. The New York Post said President Donald Trump ordered the attacks and US lawmakers had been told. Explosions were reported in Tehran, Mashhad, Karaj, and Tabriz, but what was hit and how badly was not clear in the first reports. The strikes came less than a day after Trump told reporters there was nothing imminent.",
+        "Bitcoin moved first, before the strikes were confirmed. On Binance it stood at $49,090 at 3 p.m. Eastern Time, then fell to about $47,880 by 5:30 p.m. as reports of possible strikes circulated. Two minutes after reports of explosions and strikes came in, it touched a low of $47,155 at 5:43 p.m., down 3.9 percent from that afternoon level, before recovering about $400 by 6 p.m. On Coinbase the low was $47,106 in the same minute. All of this happened on a holiday, when fewer people trade and prices can jump around more.",
+        "Some of the selling was not a choice. Traders who bet on a higher price with borrowed funds are closed out when the price falls too far, and CryptoPotato, using CoinGlass data, counted more than $159 million of those bets closed across the crypto market in one hour, before the strikes were reported. That figure explains why Bitcoin's fall felt sharper than the news that triggered it: leveraged positions amplify the first move, and forced closings add the next round of selling pressure.",
+        "The more important channel for Indonesian readers is oil. The US crude contract on Binance, which trades through the holiday, was at about $84.85 a barrel just before 6 p.m. Eastern, up about 5 percent from $80.82 a day earlier, on top of Thursday's 5.9 percent jump. The same day, two tankers were hit near Oman and Iran's military said four others struck mines close to the Strait of Hormuz, the narrow sea route for much of the Gulf's oil. Dearer oil lifts fuel prices and inflation, and higher interest rates make a non-yielding asset like Bitcoin less attractive.",
+        "Iran had warned against this. Mohsen Rezaei, who runs its Supreme National Security Council, said new aggression would meet a new level of power and offensive capability. The first things to watch are Iran's answer and whether oil keeps moving through the strait, because that is where the impact reaches energy prices and the rupiah. US stock markets reopen on Monday, Jan. 4, 2027, the same day the Indonesia Stock Exchange reopens, so the equity market reaction to these strikes will only be readable at the start of the week.",
+    ]
+  },
+  "telkom-akses-telkominfra-merger-efektif-1-januari-2027-tlkm-30": {
+    "judul": "Telkom Akses and Telkominfra Merge Effective Jan. 1, 2027, One Door for Fiber and Non-Fiber",
+    "dek": "PT Telkom Indonesia targeted the merger of Telkom Akses and Telkominfra to take effect on Friday, Jan. 1, 2027, with Telkom Akses as the surviving entity. The merger deed was signed in Jakarta on Thursday, Dec. 31, 2026.",
+    "isi": [
+        "PT Telkom Indonesia (Persero) Tbk targeted the merger of two of its subsidiaries, PT Telkom Akses and PT Infrastruktur Telekomunikasi Indonesia (Telkominfra), to take effect on Friday, Jan. 1, 2027. The step is directed at widening network infrastructure services for mobile operators, internet providers, and corporate customers. The merger deed was signed in Jakarta on Thursday, Dec. 31, 2026, by Telkom Akses chief Irphan Wijaya and Telkominfra chief Marfani, after the corporate action plan was announced on Oct. 30, 2026.",
+        "In Telkom's official statement dated Dec. 31, 2026, Telkom Akses is named as the entity receiving the merger. That means once the merger is effective, Telkominfra's business activities continue inside Telkom Akses rather than running as a separate company. In the disclosure document of the same date, Telkom explained that integration will proceed in stages and the effective date still depends on the required approvals and applicable provisions, so the key word is targeted effectiveness, not unconditional certainty.",
+        "The two entities have handled different but related segments. Telkom Akses works in building and maintaining fiber optic networks, while Telkominfra handles, among other things, BTS infrastructure, telecommunications towers, IP radio, submarine cable systems, and power supply facilities. Telkom's Director of Strategic Business Development and Portfolio, Seno Soemadji, summed up the reasoning in one line: Telkom Akses is strong in fiber, Telkominfra is strong in non-fiber, and customers need both.",
+        "Telkom hopes the merger lets business customers obtain more kinds of network services from one partner, from construction through maintenance. The company also targets savings through arranging procurement of goods and services, managing work partners, and coordinating projects. For customers, service continuity is the concern during the transition, and Telkom said the two companies are aligning operational processes and service coordination so customer and business partner needs stay handled.",
+        "The merger is part of the TLKM 30 programme, directed at simplifying the subsidiary structure and clarifying the division of functions within the Telkom group. One point retail readers should note: the official statement on the merger contains no change to retail internet tariffs. The promised impact sits with business customers and internal group efficiency, while whether procurement and project coordination savings actually materialise can only be judged from performance reports after integration is under way.",
+    ]
+  },
+  "grok-5-beta-spacex-skor-60-indeks-artificial-analysis-akses-terbatas": {
+    "judul": "Grok 5 Enters Closed Beta, Scores 60 on the Artificial Analysis Index but Access Stays Limited",
+    "dek": "SpaceX launched Grok 5 in a closed beta for coding, engineering, and knowledge work. At maximum effort the model scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7, but API access is limited to selected enterprise teams.",
+    "isi": [
+        "SpaceX opened 2027 with its new AI model. The company launched Grok 5 in a closed beta and describes it as built for coding, engineering, and knowledge work. Readers who want to try it can request access on Grok's beta page, but this launch is not a general opening: access remains limited, and no date for wide availability was announced in the launch report.",
+        "The speed claims come from the company's own early testing. In Grok Bot tests, SpaceX says the first response arrived about 60 percent faster and turns ran about 25 to 40 percent faster overall. In Grok Build, accounts with beta access can select Grok 5 in the model picker and choose from four effort levels, letting users trade speed against depth of reasoning depending on the task at hand.",
+        "The most quoted figure is its benchmark score. At maximum effort, Grok 5 scored 60 on the Artificial Analysis Intelligence Index in SpaceX's comparison table, up sharply from 34 for Grok 4.7 at its xhigh setting. That put it one point above Gemini 4 Neon and one point below GPT-6.3 Astra, while Claude Opus 5.6 led the group at 65. Grok 5 also posted the highest score in the table on TeslaBench, a test based on embedded software work for Tesla vehicles and Optimus robots.",
+        "Two important notes accompany those numbers. First, the comparison table was published by SpaceX itself, so rival scores in it should be read as company claims until independent testing confirms them at the same settings. Second, the TeslaBench lead shows strength on engineering tasks close to the SpaceX and Tesla businesses, and that does not necessarily transfer intact to office work or general coding at other companies.",
+        "On pricing and access, SpaceX says developers get a 50 percent discount on API pricing and higher usage limits during the beta, but API access is limited to selected enterprise teams. For Indonesian teams evaluating AI models for products or internal work, the practical meaning is simple: Grok 5 belongs on the watch list because its score jump is large, but an adoption decision is better made after wider access and independent test results, not on the launch table alone.",
+    ]
+  },
   "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun": {
     "judul": "Three Economic Policies Take Effect Today: Mandatory DSI Single-Window Exports, IEU-CEPA, Rp31.7 Trillion Stimulus",
     "dek": "The government confirmed three policy packages take effect on Friday, Jan. 1, 2027: single-window natural resource exports through PT Danantara Sumberdaya Indonesia, IEU-CEPA implementation, and a Rp31.7 trillion stimulus covering apprenticeships for 150,000 people and vocational training for 300,000 participants.",
@@ -1365,6 +1398,21 @@ export type EditorPickTranslation = {
 };
 
 export const editorPickTranslationsEn: Record<string, EditorPickTranslation> = {
+  "bitcoin-jatuh-di-bawah-us48-000-as-israel-serang-iran-minyak-naik": {
+    "judul": "Bitcoin Below $48,000",
+    "ringkasan": "The US and Israel struck multiple targets in Iran on Friday evening, Jan. 1, 2027. Bitcoin fell to a low of $47,155 on Binance and US crude rose about 5 percent to around $84.85 a barrel.",
+    "kenapaPenting": "The impact channel for Indonesia is oil and the Strait of Hormuz, not crypto alone. The equity reaction will only be readable on Monday, Jan. 4, 2027, when US markets and the IDX reopen.",
+  },
+  "telkom-akses-telkominfra-merger-efektif-1-januari-2027-tlkm-30": {
+    "judul": "Telkom Akses and Telkominfra Merge",
+    "ringkasan": "The merger of two Telkom subsidiaries was targeted to take effect on Jan. 1, 2027, with Telkom Akses as the surviving entity, combining fiber and non-fiber strength in one network services partner.",
+    "kenapaPenting": "Integration proceeds in stages and the effective date depends on applicable approvals. The official statement contains no retail internet tariff change.",
+  },
+  "grok-5-beta-spacex-skor-60-indeks-artificial-analysis-akses-terbatas": {
+    "judul": "Grok 5 Beta: Score 60, Limited Access",
+    "ringkasan": "SpaceX launched Grok 5 in a closed beta for coding, engineering, and knowledge work, scoring 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7.",
+    "kenapaPenting": "The comparison table was published by SpaceX itself and the API is only for selected enterprise teams. Adoption decisions should wait for wider access and independent tests.",
+  },
   "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun": {
     "judul": "Three Policies Take Effect Today",
     "ringkasan": "DSI single-window exports enter their mandatory phase, IEU-CEPA begins implementation, and the Rp31.7 trillion stimulus runs from Jan. 1, 2027. National Apprenticeships are prepared for 150,000 people and National Vocational Training for 300,000 participants.",

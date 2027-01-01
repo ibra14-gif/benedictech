@@ -11,9 +11,63 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Jumat, 1 Januari 2027";
+export const SEED_DATE = "Sabtu, 2 Januari 2027";
 
 export const articles: Article[] = [
+  {
+    slug: "bitcoin-jatuh-di-bawah-us48-000-as-israel-serang-iran-minyak-naik",
+    judul: "Bitcoin Jatuh di Bawah US$48.000 Saat AS dan Israel Menyerang Iran, Minyak Naik Sekitar 5 Persen",
+    dek: "Amerika Serikat dan Israel menyerang sejumlah target di Iran pada Jumat malam, 1 Januari 2027, menurut Axios yang dikutip Reuters. Bitcoin turun dari US$49.090 ke titik rendah US$47.155 di Binance, sementara minyak mentah AS naik sekitar 5 persen ke kisaran US$84,85 per barel.",
+    kategori: "Ekonomi Digital",
+    sumber: "Coiners News dari Axios, Reuters, dan data Binance",
+    tanggal: "2 Jan 2027",
+    urlSumber: "https://www.coiners.io/news/us-israel-strike-iran-bitcoin-oil-2027-01-01",
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bitcoin_%2850799812413%29.jpg/960px-Bitcoin_%2850799812413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220731163940",
+    kreditGambar: "Jorge Franganillo via Wikimedia Commons (CC BY 2.0)",
+    isi: [
+      "Tahun 2027 dibuka pasar kripto dengan guncangan geopolitik. Amerika Serikat dan Israel menyerang sejumlah target di Iran pada Jumat malam, 1 Januari 2027, menurut laporan Axios yang mengutip pejabat AS dan sumber Israel, dan laporan itu juga dibawa Reuters. New York Post menyebut Presiden Donald Trump memerintahkan serangan tersebut dan anggota parlemen AS telah diberi tahu. Ledakan dilaporkan di Teheran, Mashhad, Karaj, dan Tabriz, tetapi target yang dihantam dan tingkat kerusakannya belum jelas dalam laporan awal. Serangan itu datang kurang dari sehari sesudah Trump mengatakan kepada wartawan tidak ada yang akan segera terjadi.",
+      "Bitcoin bergerak lebih dulu sebelum serangan terkonfirmasi. Di Binance, harganya berada di US$49.090 pada pukul 15.00 waktu Timur AS, lalu turun ke sekitar US$47.880 pada pukul 17.30 ketika kabar serangan yang mungkin dekat beredar. Dua menit sesudah laporan ledakan dan serangan masuk, harga menyentuh titik rendah US$47.155 pada pukul 17.43, turun 3,9 persen dari posisi sore itu, sebelum memulihkan sekitar US$400 menjelang pukul 18.00. Di Coinbase titik rendahnya US$47.106 pada menit yang sama. Semua itu terjadi pada hari libur, ketika pelaku pasar lebih sedikit dan harga lebih mudah melonjak.",
+      "Sebagian penjualan bukan pilihan. Pedagang yang bertaruh harga naik dengan dana pinjaman ditutup paksa ketika harga jatuh terlalu jauh, dan CryptoPotato dengan data CoinGlass menghitung lebih dari US$159 juta posisi semacam itu ditutup di pasar kripto dalam satu jam, sebelum serangan dilaporkan. Angka itu menjelaskan mengapa penurunan Bitcoin terasa lebih tajam daripada berita yang memicunya: posisi berleverage memperbesar gerakan pertama, lalu penutupan paksa menambah tekanan jual berikutnya.",
+      "Jalur yang lebih penting bagi pembaca Indonesia adalah minyak. Kontrak minyak mentah AS di Binance, yang tetap diperdagangkan pada hari libur, berada di sekitar US$84,85 per barel menjelang pukul 18.00 waktu Timur, naik sekitar 5 persen dari US$80,82 sehari sebelumnya, sesudah lonjakan 5,9 persen pada Kamis. Pada hari yang sama dua kapal tanker dihantam di dekat Oman dan militer Iran mengatakan empat kapal lain menabrak ranjau di dekat Selat Hormuz, jalur laut sempit bagi sebagian besar minyak Teluk. Minyak yang lebih mahal menaikkan harga bahan bakar dan inflasi, dan suku bunga yang lebih tinggi membuat aset tanpa imbal hasil seperti Bitcoin kurang menarik.",
+      "Iran sudah memberi peringatan sebelum serangan. Mohsen Rezaei, yang memimpin Dewan Keamanan Nasional Tertingginya, mengatakan agresi baru akan dibalas dengan tingkat kekuatan dan kemampuan ofensif yang baru. Hal pertama yang perlu dipantau adalah jawaban Iran dan apakah minyak tetap mengalir melalui Selat Hormuz, karena di situlah dampaknya menyentuh harga energi dan rupiah. Bursa saham AS baru dibuka lagi Senin, 4 Januari 2027, bersamaan dengan pembukaan kembali Bursa Efek Indonesia, jadi reaksi pasar saham terhadap serangan ini baru terbaca pada awal pekan.",
+    ],
+  },
+  {
+    slug: "telkom-akses-telkominfra-merger-efektif-1-januari-2027-tlkm-30",
+    judul: "Telkom Akses dan Telkominfra Bergabung Efektif 1 Januari 2027, Satu Pintu untuk Fiber dan Nonfiber",
+    dek: "PT Telkom Indonesia menargetkan penggabungan Telkom Akses dan Telkominfra berlaku efektif Jumat, 1 Januari 2027, dengan Telkom Akses sebagai entitas penerima. Akta penggabungan ditandatangani di Jakarta pada Kamis, 31 Desember 2026.",
+    kategori: "Bisnis",
+    sumber: "Indonesian Post dari keterangan resmi dan keterbukaan informasi PT Telkom Indonesia",
+    tanggal: "2 Jan 2027",
+    urlSumber: "https://indonesianpost.co.id/bisnis/telkom-akses-telkominfra-merger-1-januari-2027/",
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fiber_optic_illuminated.jpg/960px-Fiber_optic_illuminated.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080611035403",
+    kreditGambar: "Hustvedt via Wikimedia Commons (lisensi bebas pilihan)",
+    isi: [
+      "PT Telkom Indonesia (Persero) Tbk menargetkan penggabungan dua anak usahanya, PT Telkom Akses dan PT Infrastruktur Telekomunikasi Indonesia (Telkominfra), berlaku efektif pada Jumat, 1 Januari 2027. Langkah itu diarahkan memperluas layanan infrastruktur jaringan bagi operator seluler, penyedia internet, dan pelanggan korporasi. Akta penggabungan ditandatangani di Jakarta pada Kamis, 31 Desember 2026, oleh Direktur Utama Telkom Akses Irphan Wijaya dan Direktur Utama Telkominfra Marfani, sesudah rencana aksi korporasi itu diumumkan pada 30 Oktober 2026.",
+      "Dalam keterangan resmi Telkom tertanggal 31 Desember 2026, Telkom Akses disebut sebagai entitas penerima penggabungan. Artinya, sesudah merger efektif, kegiatan usaha Telkominfra dilanjutkan di dalam Telkom Akses, bukan berjalan sebagai perusahaan terpisah. Dalam dokumen keterbukaan informasi pada tanggal yang sama, Telkom menjelaskan integrasi akan berlangsung bertahap dan tanggal efektif penggabungan tetap bergantung pada pemenuhan persetujuan serta ketentuan yang berlaku, jadi kata kuncinya adalah target efektif, bukan kepastian tanpa syarat.",
+      "Kedua entitas selama ini menangani segmen yang berbeda tetapi saling berkaitan. Telkom Akses bergerak di pembangunan dan pemeliharaan jaringan serat optik, sedangkan Telkominfra menangani antara lain infrastruktur BTS, menara telekomunikasi, radio IP, sistem kabel laut, dan fasilitas pasokan daya. Direktur Strategic Business Development and Portfolio Telkom Seno Soemadji merangkum alasannya dalam satu kalimat: Telkom Akses kuat di fiber, Telkominfra kuat di nonfiber, dan pelanggan membutuhkan keduanya.",
+      "Telkom berharap penggabungan itu memungkinkan pelanggan bisnis mendapatkan lebih banyak jenis layanan jaringan dari satu mitra, mulai dari pembangunan hingga pemeliharaan. Perusahaan juga menargetkan penghematan melalui penataan pengadaan barang dan jasa, pengelolaan mitra kerja, serta koordinasi proyek. Bagi pelanggan, kesinambungan layanan menjadi perhatian selama masa transisi, dan Telkom menyatakan kedua perusahaan sedang menyelaraskan proses operasional dan koordinasi pelayanan agar kebutuhan pelanggan serta mitra bisnis tetap tertangani.",
+      "Penggabungan ini bagian dari program TLKM 30, yang diarahkan menyederhanakan susunan anak usaha dan memperjelas pembagian fungsi dalam grup Telkom. Satu hal yang perlu dicatat pembaca ritel: keterangan resmi mengenai penggabungan itu tidak memuat perubahan tarif internet bagi pelanggan ritel. Dampak yang dijanjikan berada di sisi pelanggan bisnis dan efisiensi internal grup, sementara apakah penghematan pengadaan dan koordinasi proyek benar-benar terwujud baru bisa dinilai dari laporan kinerja sesudah integrasi berjalan.",
+    ],
+  },
+  {
+    slug: "grok-5-beta-spacex-skor-60-indeks-artificial-analysis-akses-terbatas",
+    judul: "Grok 5 Masuk Beta Tertutup, Skor 60 di Indeks Artificial Analysis tetapi Akses Masih Terbatas",
+    dek: "SpaceX meluncurkan Grok 5 dalam beta tertutup untuk pemrograman, rekayasa, dan kerja pengetahuan. Pada usaha maksimum model itu mencetak 60 di Artificial Analysis Intelligence Index, naik dari 34 untuk Grok 4.7, tetapi API hanya dibuka bagi tim perusahaan terpilih.",
+    kategori: "AI",
+    sumber: "iClarified dari pengumuman SpaceX dan perbandingan Artificial Analysis",
+    tanggal: "2 Jan 2027",
+    urlSumber: "https://www.iclarified.com/104850/spacex-launches-grok-5-in-beta",
+    gambar: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_launch_of_the_SpaceX_Starship_6_rocket_seen_from_the_space_station_%28iss072e220043%29.jpg/960px-The_launch_of_the_SpaceX_Starship_6_rocket_seen_from_the_space_station_%28iss072e220043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241122010211",
+    kreditGambar: "NASA/Don Pettit via Wikimedia Commons (domain publik)",
+    isi: [
+      "SpaceX membuka tahun 2027 dengan model AI barunya. Perusahaan itu meluncurkan Grok 5 dalam beta tertutup dan menggambarkannya sebagai model yang dibangun untuk pemrograman, rekayasa, dan kerja pengetahuan. Pembaca yang ingin mencoba dapat meminta akses lewat halaman beta Grok, tetapi peluncuran ini bukan pembukaan umum: aksesnya masih dibatasi, dan tanggal ketersediaan luas belum diumumkan dalam laporan peluncuran tersebut.",
+      "Klaim kecepatan datang dari pengujian awal perusahaan sendiri. Dalam uji Grok Bot, SpaceX mengatakan respons pertama tiba sekitar 60 persen lebih cepat dan giliran percakapan berjalan sekitar 25 sampai 40 persen lebih cepat secara keseluruhan. Di Grok Build, akun yang memiliki akses beta dapat memilih Grok 5 di pemilih model dan menentukan satu dari empat tingkat usaha, sehingga pengguna bisa menukar kecepatan dengan kedalaman penalaran sesuai tugas yang dikerjakan.",
+      "Angka yang paling banyak dikutip adalah skor tolok ukurnya. Pada usaha maksimum, Grok 5 mencetak 60 di Artificial Analysis Intelligence Index dalam tabel perbandingan SpaceX, naik jauh dari 34 untuk Grok 4.7 pada pengaturan xhigh-nya. Skor itu menempatkannya satu poin di atas Gemini 4 Neon dan satu poin di bawah GPT-6.3 Astra, sementara Claude Opus 5.6 memimpin kelompok tersebut di 65. Grok 5 juga mencatat skor tertinggi dalam tabel pada TeslaBench, pengujian yang berbasis pekerjaan perangkat lunak tertanam untuk kendaraan Tesla dan robot Optimus.",
+      "Dua catatan penting menyertai angka itu. Pertama, tabel perbandingan tersebut diterbitkan SpaceX sendiri, jadi skor pesaing di dalamnya perlu dibaca sebagai klaim perusahaan sampai pengujian independen mengonfirmasinya pada pengaturan yang sama. Kedua, keunggulan di TeslaBench menunjukkan kekuatan pada tugas rekayasa yang dekat dengan bisnis SpaceX dan Tesla, dan itu belum tentu berpindah utuh ke pekerjaan kantor atau pemrograman umum di perusahaan lain.",
+      "Soal harga dan akses, SpaceX mengatakan pengembang mendapat diskon 50 persen untuk harga API dan batas pemakaian yang lebih tinggi selama masa beta, tetapi akses API dibatasi bagi tim perusahaan terpilih. Bagi tim Indonesia yang menilai model AI untuk produk atau pekerjaan internal, arti praktisnya sederhana: Grok 5 layak masuk daftar pantau karena lompatan skornya besar, tetapi keputusan adopsi sebaiknya menunggu akses yang lebih luas dan hasil uji independen, bukan hanya tabel peluncuran.",
+    ],
+  },
   {
     slug: "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun",
     judul: "Tiga Kebijakan Ekonomi Berlaku Hari Ini: Ekspor Satu Pintu DSI Wajib, IEU-CEPA Jalan, Stimulus Rp31,7 Triliun",

@@ -6,35 +6,35 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Jumat, 1 Januari 2027";
+export const EDITOR_PICKS_DATE = "Sabtu, 2 Januari 2027";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
-    judul: "Tiga Kebijakan Berlaku Hari Ini",
+    judul: "Bitcoin di Bawah US$48.000",
     ringkasan:
-      "Ekspor satu pintu DSI memasuki tahap wajib, IEU-CEPA mulai diimplementasikan, dan stimulus Rp31,7 triliun berjalan pada 1 Januari 2027. Magang Nasional disiapkan bagi 150.000 orang dan Vokasi Nasional untuk 300.000 peserta.",
+      "AS dan Israel menyerang sejumlah target di Iran pada Jumat malam, 1 Januari 2027. Bitcoin turun ke titik rendah US$47.155 di Binance dan minyak mentah AS naik sekitar 5 persen ke kisaran US$84,85 per barel.",
     kenapaPenting:
-      "PPh Pasal 21 ditanggung pemerintah bagi peserta magang berlanjut, tetapi fasilitas serupa bagi pekerja bergaji hingga Rp10 juta masih difinalisasi. Kuota magang dan vokasi itu jalur yang perlu dipantau pendaftarannya.",
-    slug: "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun",
+      "Jalur dampaknya ke Indonesia adalah minyak dan Selat Hormuz, bukan kripto semata. Reaksi pasar saham baru terbaca Senin, 4 Januari 2027, saat bursa AS dan BEI dibuka lagi.",
+    slug: "bitcoin-jatuh-di-bawah-us48-000-as-israel-serang-iran-minyak-naik",
   },
   {
     no: 2,
-    judul: "TPU Google Setara Nvidia",
+    judul: "Telkom Akses dan Telkominfra Bergabung",
     ringkasan:
-      "Google memperkirakan volume produksi TPU 2027 kurang lebih menyamai chip AI Nvidia, dengan prakiraan JPMorgan 9,5 juta berbanding 10,3 juta unit. Meta disebut menyewa sebagian besar kapasitas TPU 2027 Crux AI.",
+      "Penggabungan dua anak usaha Telkom ditargetkan efektif 1 Januari 2027 dengan Telkom Akses sebagai entitas penerima, menggabungkan kekuatan fiber dan nonfiber dalam satu mitra layanan jaringan.",
     kenapaPenting:
-      "Jumlah chip yang setara bukan daya komputasi yang setara: Rubin mengutip 35 petaflops, TPU 8t 12,6 petaflops. Belum ada perusahaan yang mengonfirmasi, dan kapasitas TSMC jadi pertanyaan terbuka 2027.",
-    slug: "google-produksi-tpu-2027-setara-nvidia-meta-sewa-kapasitas-crux-ai",
+      "Integrasi berjalan bertahap dan tanggal efektif bergantung pada persetujuan yang berlaku. Keterangan resmi tidak memuat perubahan tarif internet ritel.",
+    slug: "telkom-akses-telkominfra-merger-efektif-1-januari-2027-tlkm-30",
   },
   {
     no: 3,
-    judul: "Data Pelanggan Zoho Disalin",
+    judul: "Grok 5 Beta: Skor 60, Akses Terbatas",
     ringkasan:
-      "Dua akun karyawan Zoho diambil alih lewat rekayasa sosial dan satu akun dipakai menyalin data pelanggan, termasuk faktur, langganan, dan kontrak. Kata sandi, token, nomor kartu, dan data aplikasi dinyatakan tidak bocor.",
+      "SpaceX meluncurkan Grok 5 dalam beta tertutup untuk pemrograman, rekayasa, dan kerja pengetahuan, dengan skor 60 di Artificial Analysis Intelligence Index, naik dari 34 untuk Grok 4.7.",
     kenapaPenting:
-      "Bahaya utamanya faktur palsu yang mengutip rincian asli. Periksa tagihan di dalam akun sendiri sebelum membayar dan abaikan permintaan ganti rekening lewat email atau telepon.",
-    slug: "zoho-akui-data-pelanggan-disalin-dua-akun-karyawan-diretas-rekayasa-sosial",
+      "Tabel perbandingannya diterbitkan SpaceX sendiri dan API hanya untuk tim perusahaan terpilih. Keputusan adopsi sebaiknya menunggu akses luas dan uji independen.",
+    slug: "grok-5-beta-spacex-skor-60-indeks-artificial-analysis-akses-terbatas",
   },
   {
     no: 4,
@@ -47,11 +47,11 @@ export const editorPicks: EditorPick[] = [
   },
   {
     no: 5,
-    judul: "IHSG Tutup Tahun Turun 40,4 Persen",
+    judul: "Tiga Kebijakan Berlaku Hari Ini",
     ringkasan:
-      "IHSG ditutup menguat 0,60 persen ke 5.151,49 pada perdagangan terakhir 2026, Rabu, 30 Desember 2026, dengan nilai transaksi Rp24,3 triliun. Sepanjang tahun indeks terkoreksi 40,4 persen, berlawanan dengan S&P 500 yang naik 8,0 persen.",
+      "Ekspor satu pintu DSI memasuki tahap wajib, IEU-CEPA mulai diimplementasikan, dan stimulus Rp31,7 triliun berjalan pada 1 Januari 2027. Magang Nasional disiapkan bagi 150.000 orang dan Vokasi Nasional untuk 300.000 peserta.",
     kenapaPenting:
-      "Rupiah terdepresiasi 10,6 persen dan BI-Rate naik kumulatif 150 basis poin ke 6,25 persen. Konsultasi MSCI soal reformasi pasar modal masih berjalan hingga 30 April 2027, jadi keputusan indeks global itu penentu 2027.",
-    slug: "ihsg-tutup-2026-di-5151-naik-0-60-persen-hari-terakhir-turun-40-4-persen-setahun",
+      "PPh Pasal 21 ditanggung pemerintah bagi peserta magang berlanjut, tetapi fasilitas serupa bagi pekerja bergaji hingga Rp10 juta masih difinalisasi. Kuota magang dan vokasi itu jalur yang perlu dipantau pendaftarannya.",
+    slug: "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun",
   },
 ];
