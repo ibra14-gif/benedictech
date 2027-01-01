@@ -11,9 +11,69 @@ export type Article = {
   isi: string[];
 };
 
-export const SEED_DATE = "Kamis, 31 Desember 2026";
+export const SEED_DATE = "Jumat, 1 Januari 2027";
 
 export const articles: Article[] = [
+  {
+    slug: "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun",
+    judul: "Tiga Kebijakan Ekonomi Berlaku Hari Ini: Ekspor Satu Pintu DSI Wajib, IEU-CEPA Jalan, Stimulus Rp31,7 Triliun",
+    dek: "Pemerintah memastikan tiga paket kebijakan mulai berlaku efektif pada Jumat, 1 Januari 2027: ekspor sumber daya alam satu pintu melalui PT Danantara Sumberdaya Indonesia, implementasi IEU-CEPA, dan stimulus Rp31,7 triliun yang mencakup magang bagi 150.000 orang dan vokasi bagi 300.000 peserta.",
+    kategori: "Bisnis",
+    sumber: "Indonesian Post dari ANTARA News dan Kementerian Koordinator Bidang Perekonomian",
+    tanggal: "1 Jan 2027",
+    urlSumber:
+      "https://indonesianpost.co.id/ekonomi/tiga-kebijakan-ekonomi-resmi-berlaku-1-januari-2027/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tanjung_Priok_container_terminal_2006.jpg/960px-Tanjung_Priok_container_terminal_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260722115132",
+    kreditGambar: "Niels Johannes via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Tahun 2027 dibuka dengan tiga perubahan ekonomi yang langsung berlaku. Pemerintah memastikan kewajiban ekspor satu pintu sumber daya alam melalui PT Danantara Sumberdaya Indonesia (DSI), implementasi Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA), dan keberlanjutan stimulus ekonomi senilai Rp31,7 triliun mulai berjalan efektif pada Jumat, 1 Januari 2027. Kesiapannya dipastikan sesudah rapat koordinasi lintas kementerian antara Kementerian Koordinator Bidang Perekonomian dan Kementerian Keuangan di Jakarta pada Kamis, 31 Desember 2026.",
+      "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo mengatakan daftar periksa regulasinya sudah dijalankan: DSI mulai jalan, IEU-CEPA mulai jalan, dan persiapan menghadapi aturan deforestasi Uni Eropa (EUDR) ikut disiapkan. Regulasi turunannya disebut telah siap, berupa Peraturan Presiden, empat Peraturan Menteri Perdagangan, dan Peraturan Menteri Keuangan. Sekretaris Kemenko Perekonomian Susiwijono Moegiarso menambahkan implementasi DSI kini memasuki tahap wajib sesudah masa transisi sejak 1 Juni 2026 sampai akhir tahun, dengan pemantauan kesiapan sistem dan pengujian keamanan siber untuk mencegah kendala teknis saat peralihan.",
+      "Paket ketiganya menyentuh rumah tangga dan dunia kerja secara langsung. Stimulus Rp31,7 triliun diarahkan menjaga daya beli dan menopang target pertumbuhan ekonomi 6 persen pada 2027, terbagi dalam tiga pilar: ketenagakerjaan, perpajakan, serta jaminan sosial dan perumahan. Di pilar ketenagakerjaan, pemerintah menyiapkan program Magang Nasional bagi 150.000 orang dan Vokasi Nasional untuk 300.000 peserta, dua angka yang relevan bagi lulusan baru yang sedang mencari pintu masuk pertama ke pasar kerja.",
+      "Di pilar perpajakan, insentif Pajak Penghasilan Pasal 21 Ditanggung Pemerintah bagi peserta magang dipastikan berlanjut, sementara fasilitas serupa bagi pekerja bergaji hingga Rp10 juta per bulan di sektor tertentu masih difinalisasi, jadi belum bisa dianggap berlaku untuk semua pekerja. Untuk jaminan sosial dan perumahan, iuran Jaminan Kecelakaan Kerja dan Jaminan Kematian dipotong 50 persen bagi pekerja mandiri, dan masyarakat tetap memperoleh fasilitas PPN rumah ditanggung pemerintah serta KPR subsidi berbunga tetap 6 persen.",
+      "Dradjad menegaskan pelaksanaan insentif harus menjaga keseimbangan fiskal agar aktivitas usaha terdorong tanpa menekan penerimaan negara. Bagi pembaca, arti praktis hari pertama 2027 ini ada tiga: eksportir komoditas strategis kini wajib melewati satu pintu DSI, akses pasar ke Uni Eropa memasuki fase implementasi IEU-CEPA, dan kuota magang serta vokasi nasional menjadi jalur yang perlu dipantau pendaftarannya. Harga BBM pada 1 Januari 2027 terpantau belum mengalami kenaikan, sehingga awal tahun tidak dibuka dengan guncangan harga energi di dalam negeri.",
+    ],
+  },
+  {
+    slug: "google-produksi-tpu-2027-setara-nvidia-meta-sewa-kapasitas-crux-ai",
+    judul: "Produksi Chip TPU Google pada 2027 Diperkirakan Setara Nvidia, Meta Menyewa Sebagian Besar Kapasitas Crux AI",
+    dek: "Reuters melaporkan Google memperkirakan volume chip TPU buatannya di pabrik kontrak pada 2027 kurang lebih menyamai produksi chip AI Nvidia. JPMorgan memproyeksikan pengiriman TPU naik dari 4,6 juta menjadi 9,5 juta unit, dan Meta disebut sepakat menyewa sebagian besar kapasitas TPU 2027 milik Crux AI.",
+    kategori: "AI",
+    sumber: "Reuters via NGlobe News dan kompilasi prakiraan TrendForce",
+    tanggal: "1 Jan 2027",
+    urlSumber:
+      "http://nglobenews.com/en/article/us-google-tpu-2027-production-match-nvidia-reuters-2026-12-30/",
+    gambar:
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TPU_v4.png/960px-TPU_v4.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230406120458",
+    kreditGambar: "Norman P. Jouppi dan kawan-kawan via Wikimedia Commons (CC BY 4.0)",
+    isi: [
+      "Peta chip kecerdasan buatan bisa berubah pada 2027. Reuters melaporkan pada Selasa, 29 Desember 2026, mengutip dua orang yang mengetahui rencana Google, bahwa perusahaan itu memperkirakan volume chip tensor processing unit (TPU) rancangannya yang dibuat di pabrik kontrak seperti TSMC pada 2027 kurang lebih menyamai produksi chip AI Nvidia. Google merancang TPU sendiri, menjalankannya untuk layanannya, dan kini menjual sistem lengkapnya ke pelanggan luar. Perbandingannya menghitung unit chip yang dibuat pabrik kontrak, bukan pendapatan, laba, atau daya komputasi.",
+      "Reuters tidak memberi angka unitnya sendiri, tetapi prakiraan bank yang dikompilasi firma riset TrendForce pada 30 Desember 2026 menunjukkan jaraknya menutup cepat. JPMorgan memperkirakan pengiriman TPU Google naik dari 4,6 juta unit pada 2026 menjadi 9,5 juta unit pada 2027, sementara Nvidia tumbuh dari 8,9 juta menjadi 10,3 juta unit, sehingga selisihnya menyempit dari 4,3 juta menjadi 800.000 chip. UBS menempatkan volume TPU terkemas Google di 9 juta unit berbanding 8,8 juta prosesor Nvidia, dan analis Ming-Chi Kuo memperkirakan 8 juta sampai 9 juta TPU pada 2027, naik ke 14 juta sampai 15 juta pada 2028. Para peramal itu tidak menghitung tahap produksi yang sama, jadi angkanya paling tepat dibaca sebagai orde besaran.",
+      "Langkah pelanggan yang paling jelas datang dari Meta. Reuters, mengutip satu orang lain yang mengetahui persoalannya, melaporkan Meta, yang juga pelanggan besar Nvidia, telah sepakat menyewa sebagian besar kapasitas TPU 2027 yang dipegang Crux AI, usaha patungan yang didukung Google dan Blackstone. Bloomberg melaporkan pada awal Desember 2026 Meta membahas sekitar 375 megawatt selama lima tahun. Laporan Reuters juga menyebut OpenAI berencana membeli TPU dan Oracle akan menyewakan chip itu lewat layanan cloud-nya mulai 2027, sementara CEO Google Cloud Thomas Kurian mengatakan pada Oktober 2026 hampir 100 pelanggan kini memakai TPU.",
+      "Menyamai jumlah chip bukan berarti menyamai daya komputasinya. Nvidia mengutip kinerja pelatihan 35 petaflops untuk satu akselerator Rubin barunya, sedangkan Google mengutip 12,6 petaflops untuk TPU 8t, chip yang berfokus pada pelatihan, dalam format 4-bit-nya sendiri. Jawaban Google adalah skala: menghubungkan hingga 9.600 chip menjadi satu sistem. Crux AI sendiri berangkat dengan komitmen ekuitas US$5 miliar dari Blackstone dan target 500 megawatt beroperasi pada 2027, sehingga sewa Meta yang dibahas itu setara sekitar tiga perempat target tahun pertamanya.",
+      "Belum ada perusahaan yang mengonfirmasi rencana tersebut. Google dan Crux AI menolak berkomentar kepada Reuters, Nvidia dan Meta tidak menanggapi, dan TSMC menyatakan tidak mengomentari rumor atau pelanggan tertentu. Pertanyaan terbuka untuk 2027 adalah apakah kapasitas TSMC sanggup memenuhi kedua pesanan itu, dan pada harga berapa. Bagi perusahaan Indonesia yang membeli komputasi AI, artinya pilihan pemasok chip kini benar-benar bertambah, dan negosiasi harga sewa GPU tidak lagi hanya berhadapan dengan satu nama.",
+    ],
+  },
+  {
+    slug: "zoho-akui-data-pelanggan-disalin-dua-akun-karyawan-diretas-rekayasa-sosial",
+    judul: "Zoho Akui Data Pelanggan Disalin Peretas, Dua Akun Karyawan Diambil Alih Lewat Rekayasa Sosial",
+    dek: "Zoho mengumumkan pada 30 Desember 2026 dua akun kerja karyawannya diambil alih lewat rekayasa sosial dan satu akun dipakai menyalin data pelanggan, termasuk kontak, langganan, faktur, pembayaran, dan kontrak. Kata sandi, token, nomor kartu, dan data bisnis di aplikasi dinyatakan tidak bocor.",
+    kategori: "Keamanan",
+    sumber: "BleepingComputer dari pemberitahuan keamanan Zoho",
+    tanggal: "1 Jan 2027",
+    urlSumber:
+      "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    gambar:
+      "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cybercrime_-_keyboard_and_handcuffs.jpg",
+    kreditGambar: "Arsip Westpress Kaliningrad via Wikimedia Commons (CC BY-SA 4.0)",
+    isi: [
+      "Perusahaan perangkat lunak bisnis Zoho mengakui kebocoran data sesudah peretas mengambil alih akun kerja dua karyawannya lewat serangan rekayasa sosial, yaitu menipu orangnya, bukan membobol perangkat lunaknya. Dalam pemberitahuan keamanan pada Rabu, 30 Desember 2026, yang diberitakan BleepingComputer pada Kamis, 31 Desember 2026, Zoho mengatakan penyerang memanfaatkan akses ke salah satu akun itu untuk mencapai sistem internal yang menyimpan catatan interaksi pelanggan perusahaan.",
+      "Data yang mungkin terekspos cukup rinci untuk dipakai menipu: nama, jabatan, alamat email, dan nomor telepon pelanggan, nama dan alamat perusahaan, rincian langganan dan perpanjangan, faktur, pembayaran, dan kontrak, serta catatan interaksi dengan tim penjualan dan dukungan Zoho. Zoho menegaskan yang tidak bocor adalah data bisnis yang disimpan pelanggan di aplikasinya, kredensial masuk pelanggan, hash kata sandi, token autentikasi, nomor kartu pembayaran, dan nomor rekening bank. Zoho dikenal lewat Zoho CRM, Zoho Mail, Zoho Workplace, Zoho Books, Zoho Desk, dan Zoho One, produk yang banyak dipakai usaha kecil dan menengah, termasuk di Indonesia.",
+      "Risiko utamanya bukan pengambilalihan akun, melainkan penipuan yang meyakinkan. Zoho memperingatkan penyerang dapat memanfaatkan informasi curian itu untuk menyamar sebagai Zoho, rekan kerja, atau pemasok dalam upaya phishing dan penipuan pembayaran yang tertarget. Komunikasi yang meminta pembayaran atau informasi sensitif dan memuat rincian faktur atau langganan yang asli harus diverifikasi ke pihak terkait lewat jalur lain sebelum ditindaklanjuti, karena rincian yang benar tidak lagi membuktikan pengirimnya benar.",
+      "Zoho mengingatkan pihaknya tidak akan pernah meminta kata sandi, kode sekali pakai, atau kode cadangan lewat email atau telepon, tidak akan meminta pembayaran dalam kripto atau kartu hadiah, dan tidak akan meminta pelanggan menyetujui proses masuk yang tidak mereka mulai sendiri. Perusahaan mengatakan telah mengamankan akun karyawan yang diretas, mencabut akses tidak sah itu, dan sedang menyelidiki lingkungannya untuk aktivitas mencurigakan lain. Zoho tidak menyebut berapa pelanggan yang terdampak, tetapi menyatakan akan memberi tahu mereka secara langsung, dan otoritas pelindungan data juga diberi tahu.",
+      "Bagi tim keuangan dan admin perusahaan pengguna Zoho, langkah praktisnya jelas: periksa setiap tagihan Zoho di dalam akun sendiri sebelum membayar, abaikan permintaan mengganti rekening atau metode pembayaran yang datang lewat email atau telepon, dan bagikan peringatan ini ke siapa pun yang memegang pembayaran langganan perangkat lunak. Karena kata sandi dan data aplikasi dinyatakan aman, Zoho tidak meminta pelanggan mengganti kata sandi, tetapi kewaspadaan terhadap faktur palsu yang mengutip data asli perlu dinaikkan mulai sekarang.",
+    ],
+  },
   {
     slug: "indonesia-182-pusat-data-800-mw-pipeline-1-3-gw-batam-nvidia-us4-5-miliar",
     judul: "Indonesia Punya 182 Pusat Data Berkapasitas 800 MW, Pipeline Investasi Tambah 1,3 GW dan Proyek Batam US$4,5 Miliar Masuk Konstruksi",

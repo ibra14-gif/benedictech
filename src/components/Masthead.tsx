@@ -12,17 +12,17 @@ import { homeHref, translateLongDate, ui, type Lang } from "@/lib/i18n";
 const MARKET = [
   {
     label: { id: "Bitcoin", en: "Bitcoin" },
-    value: { id: "~US$49.757", en: "~$49,757" },
-    change: { id: "▲ 3,40%", en: "▲ 3.40%" },
-    direction: "up",
-    note: { id: "Kamis pagi", en: "Thursday morning" },
+    value: { id: "~US$49.300", en: "~$49,300" },
+    change: { id: "▼ 0,92%", en: "▼ 0.92%" },
+    direction: "down",
+    note: { id: "Jumat pagi", en: "Friday morning" },
   },
   {
     label: { id: "Nasdaq", en: "Nasdaq" },
     value: { id: "", en: "" },
-    change: { id: "▼ 0,83%", en: "▼ 0.83%" },
+    change: { id: "▼ 0,96%", en: "▼ 0.96%" },
     direction: "down",
-    note: { id: "penutupan Rabu", en: "Wednesday close" },
+    note: { id: "penutupan Kamis", en: "Thursday close" },
   },
   {
     label: { id: "IHSG", en: "IHSG" },
@@ -33,17 +33,17 @@ const MARKET = [
   },
   {
     label: { id: "USD/IDR", en: "USD/IDR" },
-    value: { id: "Rp18.489", en: "Rp18,489" },
-    change: { id: "▲ 0,14%", en: "▲ 0.14%" },
-    direction: "up",
-    note: { id: "spot penutupan Rabu", en: "Wednesday spot close" },
+    value: { id: "Rp18.476", en: "Rp18,476" },
+    change: { id: "▼ 0,07%", en: "▼ 0.07%" },
+    direction: "down",
+    note: { id: "spot penutupan Kamis", en: "Thursday spot close" },
   },
   {
     label: { id: "Emas", en: "Gold" },
-    value: { id: "~US$3.526", en: "~$3,526" },
-    change: { id: "▼ 0,47%", en: "▼ 0.47%" },
-    direction: "down",
-    note: { id: "spot penutupan Rabu", en: "Wednesday spot close" },
+    value: { id: "~US$3.588", en: "~$3,588" },
+    change: { id: "▲ 1,53%", en: "▲ 1.53%" },
+    direction: "up",
+    note: { id: "spot penutupan Kamis", en: "Thursday spot close" },
   },
 ] as const;
 

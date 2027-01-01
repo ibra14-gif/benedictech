@@ -6,35 +6,35 @@ export type EditorPick = {
   slug: string;
 };
 
-export const EDITOR_PICKS_DATE = "Kamis, 31 Desember 2026";
+export const EDITOR_PICKS_DATE = "Jumat, 1 Januari 2027";
 
 export const editorPicks: EditorPick[] = [
   {
     no: 1,
-    judul: "182 Pusat Data, Pipeline 1,3 GW",
+    judul: "Tiga Kebijakan Berlaku Hari Ini",
     ringkasan:
-      "Indonesia memiliki 182 pusat data berkapasitas beroperasi sekitar 800 MW, 94 di Jakarta dan 16 di Batam, dengan tambahan pipeline investasi hingga 1,3 GW. Proyek pusat data NVIDIA di Kabil, Batam, senilai US$4,5 miliar telah memasuki tahap konstruksi.",
+      "Ekspor satu pintu DSI memasuki tahap wajib, IEU-CEPA mulai diimplementasikan, dan stimulus Rp31,7 triliun berjalan pada 1 Januari 2027. Magang Nasional disiapkan bagi 150.000 orang dan Vokasi Nasional untuk 300.000 peserta.",
     kenapaPenting:
-      "Chip NVIDIA ditegaskan dipakai untuk pusat data domestik, bukan diekspor kembali, dan posisi itu yang menjaga pasokan chip canggih dari pembatasan ekspor AS. Rencana GPU refurbished AWS masih dikaji, belum disetujui.",
-    slug: "indonesia-182-pusat-data-800-mw-pipeline-1-3-gw-batam-nvidia-us4-5-miliar",
+      "PPh Pasal 21 ditanggung pemerintah bagi peserta magang berlanjut, tetapi fasilitas serupa bagi pekerja bergaji hingga Rp10 juta masih difinalisasi. Kuota magang dan vokasi itu jalur yang perlu dipantau pendaftarannya.",
+    slug: "tiga-kebijakan-ekonomi-berlaku-1-januari-2027-dsi-ieu-cepa-stimulus-rp31-7-triliun",
   },
   {
     no: 2,
-    judul: "IHSG Tutup Tahun Turun 40,4 Persen",
+    judul: "TPU Google Setara Nvidia",
     ringkasan:
-      "IHSG ditutup menguat 0,60 persen ke 5.151,49 pada perdagangan terakhir 2026, Rabu, 30 Desember 2026, dengan nilai transaksi Rp24,3 triliun. Sepanjang tahun indeks terkoreksi 40,4 persen, berlawanan dengan S&P 500 yang naik 8,0 persen.",
+      "Google memperkirakan volume produksi TPU 2027 kurang lebih menyamai chip AI Nvidia, dengan prakiraan JPMorgan 9,5 juta berbanding 10,3 juta unit. Meta disebut menyewa sebagian besar kapasitas TPU 2027 Crux AI.",
     kenapaPenting:
-      "Rupiah terdepresiasi 10,6 persen dan BI-Rate naik kumulatif 150 basis poin ke 6,25 persen. Konsultasi MSCI soal reformasi pasar modal masih berjalan hingga 30 April 2027, jadi keputusan indeks global itu penentu 2027.",
-    slug: "ihsg-tutup-2026-di-5151-naik-0-60-persen-hari-terakhir-turun-40-4-persen-setahun",
+      "Jumlah chip yang setara bukan daya komputasi yang setara: Rubin mengutip 35 petaflops, TPU 8t 12,6 petaflops. Belum ada perusahaan yang mengonfirmasi, dan kapasitas TSMC jadi pertanyaan terbuka 2027.",
+    slug: "google-produksi-tpu-2027-setara-nvidia-meta-sewa-kapasitas-crux-ai",
   },
   {
     no: 3,
-    judul: "Investasi AI Naik, Tata Kelola Tertinggal",
+    judul: "Data Pelanggan Zoho Disalin",
     ringkasan:
-      "Cloudera menemukan 88 persen organisasi di Indonesia meningkatkan investasi AI dan 70 persen mengalokasikan sedikitnya US$500.000 per tahun. Sebanyak 98 persen perusahaan global pernah menarik kembali setidaknya satu deployment AI.",
+      "Dua akun karyawan Zoho diambil alih lewat rekayasa sosial dan satu akun dipakai menyalin data pelanggan, termasuk faktur, langganan, dan kontrak. Kata sandi, token, nomor kartu, dan data aplikasi dinyatakan tidak bocor.",
     kenapaPenting:
-      "Hambatan terbesarnya kelembagaan: 65 persen organisasi terhambat tata kelola dan kepatuhan, 88 persen dipengaruhi aturan lokasi dan kedaulatan data, dan 55 persen kekurangan keterampilan. Keterampilan pengawasan AI kini sama dicarinya dengan membangun model.",
-    slug: "cloudera-88-persen-organisasi-indonesia-naikkan-investasi-ai-65-persen-terhambat-tata-kelola",
+      "Bahaya utamanya faktur palsu yang mengutip rincian asli. Periksa tagihan di dalam akun sendiri sebelum membayar dan abaikan permintaan ganti rekening lewat email atau telepon.",
+    slug: "zoho-akui-data-pelanggan-disalin-dua-akun-karyawan-diretas-rekayasa-sosial",
   },
   {
     no: 4,
@@ -47,11 +47,11 @@ export const editorPicks: EditorPick[] = [
   },
   {
     no: 5,
-    judul: "Kripto Diatur: 121 Aksi OJK",
+    judul: "IHSG Tutup Tahun Turun 40,4 Persen",
     ringkasan:
-      "Peta Jalan IAKD OJK 2027 sampai 2031 memuat 121 rencana aksi dalam empat pilar, dengan 23,69 juta akun kripto dan aset digital tercatat hingga Oktober 2026. Transaksi spot Januari sampai Oktober 2026 mencapai Rp251,27 triliun.",
+      "IHSG ditutup menguat 0,60 persen ke 5.151,49 pada perdagangan terakhir 2026, Rabu, 30 Desember 2026, dengan nilai transaksi Rp24,3 triliun. Sepanjang tahun indeks terkoreksi 40,4 persen, berlawanan dengan S&P 500 yang naik 8,0 persen.",
     kenapaPenting:
-      "Investor kripto akan punya identitas tunggal seperti di pasar modal, ditambah pusat perdagangan terpusat dan dana pelindungan konsumen. Besaran dana dan tanggal SID belum diumumkan, jadi jangan anggap sudah berlaku.",
-    slug: "peta-jalan-iakd-ojk-2027-2031-121-aksi-sid-kripto",
+      "Rupiah terdepresiasi 10,6 persen dan BI-Rate naik kumulatif 150 basis poin ke 6,25 persen. Konsultasi MSCI soal reformasi pasar modal masih berjalan hingga 30 April 2027, jadi keputusan indeks global itu penentu 2027.",
+    slug: "ihsg-tutup-2026-di-5151-naik-0-60-persen-hari-terakhir-turun-40-4-persen-setahun",
   },
 ];
